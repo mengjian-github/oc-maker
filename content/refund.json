@@ -1,0 +1,55 @@
+{
+  "title": "Oc Maker Refund Policy – Refunds on Pro, Studio and the 7-Day Pass",
+  "description": "How refunds work on Oc Maker paid plans: the 7-Day Pro Pass, monthly Pro and Studio, and yearly subscriptions, with what to include when you write in.",
+  "h1": "Oc Maker refund policy",
+  "heroText": "Oc Maker plans are billed by period, and a refund is a case-by-case request rather than an automatic return. This page says what is refunded, what is not, and what to send.",
+  "ctas": [
+    {
+      "label": "Write to Oc Maker",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "when-a-refund-is-given",
+      "title": "When a refund is given",
+      "body": "Two situations are the usual ones. Neither is automatic: each has to be asked for through the form.",
+      "items": [
+        {
+          "title": "Charged in error",
+          "body": "A double charge, a charge after you cancelled, or a plan you did not choose. Refunded in full, once the charge is found."
+        },
+        {
+          "title": "A renewal you did not expect",
+          "body": "A first charge after an intro period, or a yearly renewal you forgot. Ask as soon as you notice: the account history is read and the charge is decided on its own merits."
+        }
+      ]
+    },
+    {
+      "id": "when-a-refund-is-not-given",
+      "title": "What is not refunded",
+      "body": "Some things are outside the refund.",
+      "items": [
+        {
+          "title": "Days already used",
+          "body": "The days of a period you have already used are not refunded. A 7-Day Pro Pass is a benefit that has already run, so part-used passes are not refunded."
+        },
+        {
+          "title": "Exports already downloaded",
+          "body": "A file that has already been exported and taken is not clawed back, and it is not a reason for a refund on its own."
+        }
+      ]
+    },
+    {
+      "id": "how-to-ask",
+      "title": "How to ask",
+      "body": "Send one message through the [contact page](/contact/) with the plan name, the date of the charge, and the last four digits of the card. A refund, once agreed, goes back to the same card and is usually visible within 5 to 10 business days, depending on the bank."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Oc Maker refund policy"
+  }
+}

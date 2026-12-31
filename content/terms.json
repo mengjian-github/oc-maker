@@ -1,0 +1,89 @@
+{
+  "title": "Oc Maker Terms of Use – Characters, Art and the Rules of the Tool",
+  "description": "The terms of using Oc Maker: what you own of the characters you draw from its 7 original layers, what the free export covers, and what the tool is not for.",
+  "h1": "Oc Maker terms of use",
+  "heroText": "Using Oc Maker means agreeing to these terms. They are short on purpose: the tool draws a character from its own art, and the character that comes out is yours.",
+  "ctas": [
+    {
+      "label": "Write to Oc Maker",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-you-own",
+      "title": "What you own",
+      "body": "The characters you put together belong to you. Oc Maker does not claim a share of them.",
+      "items": [
+        {
+          "title": "Your character",
+          "body": "You own the assembly: the face shape, hairstyles, outfit, accessories and color palette you chose, and the character sheet you export. Use it for your story, your game, your page or a commission, with no royalty to pay."
+        },
+        {
+          "title": "The layers",
+          "body": "The individual layers are original art made for this tool, and that art stays Oc Maker's. A layer on its own, taken out of the character it forms, is not yours to resell as a part pack."
+        }
+      ]
+    },
+    {
+      "id": "what-the-tool-is-for",
+      "title": "What the tool is for",
+      "body": "The layered maker is an original-character tool, and it runs in your browser with no AI drawing.",
+      "items": [
+        {
+          "title": "It is a layered maker, not a generator",
+          "body": "Every part here was drawn by hand and is picked by you. There is no AI generation and no upload of yours to a model. The free export is a PNG with a transparent background."
+        },
+        {
+          "title": "It is for original characters",
+          "body": "It is built for characters of your own. Using it to imitate a known brand's character, or to name a character after one, is not a use it supports."
+        }
+      ]
+    },
+    {
+      "id": "limits-and-accounts",
+      "title": "Limits, accounts and fair use",
+      "body": "A few rules keep the tool usable for everyone.",
+      "items": [
+        {
+          "title": "One person, one account",
+          "body": "An account is personal. Plans cover one account, and a plan's limits (the export size, the saved characters and the monthly expression packs) are counted per account."
+        },
+        {
+          "title": "Do not break the tool",
+          "body": "Do not script it, strip it from its page, or load it in a way that removes the layered interface. Downloading and re-uploading its art as a pack is not permitted."
+        },
+        {
+          "title": "The free tool can change",
+          "body": "The free limits and the layer library can change. Paid plans are honoured at the terms they were bought on until the period ends."
+        }
+      ]
+    },
+    {
+      "id": "who-we-are-not",
+      "title": "Who Oc Maker is not",
+      "body": "Oc Maker is an independent site run by its owner, with no company behind it. It is not affiliated with, sponsored by or endorsed by any other character maker, game, publisher or brand whose name might be mentioned here or there. Those names, where they appear, are trade marks of their owners and are used only to describe them.",
+      "items": [
+        {
+          "title": "No affiliation",
+          "body": "Any other character maker, game, publisher or brand named on the site is named to describe it, and this site is not connected to it."
+        },
+        {
+          "title": "Trade marks",
+          "body": "Those names belong to their owners. Nothing on Oc Maker suggests their endorsement or sponsorship of it."
+        }
+      ]
+    },
+    {
+      "id": "taking-this-further",
+      "title": "Questions and changes",
+      "body": "These terms are reviewed when the tool changes. The current version is the one on this page. For anything else, use the [contact page](/contact/); if you are reading about what the site keeps, the [privacy policy](/privacy/) covers it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Oc Maker terms of use"
+  }
+}

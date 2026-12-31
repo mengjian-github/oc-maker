@@ -1,0 +1,204 @@
+{
+  "title": "OC Maker Pricing – Free OC Creator, Pro, Studio and 7-Day Pass",
+  "description": "OC Maker pricing: the layered OC maker is free with PNG export. Pro, Studio and the 7-Day Pass add 2048 px or 4096 px transparent exports, saved characters and expression packs.",
+  "h1": "OC Maker pricing: free, Pro, Studio and the 7-Day Pass",
+  "heroText": "Oc Maker plans are for people who build original characters and want more than the free PNG: larger transparent exports, a shelf of saved characters and monthly expression packs. Every plan runs the same layered maker in your browser, with its 7 layers of body, face, eyes, hair, outfit, shoes and accessories. Start free at [the OC maker](/) and upgrade when the free export stops being enough.",
+  "ctas": [
+    {
+      "label": "Get Pro for $1.99",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Pick your plan",
+      "body": "Six choices, one for every way an OC gets made. Each plan builds on the free tool; what changes is the size of the file, how many characters you keep and how many expressions you get a month.",
+      "items": [
+        {
+          "title": "Free — $0, no account needed",
+          "body": "The full OC maker on your first screen: a full body character from 7 lockable layers, an independent color palette, hairstyles, outfits and accessories, undo and reset. Export a PNG on a transparent background with the basic character sheet. Upgrade whenever the free export stops fitting your use."
+        },
+        {
+          "title": "Pro — $1.99 for your first month, then $4.99 a month",
+          "body": "You get the paid export in a size that holds up in print and on a poster, saved characters that stay put between sessions, and a monthly expression pack. New customers pay the intro price for the first month; from month two the regular price applies."
+        },
+        {
+          "title": "Pro, billed yearly — $49.99 a year",
+          "body": "The same Pro you get monthly, billed once a year at the equivalent of $4.17 a month. Pick this if you lock in more than a dozen characters a year and would rather not think about it again."
+        },
+        {
+          "title": "Studio — $9.99 a month",
+          "body": "Built for a project with a cast: a larger saved shelf and a bigger monthly expression pack, plus the export size that survives a full-page print or a background-less asset pack. Same 7 layers and same undo as the free tool."
+        },
+        {
+          "title": "Studio, billed yearly — $99.99 a year",
+          "body": "Studio by the year, at the equivalent of $8.33 a month. The best value if the Studio shelf and expression pack are what you actually use."
+        },
+        {
+          "title": "7-Day Pro Pass — $2.99 once",
+          "body": "One week of Pro, no subscription and no renewal. For a character you need finished this week: the paid export, the saved shelf and the expression pack, then it simply ends."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "Everything below is the same on every plan: the 7 layers in the same order, the independent color palette, lock and randomize, undo and reset, the transparent background and the PNG download. The rows that differ are these.",
+      "table": {
+        "caption": "How the plans differ",
+        "columns": [
+          "Free",
+          "Pro",
+          "Studio",
+          "7-Day Pro Pass"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Export size",
+              "PNG on a transparent background",
+              "2048 px",
+              "4096 px"
+            ],
+            "status": "working",
+            "recordKey": "plan-export-size",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Saved characters",
+              "Not saved between sessions",
+              "30",
+              "100"
+            ],
+            "status": "working",
+            "recordKey": "plan-saved-characters",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Expression packs per month",
+              "None",
+              "10",
+              "30"
+            ],
+            "status": "working",
+            "recordKey": "plan-expression-packs",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Billing",
+              "Free",
+              "Monthly or yearly",
+              "Monthly or yearly"
+            ],
+            "status": "working",
+            "recordKey": "plan-billing",
+            "observedAt": "2026-12-30"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Short answers to what people ask before they pay, in the terms the plans are sold on."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does a subscription cost after the first month?",
+      "answer": "Pro's intro price covers the first month only, for new customers. After that the plan renews at its regular price every month until you cancel: $4.99 a month for Pro, or the yearly total if you chose the yearly plan."
+    },
+    {
+      "question": "Can I cancel, and what happens to my characters?",
+      "answer": "You can cancel at any time from your account. Cancelling stops the next charge and the plan stays usable until the end of the period you already paid for. Your saved characters stay in your account; they are simply not added to while the plan lapses."
+    },
+    {
+      "question": "Do you offer refunds?",
+      "answer": "Refunds, and the conditions for them, are set out in the [refund policy](/refund/). If a plan was charged in error or a renewal arrived that you did not expect, write in through the [contact page](/contact/) and say which charge it was."
+    },
+    {
+      "question": "Is the 7-Day Pro Pass a subscription?",
+      "answer": "No. It is one payment that lasts 7 days and never renews. When the week is up the account drops back to the free tool, and the characters you saved during the week stay where they are."
+    },
+    {
+      "question": "Do the layers and the undo stay the same on a paid plan?",
+      "answer": "Yes. Every plan draws from the same 7 layers in the same order, with the same independent color palette, lock and randomize, and undo and reset. What a paid plan adds is the export size, the saved characters and the monthly expression packs."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "OC Maker",
+            "item": "https://ocmaker.link/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://ocmaker.link/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does a subscription cost after the first month?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pro's intro price covers the first month only, for new customers. After that the plan renews at its regular price every month until you cancel: $4.99 a month for Pro, or the yearly total if you chose the yearly plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel, and what happens to my characters?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can cancel at any time from your account. Cancelling stops the next charge and the plan stays usable until the end of the period you already paid for. Your saved characters stay in your account; they are simply not added to while the plan lapses."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer refunds?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Refunds, and the conditions for them, are set out in the refund policy. If a plan was charged in error or a renewal arrived that you did not expect, write in through the contact page and say which charge it was."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the 7-Day Pro Pass a subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It is one payment that lasts 7 days and never renews. When the week is up the account drops back to the free tool, and the characters you saved during the week stay where they are."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do the layers and the undo stay the same on a paid plan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every plan draws from the same 7 layers in the same order, with the same independent color palette, lock and randomize, and undo and reset. What a paid plan adds is the export size, the saved characters and the monthly expression packs."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

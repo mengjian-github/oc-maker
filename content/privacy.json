@@ -1,0 +1,75 @@
+{
+  "title": "Oc Maker Privacy Policy – What the OC Maker Keeps and What It Does Not",
+  "description": "What Oc Maker keeps when you build a character: nothing is uploaded for drawing, there is no AI generation, and account data covers sign-in, saved characters and payments only.",
+  "h1": "Oc Maker privacy policy",
+  "heroText": "Oc Maker draws and exports characters inside your browser, so the only things that reach a server are what a signed-in account needs and what a payment processor needs. This page says which is which.",
+  "ctas": [
+    {
+      "label": "Write to Oc Maker",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "who-is-responsible",
+      "title": "Who is responsible",
+      "body": "Oc Maker is an independent site run by its owner. A message through the [contact page](/contact/) goes to that owner.",
+      "items": [
+        {
+          "title": "Who runs it",
+          "body": "An independent site, run by its owner, with no company behind it and no third-party operator."
+        },
+        {
+          "title": "What is not collected",
+          "body": "No account is needed to use the free tool. No character you draw is uploaded, and no AI service is called."
+        }
+      ]
+    },
+    {
+      "id": "your-character-and-data",
+      "title": "What the tool keeps, and what it does not",
+      "body": "Everything that makes a character happens on your own device. That includes the 7 layers, the color palette, the undo history and the finished PNG.",
+      "items": [
+        {
+          "title": "On your device",
+          "body": "The layers you pick, the lock state and the undo stack stay in the browser's local storage until you clear it. If you never sign in, nothing about the character is sent anywhere."
+        },
+        {
+          "title": "On the server",
+          "body": "Only if you sign in: the address and name on the account, and the characters you save so they are still there on the next device. Saved characters are kept while the account exists."
+        }
+      ]
+    },
+    {
+      "id": "account-and-payment-data",
+      "title": "Account and payment data",
+      "body": "A paid plan means an account, and an account means a few details that have to be stored to keep it working.",
+      "items": [
+        {
+          "title": "Account details",
+          "body": "Email address, sign-in records and saved characters. Kept while the account is open and deleted when the account is closed, or on request."
+        },
+        {
+          "title": "Payment details",
+          "body": "The card is entered on the payment provider's page and is never seen or stored by Oc Maker. The record kept here is that a plan was taken and when."
+        }
+      ]
+    },
+    {
+      "id": "your-rights",
+      "title": "Your rights",
+      "body": "Ask for a copy of the data associated with your account, a correction, or deletion, through the [contact page](/contact/). A request is answered within 30 days. Cookies are described separately in the [cookie policy](/cookies/); the terms of the site are in the [terms of use](/terms/)."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Oc Maker privacy policy"
+  }
+}

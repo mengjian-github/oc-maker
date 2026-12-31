@@ -1,0 +1,660 @@
+/* OC Maker — tool surface + page composition styles.
+   Tokens live in app/styles/site.css (--bg, --surface, --surface-2, --text,
+   --text-muted, --accent, --accent-ink, --on-accent, --secondary, --line,
+   --radius, --radius-control). */
+
+.oc-tool-root {
+  width: 100%;
+}
+
+.oc-workbench {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  align-items: start;
+}
+
+.oc-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background: var(--surface-2, #2b0a16);
+  border-radius: var(--radius-control);
+  padding: 16px 16px 12px;
+}
+
+.oc-stage canvas {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  display: block;
+  border-radius: 10px;
+  background:
+    repeating-conic-gradient(rgba(255, 244, 236, 0.06) 0% 25%, transparent 0% 50%)
+      50% / 22px 22px;
+}
+
+.oc-stage-cap {
+  font-size: 13px;
+  color: var(--text-muted, #e4c9c0);
+  text-align: center;
+  margin: 0;
+}
+
+.oc-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.oc-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.oc-tab {
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.oc-tab:hover {
+  background: rgba(255, 244, 236, 0.08);
+}
+
+.oc-tab[aria-selected="true"] {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: var(--accent);
+  font-weight: 700;
+}
+
+.oc-tab:focus-visible,
+.oc-chip:focus-visible,
+.oc-swatch:focus-visible,
+.oc-btn:focus-visible,
+.oc-lock:focus-visible,
+.oc-linkbtn:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.oc-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: rgba(255, 244, 236, 0.04);
+  border-radius: var(--radius-control);
+  padding: 14px;
+}
+
+.oc-detail-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.oc-detail-head h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.oc-detail-hint {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted, #e4c9c0);
+}
+
+.oc-lock {
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.oc-lock:hover {
+  background: rgba(255, 244, 236, 0.1);
+}
+
+.oc-lock[aria-pressed="true"] {
+  background: var(--secondary, #e0688c);
+  border-color: var(--secondary, #e0688c);
+  color: #2a0a14;
+  font-weight: 700;
+}
+
+.oc-group-label {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted, #e4c9c0);
+  margin: 0;
+}
+
+.oc-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.oc-chip {
+  min-height: 38px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.oc-chip:hover {
+  background: rgba(255, 244, 236, 0.08);
+}
+
+.oc-chip[aria-pressed="true"] {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+  font-weight: 700;
+}
+
+.oc-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.oc-swatch {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  padding: 0;
+  cursor: pointer;
+}
+
+.oc-swatch[aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.oc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.oc-btn {
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: var(--radius-control, 10px);
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.oc-btn:hover {
+  background: rgba(255, 244, 236, 0.1);
+}
+
+.oc-btn:active {
+  background: rgba(255, 244, 236, 0.18);
+}
+
+.oc-btn[aria-disabled="true"],
+.oc-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.oc-btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+}
+
+.oc-btn-primary:hover {
+  background: #ffd35c;
+  border-color: #ffd35c;
+}
+
+.oc-btn-primary:active {
+  background: #d9a62c;
+  border-color: #d9a62c;
+}
+
+.oc-linkbtn {
+  min-height: 44px;
+  padding: 8px 4px;
+  background: none;
+  border: 0;
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.oc-linkbtn:hover {
+  color: var(--accent);
+}
+
+.oc-status {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--text-muted, #e4c9c0);
+  min-height: 1.4em;
+}
+
+.oc-locknote {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted, #e4c9c0);
+}
+
+/* ---- page composition ---- */
+.oc-page {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.oc-wrap {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.oc-hero {
+  padding: 20px 0 28px;
+}
+
+.oc-hero h1 {
+  margin: 0 0 16px;
+  font-family: var(--font-display, "Young Serif", Georgia, serif);
+  font-weight: 400;
+  font-size: clamp(1.6rem, 2.6vw, 2.35rem);
+  line-height: 1.15;
+  text-wrap: balance;
+  text-align: center;
+}
+
+.oc-lead {
+  max-width: 68ch;
+  margin: 20px auto 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text);
+  text-wrap: pretty;
+}
+
+.oc-section {
+  padding: 32px 0;
+  border-top: 1px solid var(--line);
+}
+
+.oc-section:first-of-type {
+  border-top: 0;
+}
+
+.oc-section h2 {
+  margin: 0 0 12px;
+  font-family: var(--font-display, "Young Serif", Georgia, serif);
+  font-weight: 400;
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.oc-prose {
+  max-width: 72ch;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--text);
+  text-wrap: pretty;
+}
+
+.oc-prose p {
+  margin: 0 0 12px;
+}
+
+.oc-prose a,
+.oc-section a,
+.oc-lead a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+.oc-items {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.oc-items li {
+  background: var(--surface);
+  border-radius: var(--radius-control);
+  padding: 16px 18px;
+}
+
+.oc-items h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.oc-items p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--text-muted, #e8d3cb);
+}
+
+.oc-steps {
+  margin: 14px 0 0;
+  padding-left: 1.3em;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.oc-steps li {
+  margin-bottom: 8px;
+  max-width: 72ch;
+}
+
+.oc-table-wrap {
+  margin-top: 16px;
+  overflow-x: auto;
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.oc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.oc-table caption {
+  text-align: left;
+  padding: 12px 16px 0;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.oc-table th,
+.oc-table td {
+  padding: 10px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.oc-table th {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.oc-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.oc-table-note {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--text-muted, #e4c9c0);
+}
+
+.oc-faq {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 78ch;
+}
+
+.oc-faq details {
+  background: var(--surface);
+  border-radius: var(--radius-control);
+  padding: 14px 18px;
+}
+
+.oc-faq summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 16px;
+  min-height: 24px;
+}
+
+.oc-faq p {
+  margin: 10px 0 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-muted, #e8d3cb);
+}
+
+.oc-closing {
+  padding: 36px 0 48px;
+  text-align: center;
+}
+
+.oc-closing h2 {
+  margin: 0 0 8px;
+  font-family: var(--font-display, "Young Serif", Georgia, serif);
+  font-weight: 400;
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+}
+
+.oc-closing p {
+  margin: 0 auto 18px;
+  max-width: 60ch;
+  color: var(--text-muted, #e4c9c0);
+}
+
+/* ---- pricing ---- */
+.oc-toggle {
+  display: inline-flex;
+  gap: 6px;
+  padding: 5px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  margin: 8px 0 22px;
+}
+
+.oc-toggle button {
+  min-height: 40px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.oc-toggle button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.oc-plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+.oc-plan {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.oc-plan-reco {
+  border: 2px solid var(--accent);
+}
+
+.oc-plan h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.oc-plan-price {
+  font-family: var(--font-display, "Young Serif", Georgia, serif);
+  font-size: 34px;
+  line-height: 1.05;
+  margin: 0;
+}
+
+.oc-plan-price small {
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text-muted, #e4c9c0);
+}
+
+.oc-plan-note {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted, #e4c9c0);
+  line-height: 1.5;
+}
+
+.oc-plan ul {
+  margin: 0;
+  padding-left: 1.2em;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text);
+  flex: 1;
+}
+
+.oc-plan li {
+  margin-bottom: 6px;
+}
+
+.oc-plan .oc-btn {
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---- contact form ---- */
+.oc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 620px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin-top: 12px;
+}
+
+.oc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.oc-field label {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.oc-field input,
+.oc-field textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 16px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.oc-field textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.oc-field input:focus-visible,
+.oc-field textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.oc-form-status {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-muted, #e4c9c0);
+  min-height: 1.3em;
+}
+
+@media (max-width: 780px) {
+  .oc-workbench {
+    grid-template-columns: 1fr;
+    padding: 14px;
+  }
+  .oc-stage canvas {
+    max-width: 240px;
+  }
+  .oc-hero {
+    padding: 12px 0 18px;
+  }
+  .oc-lead {
+    margin-top: 14px;
+    font-size: 16px;
+  }
+  .oc-section {
+    padding: 24px 0;
+  }
+}

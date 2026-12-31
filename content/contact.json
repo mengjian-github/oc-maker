@@ -1,0 +1,67 @@
+{
+  "title": "Contact Oc Maker – Report a Problem or Ask About a Plan",
+  "description": "Write to Oc Maker about a result that looks wrong, a feature the OC maker is missing, a Pro or Studio billing question, or a privacy request. Say what you did and what you expected.",
+  "h1": "Contact Oc Maker",
+  "heroText": "Send a message with the form on this page. It is the one way to reach Oc Maker, and the reply goes back to the address you type in.",
+  "ctas": [
+    {
+      "label": "Send a message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write in about",
+      "body": "Every kind of message lands in the same place, but a message that says what it is about and what happened gets answered faster. Here is what to include for each kind.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Tell me the layers you had set — face shape, hairstyles, outfit, accessories and the color palette you were using — and what the export looked like against what you expected. Your browser and device help too."
+        },
+        {
+          "title": "A feature the OC maker is missing",
+          "body": "Name the layer or option and describe the character you were trying to finish. A feature request carries far more weight when I can see the OC behind it."
+        },
+        {
+          "title": "A Pro or Studio question",
+          "body": "A plan, billing, cancel and refund question: name the plan and the date of the charge. Refund conditions themselves are in the [refund policy](/refund/)."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Ask for your account and saved characters to be deleted. Say which account, and give the email address you signed up with so the right one is found. What is kept and for how long is in the [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "what-this-cannot-help-with",
+      "title": "What Oc Maker cannot help with",
+      "body": "Oc Maker is an independent site and an original layered character maker, so there are messages it cannot act on. If your question is about a different site, or about a picture the site did not draw, it is not something this inbox can answer.",
+      "items": [
+        {
+          "title": "Art that is not yours",
+          "body": "Each layer here is original art drawn for Oc Maker, so I cannot change art from another maker, remove a watermark, or give permission for someone else's character."
+        },
+        {
+          "title": "Drawing requests and commissions",
+          "body": "The tool makes characters, not illustrations. Writing to ask for custom art made from your character is not something that gets done."
+        },
+        {
+          "title": "Account recovery by message",
+          "body": "Sign-in details are not reset by a message. The answer to the address on the account is where a reset goes."
+        }
+      ]
+    },
+    {
+      "id": "how-to-reach",
+      "title": "How to reach Oc Maker",
+      "body": "Fill in the form with your address and your message, and the details above that matter for it. A message that says what it is about, with one clear question, is the easiest kind to answer."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact Oc Maker"
+  }
+}

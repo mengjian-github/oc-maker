@@ -1,0 +1,16 @@
+{
+  "name": "Oc Maker",
+  "short_name": "Oc Maker",
+  "description": "Build a full-body OC layer by layer in your browser: face, eyes, hair, outfit, accessories, colors. Lock, randomize, undo, then download a PNG and a character sheet.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#3a0e1e",
+  "theme_color": "#3a0e1e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

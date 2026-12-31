@@ -1,0 +1,59 @@
+{
+  "title": "Oc Maker Cookie Policy – What Cookies the OC Maker Uses",
+  "description": "How Oc Maker uses cookies: a few needed to keep an account signed in and to take a payment, and a stored preference for the layer choices. No advertising trackers.",
+  "h1": "Oc Maker cookie policy",
+  "heroText": "Oc Maker uses a small number of cookies, and none of them follow you to other sites. This page lists what stays in your browser and why.",
+  "ctas": [
+    {
+      "label": "Write to Oc Maker",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-set",
+      "title": "What Oc Maker sets",
+      "body": "Cookies here fall into a few jobs, and no cookie is set to sell your data.",
+      "items": [
+        {
+          "title": "Necessary",
+          "body": "A session cookie keeps you signed in and remembers which plan the account is on. Without it you could not save a character or reach a paid export."
+        },
+        {
+          "title": "Preference",
+          "body": "The layer choices, the lock state and the undo history stay in your browser's local storage so a reload does not throw your character away. Clearing site data removes them."
+        },
+        {
+          "title": "Payment",
+          "body": "The payment provider sets its own cookie during checkout to remember one purchase through to completion. It is gone once the purchase settles."
+        }
+      ]
+    },
+    {
+      "id": "what-is-not-set",
+      "title": "What is not set",
+      "body": "No advertising or analytics cookie is used to profile you across sites.",
+      "items": [
+        {
+          "title": "No ad trackers",
+          "body": "There is no third-party ad network on Oc Maker, and no pixel that follows you to other sites."
+        },
+        {
+          "title": "No analytics on the canvas",
+          "body": "What you draw is not tracked. The pixels of your character are made in your browser and never leave it."
+        }
+      ]
+    },
+    {
+      "id": "controlling-cookies",
+      "title": "Controlling cookies",
+      "body": "Blocking or clearing cookies in your browser works, at the cost of the sign-in and the saved character. What Oc Maker keeps, and how to ask for it to be deleted, is in the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Oc Maker cookie policy"
+  }
+}
