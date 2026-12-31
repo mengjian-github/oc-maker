@@ -640,7 +640,16 @@ export async function handleApi(request, env) {
   const method = request.method.toUpperCase();
   const allow = (methods) => (methods.includes(method) ? null : json({ ok: false, error: "method_not_allowed" }, 405));
 
-  if (pathname === "/api/contact" || pathname === "/api/_site/contact") {
+  if (pathname === "/api/auth/config") {
+      return json({ sign_in_ready: false, unified_broker: false, providers: [] });
+    }
+    if (pathname === "/api/auth/me") {
+      return json({ signedIn: false, user: null }, 401);
+    }
+    if (pathname === "/api/auth/logout") {
+      return json({ ok: true });
+    }
+    if (pathname === "/api/contact" || pathname === "/api/_site/contact") {
     const bad = allow(["POST"]);
     if (bad) return bad;
     return handleContact(request, env);

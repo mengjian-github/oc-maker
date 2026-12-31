@@ -13,6 +13,7 @@
   --rose: #e0688c;
   --cream: #fff4ec;
   --ink: #2a0d18;
+  --on-accent: #2a0d18;
   --r-lg: 14px;
   --r-md: 10px;
   --r-ctl: 8px;
@@ -59,7 +60,18 @@ img, svg { max-width: 100%; }
   border-radius: 0 0 var(--r-ctl) 0;
   font-weight: 700;
 }
-.ss-skip:focus { left: 0; }
+.ss-skip { left: 0; transform: translateY(-120%); transition: transform 0.12s ease; }
+.ss-skip:focus, .ss-skip:focus-visible { transform: none; }
+
+a.oc-btn-primary,
+a.oc-btn-primary:hover,
+a.oc-btn-primary:visited,
+a.oc-btn-primary:focus { color: var(--ink); }
+
+main a:not(.oc-btn):not(.oc-linkbtn),
+.oc-section a:not(.oc-btn):not(.oc-linkbtn),
+.oc-prose a,
+[data-prose-link] { text-decoration: underline; text-underline-offset: 2px; }
 
 .oc-shell { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
 .oc-section { padding: 44px 0; }
@@ -570,6 +582,20 @@ img, svg { max-width: 100%; }
 
 /* offer / paywall cards from @/components/Paywall inherit the site tokens */
 .oc-paywall-slot { margin-top: 16px; }
+
+/* pricing CTA colour guard: keep the checkout label readable on its own fill */
+.oc-plan a.oc-plan-cta {
+  background: var(--surface-ink);
+  color: var(--cream);
+  border-color: var(--line);
+  text-decoration: none;
+}
+.oc-plan a.oc-plan-cta:hover { background: var(--surface-ink); color: var(--accent); border-color: var(--accent); }
+.oc-plan a.oc-plan-cta.oc-btn-primary { background: var(--accent); color: var(--ink); border-color: var(--accent); }
+.oc-plan a.oc-plan-cta.oc-btn-primary:hover { background: var(--accent-deep); color: var(--ink); border-color: var(--accent-deep); }
+
+/* keep reading lines at a comfortable measure */
+.oc-prose p, .oc-lede, .oc-page-head p, .oc-hero-lede { max-width: 80ch; }
 
 /* reduced motion */
 @media (prefers-reduced-motion: reduce) {

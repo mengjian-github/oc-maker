@@ -369,7 +369,7 @@ export default function OcStudioTool({ canvasLabel }: OcStudioToolProps) {
           </div>
 
           <div className="oc-actions">
-            <button type="button" className="oc-btn oc-btn-primary" onClick={onRandomise}>
+            <button type="button" className="oc-btn" onClick={onRandomise}>
               Randomise rest
             </button>
             <button
@@ -391,7 +391,9 @@ export default function OcStudioTool({ canvasLabel }: OcStudioToolProps) {
           <div className="oc-actions">
             <button
               type="button"
-              className="oc-btn oc-btn-primary"
+              className="oc-btn oc-btn-primary ss-primary"
+              data-primary=""
+              data-tool-action="export"
               onClick={onDownloadPng}
             >
               Download transparent PNG

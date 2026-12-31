@@ -90,6 +90,18 @@ export function SiteHeader({ config, currentPath }: SiteChromeProps) {
 
   const cfg: ChromeConfig = config ?? {};
   const nav: NavEntry[] = config && config.nav && config.nav.length ? config.nav : FALLBACK_NAV;
+  // The brand already links to "/" on the same row, and Contact is always
+  // reachable; keep one entry per destination (phone drawer included).
+  const seenHrefs = new Set<string>(["/"]);
+  const headerNav: NavEntry[] = [];
+  for (const entry of nav) {
+    if (seenHrefs.has(entry.href)) continue;
+    seenHrefs.add(entry.href);
+    headerNav.push(entry);
+  }
+  if (!seenHrefs.has("/contact/")) {
+    headerNav.push({ label: t.footerContact, href: "/contact/" });
+  }
   const brandName = cfg.brandName || cfg.siteName || cfg.name || t.brandName;
   const logo = config ? config.brandLogo : undefined;
   const logoUrl = typeof logo === "string" ? logo : logo && typeof logo === "object" ? logo.src : undefined;
@@ -98,7 +110,12 @@ export function SiteHeader({ config, currentPath }: SiteChromeProps) {
   return (
     <header className="oc-header" data-site-header>
       <div className="oc-header-inner">
-        <a className="oc-brand" href="/" aria-label={`${brandName} home`}>
+        <a
+          className="oc-brand"
+          href="/"
+          aria-label={`${brandName} home`}
+          aria-current={isCurrent("/", path) ? "page" : undefined}
+        >
           {logoUrl ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img
@@ -114,7 +131,7 @@ export function SiteHeader({ config, currentPath }: SiteChromeProps) {
           <span>{brandName}</span>
         </a>
         <nav className="oc-nav" aria-label={t.navLabel}>
-          {nav.map((entry) => (
+          {headerNav.map((entry) => (
             <a
               key={entry.href}
               href={entry.href}
@@ -123,9 +140,6 @@ export function SiteHeader({ config, currentPath }: SiteChromeProps) {
               {entry.label}
             </a>
           ))}
-          <a href="/contact/" aria-current={isCurrent("/contact/", path) ? "page" : undefined}>
-            {t.footerContact}
-          </a>
         </nav>
         <div className="oc-header-right">
           <span className="oc-account-slot">
@@ -144,7 +158,7 @@ export function SiteHeader({ config, currentPath }: SiteChromeProps) {
       </div>
       <div id={drawerId} className={`oc-drawer${open ? " is-open" : ""}`}>
         <div className="oc-drawer-links">
-          {[...nav, { label: t.footerContact, href: "/contact/" }].map((entry) => (
+          {headerNav.map((entry) => (
             <a
               key={`drawer-${entry.href}`}
               className="oc-nav-link"

@@ -36,7 +36,11 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           </div>
         </section>
 
-        <ContentSections sections={sections} />
+        <ContentSections
+          sections={sections.map((s) =>
+            s.id === "tool" ? { ...s, id: "how-the-studio-works" } : s,
+          )}
+        />
 
         {faq.length > 0 ? (
           <section className="oc-section oc-faq-section" aria-labelledby="oc-home-faq">
