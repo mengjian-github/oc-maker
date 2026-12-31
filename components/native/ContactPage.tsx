@@ -1,15 +1,18 @@
-import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import { SiteHeader, SiteFooter, type SiteChromeProps } from "@/components/site/SiteChrome";
 import { ContentSections, richText } from "./ContentSections";
-import ContactForm from "./ContactForm";
+import { ContactForm } from "./ContactForm";
+import { uiStringsFor } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "./registry";
 
 export function ContactPage({ route, content, config }: NativeRouteProps) {
+  const t = uiStringsFor((config as { language?: string }).language || "en");
+  const chrome = config as unknown as SiteChromeProps["config"];
   return (
     <>
       <a className="ss-skip" href="#main">
-        Skip to content
+        {t.skipToContent}
       </a>
-      <SiteHeader config={config as never} currentPath={route.path} />
+      <SiteHeader config={chrome} currentPath={route.path} />
       <main id="main" className="oc-main">
         <section className="oc-page-head">
           <div className="oc-wrap">
@@ -19,12 +22,12 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
         </section>
         <section className="oc-section oc-section-contact" id="contact-form">
           <div className="oc-wrap">
-            <ContactForm />
+            <ContactForm t={t} />
           </div>
         </section>
         <ContentSections sections={content.sections ?? []} />
       </main>
-      <SiteFooter config={config as never} />
+      <SiteFooter config={chrome} />
     </>
   );
 }

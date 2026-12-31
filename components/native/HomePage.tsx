@@ -32,7 +32,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
               {content.h1}
             </h1>
             <OcStudioTool canvasLabel={str(t, "toolCanvasLabel", "Character preview")} />
-            {content.heroText ? <p className="oc-hero-lede">{content.heroText}</p> : null}
+            {content.heroText ? <p className="oc-hero-lede">{renderCopy(content.heroText)}</p> : null}
           </div>
         </section>
 
@@ -68,4 +68,22 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
       <SiteFooter config={chrome} />
     </>
   );
+}
+
+
+function renderCopy(value: string) {
+  const text = String(value ?? "");
+  const chunks = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\))/g);
+  return chunks.map((chunk, index) => {
+    const bold = /^\*\*([^*]+)\*\*$/.exec(chunk);
+    if (bold) return <strong key={index}>{bold[1]}</strong>;
+    const link = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(chunk);
+    if (!link) return chunk;
+    const label = link[1];
+    const href = link[2];
+    if (href.startsWith("https://")) {
+      return <a key={index} href={href} data-prose-link="" rel="nofollow noopener" target="_blank">{label}</a>;
+    }
+    return <a key={index} href={href} data-prose-link="">{label}</a>;
+  });
 }
