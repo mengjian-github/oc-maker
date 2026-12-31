@@ -78,7 +78,7 @@
 }
 
 .oc-tab[aria-selected="true"] {
-  background: rgba(245, 193, 60, 0.18);
+  background: transparent;
   color: var(--accent);
   border-color: var(--accent);
   font-weight: 700;
@@ -138,9 +138,9 @@
 }
 
 .oc-lock[aria-pressed="true"] {
-  background: var(--secondary, #e0688c);
-  border-color: var(--secondary, #e0688c);
-  color: #2a0a14;
+  background: transparent;
+  border-color: var(--accent);
+  color: var(--accent);
   font-weight: 700;
 }
 
@@ -175,7 +175,7 @@
 }
 
 .oc-chip[aria-pressed="true"] {
-  background: rgba(245, 193, 60, 0.18);
+  background: transparent;
   color: var(--accent);
   border-color: var(--accent);
   font-weight: 700;
