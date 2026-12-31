@@ -249,13 +249,13 @@ async function handleEvent(request, env) {
   }
   if (env.SHIPSITE_EVENT_VERSION) props.site_version_id = env.SHIPSITE_EVENT_VERSION;
   else if (!props.site_version_id) props.site_version_id = null;
-  if (!env.DB) return json({ ok: true, stored: false });
+  if (!env.DB) return json({ ok: false, error: "events_not_configured" }, 503);
   try {
-    await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, sid, created_at) VALUES (?, ?, ?, ?, ?, ?)")
-      .bind(newId("evt_"), name, path, JSON.stringify(props), sid, new Date().toISOString())
+    await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)")
+      .bind(newId("evt_"), name, path, JSON.stringify(props), new Date().toISOString(), sid)
       .run();
   } catch {
-    return json({ ok: true, stored: false });
+    return json({ ok: false, error: "event_store_failed" }, 500);
   }
   return json({ ok: true, stored: true });
 }
@@ -336,8 +336,8 @@ async function handlePayPlan() {
 async function insertEvent(env, name, path, props, sid = "") {
   if (!env.DB) return;
   try {
-    await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, sid, created_at) VALUES (?, ?, ?, ?, ?, ?)")
-      .bind(newId("evs_"), name, path, JSON.stringify(props), sid, new Date().toISOString())
+    await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)")
+      .bind(newId("evs_"), name, path, JSON.stringify(props), new Date().toISOString(), sid)
       .run();
   } catch {
     /* event storage is best effort */

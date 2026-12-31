@@ -13,10 +13,10 @@ CREATE TABLE IF NOT EXISTS shipsite_events (
   name TEXT,
   path TEXT,
   props TEXT,
-  sid TEXT,
-  created_at TEXT
+  occurred_at TEXT,
+  sid TEXT
 );
-CREATE INDEX IF NOT EXISTS idx_shipsite_events_name ON shipsite_events (name, created_at);
+CREATE INDEX IF NOT EXISTS idx_shipsite_events_name ON shipsite_events (name, occurred_at);
 
 CREATE TABLE IF NOT EXISTS shipsite_orders (
   order_id TEXT PRIMARY KEY,
