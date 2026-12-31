@@ -143,10 +143,10 @@ export function FaqList({ faq }: { faq: FaqItem[] }) {
   return (
     <div className="oc-faq">
       {faq.map((item, i) => (
-        <details key={i}>
-          <summary>{item.question}</summary>
+        <div key={i} className="oc-faq-item">
+          <h3 className="oc-faq-q">{item.question}</h3>
           <p>{richText(item.answer)}</p>
-        </details>
+        </div>
       ))}
     </div>
   );

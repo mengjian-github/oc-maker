@@ -2,7 +2,7 @@
   "title": "OC Maker – Free Layered OC Creator, No Sign-Up, PNG Export",
   "description": "Build an OC layer by layer: face, eyes, hair, outfit, accessories, colors. Lock a layer, randomize the rest, undo, download a PNG and a character sheet. Free, no sign-up.",
   "h1": "OC Maker – build a full-body original character in your browser",
-  "heroText": "Oc Maker is a free, browser-based character creator: stack a body, a face shape, eyes, hair, an outfit, shoes and accessories, change each layer's colour, then download a transparent PNG and a short character sheet. Nothing is uploaded and no account is needed to download.",
+  "heroText": "OC Maker is a free, browser-based character creator: stack a body, a face shape, eyes, hair, an outfit, shoes and accessories, change each layer's colour, then download a transparent PNG and a short character sheet. Nothing is uploaded and no account is needed to download.",
   "ctas": [
     {
       "label": "Download transparent PNG",
@@ -19,14 +19,14 @@
     {
       "id": "studio-panel",
       "title": "Build the character",
-      "body": "The working OC maker opens as one bounded panel: the figure in the middle, the layers down the side. Every change lands on the canvas as you make it, so the character you see is the character you download.",
+      "body": "The working OC maker opens as one bounded panel: the figure in the middle, the layers down the side. Every change lands on the OC Maker canvas as you make it, so the character you see is the character you download.",
       "items": [
         {
-          "title": "The canvas",
+          "title": "The OC Maker canvas",
           "body": "Your full body figure, with a transparent background behind it. Zoom out to check the silhouette as a shape before you commit to a download."
         },
         {
-          "title": "The layer list",
+          "title": "The OC Maker layer list",
           "body": "Body, face shape, eyes, hair, outfit, shoes and accessories, in the order they stack. Click a layer to open its options; click again to close it."
         },
         {
@@ -43,15 +43,15 @@
         },
         {
           "title": "A character starts as a body",
-          "body": "On first load the canvas shows the base body alone, with a plain face and no hair, outfit or accessories. Nothing is preselected to look finished, so the first choice you make is genuinely yours."
+          "body": "On first load the OC Maker canvas shows the base body alone, with a plain face and no hair, outfit or accessories. Nothing is preselected to look finished, so the first choice you make is genuinely yours."
         },
         {
-          "title": "Where the tool sits",
-          "body": "The canvas, the layer list and the download buttons are all on this page, one screen down. There is no wizard, no sign-in wall and no step to skip before a figure appears, so a visitor lands on an OC maker that already works."
+          "title": "Where OC Maker sits",
+          "body": "The OC Maker canvas, the layer list and the download buttons are all on this page, one screen down. There is no wizard, no sign-in wall and no step to skip before a figure appears, so a visitor lands on an OC maker that already works."
         },
         {
           "title": "On a small screen",
-          "body": "The same layered creator runs on a phone browser, with the layer list under the figure instead of beside it. A character built on a laptop can be rebuilt on a phone in the same order, since every option is reachable from either."
+          "body": "The same layered creator runs on a phone browser, with the OC Maker layer list under the figure instead of beside it. A character built on a laptop can be rebuilt on a phone in the same order, since every option is reachable from either."
         },
         {
           "title": "What a visitor can pick first",
@@ -62,7 +62,7 @@
     {
       "id": "worked-example",
       "title": "A full character, layer by layer",
-      "body": "This is a real build, in the order the panels are stacked. Follow it once and you have a character of your own; the next time you can skip straight to the layers you care about. For the full step-by-step order from body to export, read [the OC design guide](/how-to-make-an-oc/).",
+      "body": "This is a real OC Maker build, in the order the panels are stacked. Follow it once in OC Maker and you have a character of your own; the next time you can skip straight to the layers you care about. For the full step-by-step order from body to export, read [the OC design guide](/how-to-make-an-oc/) beside OC Maker. The OC Maker walk-through below uses one pick per layer. Keep the OC Maker panel order in mind as you read.",
       "items": [
         {
           "title": "The starting point",
@@ -74,11 +74,11 @@
         },
         {
           "title": "What to check on the way",
-          "body": "At each step the canvas shows the result before you move on. If a layer overlaps something you liked, undo one step and pick a different option rather than starting over."
+          "body": "At each step the OC Maker canvas shows the result before you move on. If a layer overlaps something you liked, undo one step and pick a different option rather than starting over."
         },
         {
           "title": "What this build cannot do",
-          "body": "There is no face editor with sliders for the nose, no pose change beyond the draws on offer, and no upload of your own drawings. Those are not what this creator is for."
+          "body": "There is no face editor with sliders for the nose, no pose change beyond the draws on offer, and no upload of your own drawings. Those are not what OC Maker is for."
         },
         {
           "title": "Why the order matters",
@@ -86,7 +86,7 @@
         },
         {
           "title": "Where the example stops",
-          "body": "This walk-through covers one figure from an empty body to a finished download. It does not list every layer option the tool carries; the panels scroll, so the examples here are one pick per layer, not the full set."
+          "body": "This walk-through covers one figure from an empty body to a finished download. It does not list every layer option OC Maker carries; the panels scroll, so the examples here are one pick per layer, not the full set."
         },
         {
           "title": "A second build, different choices",
@@ -128,7 +128,7 @@
         },
         {
           "title": "Read the character sheet back",
-          "body": "Open the files you downloaded. The sheet should list the same face, eyes, hair, outfit and accessories that are on the canvas. If a layer name is missing, check whether that layer was set at all before you download again."
+          "body": "Open the files you downloaded. The sheet should list the same face, eyes, hair, outfit and accessories that are on the OC Maker canvas. If a layer name is missing, check whether that layer was set at all before you download again."
         },
         {
           "title": "Keep the face, swap the hair",
@@ -143,7 +143,7 @@
     {
       "id": "layers",
       "title": "Layers you can change on their own",
-      "body": "Each part of the figure is its own layer, so changing hairstyles never touches the face, and changing outfits never moves the eyes. That is what separates this character creator from a single flat sticker. In this OC maker the layer list runs in the order the parts stack, top to bottom on the canvas.",
+      "body": "Each part of the figure in OC Maker is its own layer, so changing hairstyles never touches the face, and changing outfits never moves the eyes. That is what separates the OC Maker character creator from a single flat sticker. In this OC Maker the layer list runs in the order the parts stack, top to bottom on the canvas. OC Maker keeps each part separate so one choice cannot flatten another. The OC Maker layer list is the map of the figure.",
       "items": [
         {
           "title": "Body",
@@ -183,14 +183,14 @@
         },
         {
           "title": "Reusing a layer across figures",
-          "body": "Because the layers belong to the tool rather than to one character, the same body and face shape can sit under any outfit or hairstyle. Build the figure you want, then change one layer at a time to spin it into a squad of related characters."
+          "body": "Because the layers belong to OC Maker rather than to one character, the same body and face shape can sit under any outfit or hairstyle. Build the figure you want, then change one layer at a time to spin it into a squad of related characters."
         }
       ]
     },
     {
       "id": "lock-and-randomize",
       "title": "Lock what you like, randomize the rest",
-      "body": "Not sure what to change? Lock the layers that are already right and roll everything else. An OC maker that locks per layer lets you keep the parts that work while the figure changes around them.",
+      "body": "Not sure what to change in OC Maker? Lock the layers that are already right and roll everything else. An OC Maker that locks per layer lets you keep the parts that work while the figure changes around them. The OC Maker lock keeps your best choices fixed. Roll the rest in OC Maker and compare the result.",
       "items": [
         {
           "title": "Good layers to lock",
@@ -236,14 +236,14 @@
         },
         {
           "title": "Undo or reset",
-          "body": "Undo steps back one change at a time. Reset clears the canvas back to the first body, and you begin again from nothing."
+          "body": "Undo steps back one change at a time. Reset clears the OC Maker canvas back to the first body, and you begin again from nothing."
         }
       ]
     },
     {
       "id": "export",
       "title": "What you get when you download",
-      "body": "Two files leave the browser: the figure, and the character sheet that names it. Neither leaves your device, and neither is held on a server you have to wait for.",
+      "body": "Two files leave the OC Maker browser: the figure, and the character sheet that names it. Neither leaves your device, and neither is held on a server you have to wait for. OC Maker exports both from the same panel. Keep the OC Maker PNG and sheet together.",
       "items": [
         {
           "title": "Transparent PNG",
@@ -259,7 +259,7 @@
         },
         {
           "title": "If a download fails",
-          "body": "Reopen the Export panel and download again. The canvas is still there, so nothing you built is lost. If it happens twice for the same figure, the [contact page](/contact/) takes the details."
+          "body": "Reopen the Export panel and download again. The OC Maker canvas is still there, so nothing you built is lost. If it happens twice for the same figure, the [contact page](/contact/) takes the details."
         },
         {
           "title": "What the free download covers",
@@ -294,7 +294,7 @@
         },
         {
           "title": "Yours to use",
-          "body": "Every layer is Oc Maker's own original art, and the character you assemble is yours to download and use."
+          "body": "Every layer is OC Maker's own original art, and the character you assemble is yours to download and use."
         },
         {
           "title": "Not a replacement for drawing",
@@ -323,6 +323,446 @@
       ]
     },
     {
+      "id": "oc-glossary",
+      "title": "OC-making glossary: the words used at the OC Maker canvas",
+      "body": "Every hobby carries its own shorthand, and OC Maker knows character making is no different. Before you pick a single layer in OC Maker, it helps to know what the tool and the wider community mean by the words they use. The OC Maker glossary below covers the canvas, the export and the way characters are discussed once they exist. None of them are rules you have to obey in OC Maker. In OC Maker they are handles for talking about a picture you built, so that when someone asks which palette a character uses or whether a piece of art is canon, you can answer plainly. Keep this OC Maker list open in another tab while you build your first character, and the vocabulary will stick faster than reading it straight through. Most of the words are ordinary English borrowed for a specific job, and OC Maker uses them the same way. Once you have seen them used in OC Maker they are hard to forget. Sketch, palette, render and token all pull double duty in other art hobbies, so OC Maker lets context decide. OC Maker keeps the same terms close to the canvas so each choice has a name.",
+      "items": [
+        {
+          "title": "Original character (OC)",
+          "body": "An original character is one you invented rather than borrowed from an existing story, game or show. The label matters mostly when you share the figure online: it tells readers that the design, name and history belong to you. Building an OC in OC Maker is simply stacking a body, face, eyes, hair, outfit, shoes and accessories until the figure matches the person in your head. Write the name, age and one-line origin beside the drawing."
+        },
+        {
+          "title": "Canon",
+          "body": "Canon is the set of details that are true about your character. If her hair is teal in every picture, teal is canon; a one-off rose wig is not. Keeping canon small makes characters easier to draw twice, and the character sheet is a convenient place to write down the layer names and colours that count as canon for this figure. Anything you have not written down is yours to alter later without argument."
+        },
+        {
+          "title": "Layer",
+          "body": "A layer is one part of the figure that can be chosen separately: body, face shape, eyes, hair, outfit, shoes and accessories. Layers stack in a fixed order, so shoes sit above the body and accessories sit on top of everything. Changing a layer never disturbs the layers around it, which is why you can cycle through every hair option without losing the outfit you already chose. Turn a layer off and on to see how much shape it adds."
+        },
+        {
+          "title": "Silhouette",
+          "body": "The silhouette is the shape the figure makes when it is reduced to a single flat colour. If the character is still recognisable as a dark shape, the design will read at a distance on a token, a thumbnail or a phone screen. Check the silhouette by half closing your eyes or zooming the OC Maker canvas out until details drop away and only the outline remains. Pale figures can also be checked against a dark paper background."
+        },
+        {
+          "title": "Palette",
+          "body": "A palette is the small set of colours a character uses, across skin, hair, eyes, cloth, shoes and accessories. A tight palette of two or three hues plus a neutral makes a figure look deliberate, while a different hue in every layer can make the layers look borrowed from different characters. OC Maker offers a named swatch set for each layer, so palette choices are always words you can repeat later. Keep it to five swatches or fewer."
+        },
+        {
+          "title": "Swatch",
+          "body": "A swatch is one of the named colour squares offered for a layer: Ink, Chestnut, Butter, Rose, Teal and Silver for hair, for example, or Wine, Teal, Ochre, Slate, Butter, Rose and Cream for cloth. Because each swatch has a name, you can describe a character in words, such as teal eyes and an ochre tunic, and reproduce the same look later without matching pixels by eye. Write the swatch names, never hex codes, in shared notes."
+        },
+        {
+          "title": "Base body",
+          "body": "The base body is the figure before any other layer is added, showing a plain face with no hair, outfit or accessories. Everything else sits on top of it, so the body choice quietly shapes every later decision, from how long a cloak looks to how heavy boots seem. Choose it first and the rest of the layers will feel more stable. Every hairstyle and boot is drawn to fit this stance, so the body choice changes the whole fit."
+        },
+        {
+          "title": "Proportion",
+          "body": "Proportion describes how the head relates to the rest of the body, and it is the main thing the body layer adjusts. Tall, Short, Standard and Sturdy each shift the figure's build and stance, which changes how the eye reads age, strength and role. A large head and short limbs read younger and more stylised; a longer body reads older and calmer. Measure the figure in heads: four reads childlike, seven reads adult on the OC Maker canvas."
+        },
+        {
+          "title": "Lock layer",
+          "body": "The lock holds a layer's current choice so it stays put while you try other options elsewhere. Use it when you are happy with the outfit but still testing hair, or when the shoes are settled and you want to cycle accessories without disturbing them. Locking is a convenience, not a commitment: the same control releases the layer again whenever you want to change it. Locked layers still export normally and unlock only when you press the lock again."
+        },
+        {
+          "title": "Character sheet",
+          "body": "The character sheet is the plain-text file exported beside the transparent PNG. It lists the character's name, the layer choices and the colour names as they appear on screen, so a drawing or writing session can start from the same facts instead of guessing from the picture. It is a small text file that opens in any text editor and prints cleanly on one page. It records the labels used on screen, so two people describe the same figure alike."
+        },
+        {
+          "title": "Transparent PNG",
+          "body": "The transparent PNG is the figure on an empty background, with no scenery or border baked in. That transparency is what lets you drop the character onto a token frame, a profile colour or a document page and have it sit naturally. The PNG is generated in your browser at the moment you press download, so what you saw on the OC Maker canvas is what lands in the file. Edges stay crisp when scaled down to a small avatar or token."
+        },
+        {
+          "title": "Share link",
+          "body": "A share link is an address that carries the current character's choices in its text, so opening it rebuilds the same figure on another device or in another tab. Because the state lives in the address rather than an account, anyone with the link sees the character without signing in. Treat the link like a snapshot; later changes on your own canvas do not alter it. Copy the address from the browser bar; nothing is uploaded to replay it."
+        }
+      ]
+    },
+    {
+      "id": "oc-ideas-by-genre",
+      "title": "Character ideas by genre and the layers to pick for each",
+      "body": "Starter ideas are easier to use when they name the layers as well as the mood, because OC Maker asks for specific choices rather than a feeling. Each idea below pairs a direction with the exact options that carry it, using the layer names and swatches that exist in the OC Maker tool. Treat them as OC Maker starting points: pick the combination, then change one piece at a time until the figure matches your own picture. Two ideas can share the same body type in OC Maker and still read as completely different characters once hair, outfit, shoes and accessories diverge. If a combination feels close but not right, change the shoes or the accessory swatch first; those are the cheapest adjustments in OC Maker and rarely disturb the rest of the character. The point of the OC Maker list is to get you to a finished figure quickly, not to follow it exactly. Genre labels are loose shortcuts in OC Maker, not rules: a baker can live in a gothic port town. OC Maker keeps those labels loose on purpose. Use the list as a set of OC Maker starting points rather than a fixed script. Each OC Maker idea is meant to be changed once the figure starts to read as your own.",
+      "items": [
+        {
+          "title": "Cozy slice of life",
+          "body": "For a quiet everyday character, start with a Standard or Short body, a Round or Oval face and Soft eyes. A Bob or Ponytail with a Hoodie, Sneakers and Round glasses reads modern and lived-in. Keep the palette soft: Honey or Porcelain skin, Chestnut hair, a Butter or Cream hoodie and Slate shoes. The result looks like someone you might pass on the street rather than a hero on a cover. A scarf in butter softens it further."
+        },
+        {
+          "title": "Fantasy ranger",
+          "body": "A ranger lives outdoors, so choose a Tall or Standard body, a Long or Square face and Wide eyes. Long hair or a Short fringe suits the wind, and a Jacket with Boots and a Scarf suggests weather and travel. Pull the colours from the ground: Amber or Umber skin, Chestnut hair, a Teal or Ochre jacket, chestnut boots and an ochre scarf. The silhouette should read as lean and ready to walk. Cloak colour echoes moss and bark."
+        },
+        {
+          "title": "Court wizard",
+          "body": "For a scholar of magic, pick a Standard or Tall body with a Long face and Narrow or Sleepy eyes. Buns or Long hair, a Cloak or Belted tunic, Sandals or Boots and a Pendant build the academic shape. Silver hair with a Slate or Wine cloak gives a grave, careful air, while Cobalt or Fern eyes add a cold glint. A beret works for a younger apprentice who has not yet settled into robes. A pendant finishes it."
+        },
+        {
+          "title": "Winter traveller",
+          "body": "A traveller crossing snow needs clothes that look heavy. Choose a Sturdy or Standard body, an Oval or Square face and Soft eyes. Long hair or Curls under a hood-like silhouette, a Cloak, Boots and a Scarf make the cold believable. Use Porcelain or Honey skin, Ink or Chestnut hair, a Wine or Slate cloak and cream boots, then let the scarf carry the single bright accent in Butter or Rose. Silver hair under the cloak reads as frost."
+        },
+        {
+          "title": "Streetwear and music",
+          "body": "A contemporary character from a city scene works with a Standard or Short body, a Heart or Oval face and Wide eyes. A Ponytail or Short fringe, a Hoodie, Sneakers and Headphones are the strongest combination, especially with a Beret for a sharper look. Deep or Umber skin with Ink hair, a Rose or Teal hoodie and cream sneakers gives the figure a bright, graphic, poster-like edge. Add nothing else; the headphones and hood carry the scene alone."
+        },
+        {
+          "title": "Gothic aristocrat",
+          "body": "An old-house aristocrat wants height and stillness. Pick a Tall body, a Long face and Narrow or Sleepy eyes, then Long hair, or Buns for a severe formal style, a Cloak, Boots and a Pendant. Porcelain skin, Ink or Silver hair and a Wine cloak over Slate boots make the classic dark reading. A single Crimson eye colour is enough drama; adding more bright colours weakens the effect. Let the beret and glasses stay out of this look."
+        },
+        {
+          "title": "Island summer",
+          "body": "A warm-climate character can be built from light, open layers. Choose a Standard or Short body, a Round face and Soft or Surprised eyes, with Curls or a Bob, a Dress or Hoodie, Barefoot or Sandals and a Pendant. Amber or Umber skin, Butter or Teal hair and a Butter or Rose dress keep the mood sunny. Barefoot sells the heat better than any other shoe choice in the list. Pendant chains catch the light beside warm skin."
+        },
+        {
+          "title": "Regency drama",
+          "body": "A period feel comes from a few careful choices rather than a whole costume. Use a Standard or Tall body, an Oval or Heart face and Soft eyes, with Long hair, Buns or a Bob, a Dress or Belted tunic, Sandals and a Pendant. Porcelain or Honey skin with Chestnut hair and a Cream or Rose dress reads gentle; a Wine dress with silver hair reads older and more formal. Sandals keep the period silhouette light and uncluttered."
+        },
+        {
+          "title": "Detective noir",
+          "body": "A noir investigator is a study in restraint. Pick a Standard body, a Square or Long face and Narrow eyes. A Short fringe or Bob, a Jacket, Boots and a Beret, plus Round glasses for the finishing touch, builds the look. Keep the palette muted: Umber or Honey skin, Ink hair, a Slate jacket, ink boots and a Butter or Ink beret. The square jaw and narrow eyes do most of the character work. A scarf adds weather."
+        },
+        {
+          "title": "Village baker",
+          "body": "A working villager looks sturdy and cheerful. Choose a Short or Sturdy body, a Round face and Wide or Surprised eyes, then a Bob or Short fringe, a Belted tunic, Sandals and a Scarf. Honey or Amber skin, Chestnut or Rose hair and an Ochre tunic give the figure warmth. Everything should look comfortable enough to knead dough in for a whole morning at the market stall. A belted tunic and scarf do the apron's job."
+        },
+        {
+          "title": "Performer and stage",
+          "body": "A stage performer wants a silhouette that reads from the back of a room. Try a Tall or Standard body, a Heart face and Wide or Surprised eyes, with Curls or Long hair, a Dress or Jacket, Boots and a Beret. Rose or Teal hair with a Wine dress and Butter accessories makes a bright, theatrical figure; Silver hair with Slate keeps the same shape but reads colder and stranger. Boots lift the stance and hold the stage silhouette."
+        },
+        {
+          "title": "Forest spirit",
+          "body": "For something less human, lean on the unnatural swatches. Use a Tall or Sturdy body, a Heart or Long face and Surprised eyes. Long hair, a Cloak, Barefoot and a Pendant suggest a creature that lives outside. Silver or Teal hair, Porcelain or Honey skin and a Teal cloak with fern eyes make a cool, quiet figure, while Butter hair against Deep skin and a Teal cloak gives a warmer woodland feel. Headphones are for a modern twist only."
+        }
+      ]
+    },
+    {
+      "id": "oc-colour-and-palette",
+      "title": "Choosing colours that hold together",
+      "body": "Colour is the fastest part of character design to get wrong in OC Maker, because each layer looks fine on its own and the problems appear only once everything is visible together. OC Maker keeps that risk visible on one canvas. The rule that does most of the work in OC Maker is simple: pick one colour to shine, let the rest of the palette support it, and repeat a colour in at least two places so the figure looks connected. In OC Maker every swatch has a name, which means a palette you like can be written down and reused on another character or in the next picture you draw. None of the advice below requires special equipment; you can check most of it by squinting at the screen, comparing two exports side by side, or reading the names on the OC Maker character sheet. Warm skin tones sit beside butter, honey and amber swatches in OC Maker, cool ones beside porcelain and ink, so pick the family first and let each later layer agree with it. OC Maker puts those swatches beside each other so the comparison is immediate. Judge every later swatch against the chosen skin tone and the daylight around you. The OC Maker palette works best when one colour is allowed to lead. Keep the OC Maker character sheet nearby so the colour names stay consistent. A final look at the OC Maker canvas before download catches the one colour that does not belong.",
+      "items": [
+        {
+          "title": "Pick skin before anything else",
+          "body": "Skin sets the temperature of the whole figure, so choose it first and choose it deliberately. Porcelain and Honey read warm and light, Amber and Umber sit in the middle, and Deep anchors the palette with contrast. Once skin is fixed, hair and cloth swatches are easier to judge, because you are comparing them against a real base tone instead of a blank canvas. Judge every later swatch against that chosen skin tone and the daylight around you."
+        },
+        {
+          "title": "Choose one loud colour",
+          "body": "Bright swatches like Butter, Rose and Teal compete with each other whenever two of them appear at full strength. Give one colour the right to be loud, usually the hair or the outfit, and keep everything else quieter. If the outfit is a teal dress, let the shoes stay ink or cream and the accessories stay butter or rose only as small accents. Two loud swatches in neighbouring layers pull the eye back and forth without settling."
+        },
+        {
+          "title": "Repeat a colour twice",
+          "body": "A figure looks drawn together when a single colour appears in two different layers. Teal hair with a teal tunic, or a wine cloak with wine boots, links parts of the character that would otherwise float apart. The repeat does not need to be exact. A butter pendant under butter-coloured hair reads the same way as a matching pair of shoes. A repeat across distant layers, hat and boots, ties top and bottom together."
+        },
+        {
+          "title": "Anchor in ink",
+          "body": "Ink is the darkest swatch in the set, and it works best as a weight rather than a colour. Ink hair, ink boots or an ink accessory pulls the eye down the figure and stops the palette from looking washed out. If a character seems to be missing something, adding one ink item often fixes the balance more than adding another bright hue. Ink also separates adjoining light swatches, such as butter cloth on cream shoes."
+        },
+        {
+          "title": "Keep shoes quiet",
+          "body": "Shoes sit at the bottom of the figure and are the easiest place for a stray colour to break the palette. Chestnut, Cream, Slate and Ink shoes will support almost any outfit, while Wine shoes want a wine or rose upper body to answer them. When in doubt choose cream or ink for shoes and let the clothes carry the colour. Grey socks are not a layer, so shoe colour carries the whole weight of the floor."
+        },
+        {
+          "title": "Let accessories carry the accent",
+          "body": "Accessories are small, so they are the safest place for the brightest swatch in the palette. A Butter beret, a Rose scarf or an Ochre pendant adds a highlight without taking over the figure, and because the shapes are small they read as deliberate details rather than competing blocks. Use one accent accessory rather than three arguing with each other. One bright beret reads louder than three small pendants because the shape is larger."
+        },
+        {
+          "title": "Check eyes against hair",
+          "body": "Eyes are seen against hair, skin and face at once, so test the eye colour last, when the head is finished. Fern and Cobalt eyes are cool and quiet, Amber and Crimson are warm and direct, and Chestnut sits between them. If the eyes vanish into the hair, change the hair swatch rather than losing an eye colour you wanted. Wide and Soft eye shapes show more colour than Narrow ones, so they tolerate stronger hues."
+        },
+        {
+          "title": "Squint to test contrast",
+          "body": "Step back from the screen, or half close your eyes, and look at the figure as a blur. If the head and body merge into one shape, the palette is too even; if the outfit disappears into the skin, the values are too close. Squinting ignores line details and tells you whether the main colour blocks separate from across a room. Take the screenshot to a phone screen and check again at arm's length."
+        },
+        {
+          "title": "Let one layer be neutral",
+          "body": "Neutrals in this palette are Ink, Cream, Slate, Chestnut and Silver, and every good figure uses at least one. A neutral layer gives the bright swatches something to stand against, which is why a teal dress under a slate cloak looks calmer than the same dress under a rose one. Choose the neutral layer early and keep it steady. One neutral block is usually enough; a second one turns the figure grey. Silver is the lightest of them."
+        },
+        {
+          "title": "Compare palettes side by side",
+          "body": "If two versions of a character look good separately, they are hard to judge from memory. Export each as a PNG and open them next to each other, or use two browser tabs with the share link from the first. Seeing both figures at once makes the stronger palette obvious, especially for small details like the eye colour or the shoes. Name the two files v1 and v2 so the stronger one cannot be lost in downloads."
+        },
+        {
+          "title": "Write the palette down",
+          "body": "Because each swatch has a name, a palette can be recorded in one line: honey skin, ink hair, fern eyes, ochre tunic, cream boots, butter beret. The exported character sheet already writes these names for you. Keep the line beside your drawing tools, and every later picture of the character can match it without reopening OC Maker. Reading the line back aloud also shows at once which colour is doing too much work. Record the skin swatch first."
+        },
+        {
+          "title": "Change one colour at a time",
+          "body": "When a palette is not working, resist editing three layers at once, because you will not know which change helped. Change the outfit colour first, look at the result, then try the shoes, then the accessory. Undo in OC Maker returns the figure to the previous state, so experimenting with single changes is cheap and reversible. Undo goes back one step, so trying something risky costs nothing but a tap. Note the change you made before trying the next."
+        }
+      ]
+    },
+    {
+      "id": "oc-names-and-backstory",
+      "title": "Naming a character and writing a short backstory after download",
+      "body": "The OC Maker produces a picture and a plain-text sheet, not a story, so naming and backstory happen after the download. That is a good order for OC Maker: once the figure exists you can name the person you can actually see instead of inventing a name in the abstract. A name, one sentence of situation and one detail nobody else knows is enough for OC Maker to make the character feel owned. Keep those notes with the OC Maker character sheet, and the next time you open the maker you will know exactly who you are building. Nothing here is compulsory: a name and a single line of situation are already enough to turn a set of OC Maker layers into someone with a life, and the rest can be added whenever a story needs it. If a name resists being spoken aloud, OC Maker lets you shorten it until someone can shout it across a room, and keep the longer form for documents and formal scenes where the full spelling can appear. OC Maker leaves the naming to you because the picture cannot choose a sound. Write the name at the top of the OC Maker sheet before the file gets lost. A short OC Maker backstory is enough to start. The OC Maker sheet and the name belong together. Use OC Maker again when the notes grow.",
+      "items": [
+        {
+          "title": "Export the sheet first",
+          "body": "Before naming anything, download the character sheet so the layer choices and colour names are written down in front of you. Reading a short fringe, hoodie, round glasses and slate jacket from a file while thinking of a name is easier than looking back at the picture and guessing. The sheet becomes the first page of the character's notes, not a file to lose in the downloads folder. Print a copy if you plan to draw away from a screen."
+        },
+        {
+          "title": "Name from sound",
+          "body": "Say candidate names out loud and notice which ones the face rejects. A round, soft figure often surprises you by asking for a sharper name, and a tall, narrow figure often suits something plainer than expected. Write three sounds you like, say them together with the role (courier, gardener, captain) and pick the one that is easiest to say twice. Test the name on a stranger or post it in a group before committing to the sheet."
+        },
+        {
+          "title": "Name from role",
+          "body": "A name made from the character's job or place often sticks better than a drawn-out fantasy construction. Surnames in the real world began as trades and villages, and borrowing that logic gives you names like Weaver or Fenwick that carry a history without needing a glossary. It also makes the character easy to describe in a sentence to someone else. Trade surnames sound plain, which balances flamboyant first names and invented spellings."
+        },
+        {
+          "title": "Avoid the near-duplicate",
+          "body": "Two characters in the same story with names that begin alike will be confused in a reader's memory, even if they look different. If you already have a Mara, think twice about Marin. Write the names of your existing cast in a column and read the new name against them; a single different first letter is rarely enough separation. Saying the new name in a sentence with an existing one is the quickest test of all. Rename one."
+        },
+        {
+          "title": "One sentence of situation",
+          "body": "Backstory does not have to begin with a childhood. Start with the moment the character is in: courier who took one parcel too many, apprentice who reads the master's letters, retired soldier running a tea stall. A single sentence about the present gives the figure a job and a tension, and everything else can grow later from that one line. A situation implies an errand, which gives the figure reason to move."
+        },
+        {
+          "title": "One secret",
+          "body": "Give the character one fact that is not visible on the OC Maker canvas, such as a fear of water, a borrowed surname or a promise they are keeping. The secret does not need to appear in the picture, but it changes how you draw them, which hand they use, how they stand. Keep it to one; a list of secrets dilutes the character rather than deepening them. A secret also explains a choice of cloak, collar or colour in the design."
+        },
+        {
+          "title": "Keep notes with the sheet",
+          "body": "The character sheet is a plain-text file, so open it in a text editor and type the name, the one-line situation and the secret at the top. Now the picture and the notes live in the same document, and a year from now you will not have to search three notebooks. Rename the file with the character's name so downloads stay sorted. Add the date of the download so later versions are easy to compare."
+        },
+        {
+          "title": "Name the colours too",
+          "body": "If you plan to draw the character outside OC Maker, the sheet's colour names are your reference: teal hair is Teal, the tunic is Ochre, the boots are Ink. Write the palette on the same line as the name so a drawing session can begin without reopening the browser. Named swatches are easier to match than a description like sort of dark green. Sheets for different characters can then be compared at a glance."
+        },
+        {
+          "title": "Let outfits change, keep the name",
+          "body": "A character can change clothes between stories without losing identity. Keep the name, face shape and hair as the fixed part, and treat outfits, shoes and accessories as the parts that vary. That is exactly how OC Maker is organised, so a new outfit is one layer change rather than a new character. A change of palette, though, is usually better treated as a different person. One fixed hair swatch does the same job across a wardrobe of outfits."
+        },
+        {
+          "title": "Set a family look",
+          "body": "When two characters belong together, give them a shared feature and one shared colour, then let everything else differ. Siblings might share a face shape and a hair swatch while their outfits diverge; members of the same guild might share one cloak colour. The shared element is what tells a viewer, without words, that these people come from the same place. Shared collars or scarves work, though these layers are limited, so colour repeats more reliably."
+        },
+        {
+          "title": "Skip the tragic wall",
+          "body": "A backstory that begins with three dead relatives and a destroyed village rarely makes a character more readable. Readers remember small concrete facts more than large sad ones. Give the character a job, a habit and one problem and the figure on screen will start to look like a person with a life, which is more useful than a page of grief. A habit like being late, humming or chewing a pencil travels further than grief."
+        },
+        {
+          "title": "Revisit after drawing",
+          "body": "Once you have drawn the character a few times, reopen OC Maker and compare. The parts you keep changing in your sketch are the parts the figure should have had, so adjust the layers to match and download a fresh sheet. Keeping the character sheet and the finished drawing together makes the next version more accurate than the last. Small layer changes cost nothing to try, and each download makes the next picture truer. Adjust and redownload."
+        }
+      ]
+    },
+    {
+      "id": "oc-for-tabletop",
+      "title": "Using an OC at the tabletop: tokens, NPCs and parties",
+      "body": "A transparent PNG from OC Maker of a full body figure is the raw material for most tabletop use: a token, a portrait on a character sheet, a standee on a map or a party lineup. Because the background is empty in OC Maker, the figure can be dropped onto a circular token frame, a coloured banner or a document without cut-out work. The trick is to decide the display size before you choose OC Maker layers; fine details like an eye colour or a pendant vanish at token scale, while silhouette, hair shape and outfit colours survive. The figures below are made in OC Maker to be quick to produce and easy to read from the far end of a table, with no extra software beyond an image editor for the simplest crop. A roster of six tokens, a villain, a shopkeeper and four party members covers most evenings; print them from OC Maker at one scale, trim margins evenly, and the cast lines up beside a battle grid without further cropping. OC Maker keeps the transparent PNG ready for tokens. Use the OC Maker character sheet to remember each token's colours. Build the tabletop roster in OC Maker before the session. The OC Maker canvas makes a quick NPC easy. Keep OC Maker open for the next token.",
+      "items": [
+        {
+          "title": "Build for token scale",
+          "body": "A token is small, so the details that matter shrink to silhouette, hair shape and the main outfit colour. Pick a body type with a clear outline, a hair shape that reads at twenty pixels and an outfit whose shape is recognisable, like a cloak or a hoodie. Leave subtle accessories for portraits and give the token character one strong colour. At that size a sword, hat or bright scarf carries more information than eyelashes or buttons."
+        },
+        {
+          "title": "Crop the head for a portrait",
+          "body": "Take the exported PNG into any image editor, select a square around the head and shoulders, and save it as the character's portrait. Use the same crop for every character so a party lineup looks consistent. Keep the eyes near the top third of the square, which is where faces sit naturally in a circular token frame. Save the crop as a new file so the original full-body PNG stays untouched. Round glasses read well tiny."
+        },
+        {
+          "title": "Use one base for the party",
+          "body": "Give every player character the same body type and face shape, then separate them by hair, outfit, shoes and accessories. Four figures that share a base look like they belong to the same campaign and still read as distinct people. It also means a player who joins late can be added without the group looking uneven or mismatched. Write the shared choice down so later additions to the group match the first four. Swap hair and outfit per player."
+        },
+        {
+          "title": "Make NPCs in one minute",
+          "body": "An NPC needs to be recognisable quickly, not deep. Open OC Maker, choose one loud hair colour and one prop-like accessory, such as round glasses, a beret or headphones, and stop there. A shopkeeper with butter hair and round glasses is easier for a table to remember than one with a full backstory and no visual hook. Two or three such figures can be made between sessions and kept as images for the next one. Give each a job."
+        },
+        {
+          "title": "Recolour a faction",
+          "body": "To mark a group as belonging together, build the figure once and give the whole group a shared cloak or shoe colour while letting their skin, hair and faces vary. Three guards in slate cloaks read as one unit; three guards in different colours read as strangers. The shared swatch does more work than any badge drawn on paper. Keep the shared swatch written down and apply it to anyone who joins the group later. Keep shape, swap cloth."
+        },
+        {
+          "title": "Print the sheet for the table",
+          "body": "The character sheet is plain text, which prints on a single page and fits in a GM folder. Keep a printed copy of each party member beside the map so you can answer what colour her cloak is without reopening a browser. Players who draw can use the layer names as a reference card for their own sketches. Write the character name at the top of the printout so loose pages stay sorted by person. Two copies per figure."
+        },
+        {
+          "title": "Keep a roster of links",
+          "body": "Every character you build can be saved as a share link, a URL that rebuilds the same figure. Keep a short list of links for the party, one per line, and anyone at the table can open theirs on their own device. Because the state lives in the link, no account or shared folder is needed to pass a character around. A text file of share addresses and names is enough; open it to rebuild any figure."
+        },
+        {
+          "title": "Standees and table cards",
+          "body": "For a table card or a standee, use the full-body PNG and place it beside the character's name and a few lines of stats. The transparent background lets the figure sit on any card colour without a white box around it. Choose an outfit with a strong shape at the shoulders so the card reads from across the table. Leave a margin around the figure so the card appears balanced on the table. Tape the tab at the back."
+        },
+        {
+          "title": "Distinguish from monsters",
+          "body": "When the party and the enemies are on the same map, make sure the player characters do not share a palette with the creatures. Keep player figures in the brighter hair and cloth swatches and let monsters sit in deep skin tones and dark cloaks, or the other way round, but choose one rule and hold to it. Fast recognition at the table matters more than colour realism. Monsters are usually darker and heavier; keep heroes lighter in value."
+        },
+        {
+          "title": "Save the palette for the whole group",
+          "body": "Keep a single line of text with the shared swatches for a campaign, such as slate cloaks, ink boots and butter accents. When you make a new character for the same campaign, open OC Maker with that line beside you and pick the same swatches. Consistency across a dozen figures is mostly a matter of writing the rule down. Anyone at the table can read the same line, which keeps a large group looking ordered. Room light matters."
+        },
+        {
+          "title": "Use accessories as story props",
+          "body": "Accessories are small enough to carry meaning at the table: a pendant that belongs to a missing sibling, headphones that mark a courier, a beret that belongs to a regiment. Choose the accessory with the character's story in mind, then mention it in play. A named prop is remembered far longer than a colour description alone, and it gives other players something to ask about. A pendant can be a stolen key, a beret a cover, a scarf a disguise."
+        },
+        {
+          "title": "Keep the character editable",
+          "body": "Nothing about a tabletop character is final. When a player's role changes, reopen OC Maker, swap the outfit or shoes and download a fresh PNG and sheet. Store both under a simple name with a number at the end so the file listing shows the character's history without extra folders or notes. A tabletop character changes with its player, and OC Maker is quick enough to follow each change. Roster links let you reopen the figure later."
+        }
+      ]
+    },
+    {
+      "id": "oc-for-posting",
+      "title": "Profile pictures and social posts from one character",
+      "body": "A finished character from OC Maker is easy to turn into a profile picture, a post or a reference card without any design software. The PNG exported from OC Maker has an empty background, so it can sit on a solid colour or on a screenshot of the tool itself. Keep the same character in the same palette across posts and people will recognise the OC Maker figure even when the crop, the background and the caption change. The PNG from OC Maker is large enough for a post or an avatar, and the plain-text sheet doubles as caption material or as a reference image for other artists. The notes below assume no editing tools beyond a browser and, at most, a simple image viewer for cropping, which is all OC Maker needs. Each OC Maker note below is a concrete habit rather than a style opinion, and each one takes less than a minute to follow. A pinned post holding the current OC Maker sheet saves followers from scrolling back through older, out-of-date versions of the same face. OC Maker keeps the sheet beside the picture so captions stay accurate. Use OC Maker links when a friend wants to try a change. A fresh OC Maker export keeps each post in step. OC Maker makes a series from one figure simple.",
+      "items": [
+        {
+          "title": "Square crop for a profile picture",
+          "body": "Profile pictures are cropped to a square and then often to a circle, so build the crop yourself before uploading. Place the head and shoulders in the middle, leave a little space above the hair and use the flat colour behind it that suits the palette. The transparent PNG makes the background colour a free choice, so test two or three. Leave one clear margin of empty space around shoulders and head so a circle mask never clips the hair."
+        },
+        {
+          "title": "Pick a background colour",
+          "body": "A background in the character's own palette looks more deliberate than white. Take a swatch from the figure, such as the cloak colour, a lighter version of the skin tone, or the accent from an accessory, and use it flat. Avoid busy backgrounds behind a small avatar; the figure's silhouette is the thing people recognise in a feed. Check the pairing on a phone screen as well, since small images look brighter there than on a monitor. Warm tones flatter."
+        },
+        {
+          "title": "Change the outfit, keep the character",
+          "body": "A series of posts is easier to make if the character stays the same while one layer changes each time. Download the base figure once, then change the outfit or the accessory and download again. Posted side by side, the set reads as one person in several moods rather than several unrelated characters. A series of four or five posts can come from one base figure in an afternoon without any drawing. Keep hair, eyes and palette identical."
+        },
+        {
+          "title": "Pair the sheet with the picture",
+          "body": "The character sheet is useful as post text or as a second image. It lists the layers and colour names in plain lines, which gives readers the facts of the design and gives other artists something concrete to reference. Keep the caption short and let the sheet carry the details, so the post is easy to read on a phone. Writing the captions alongside the sheet keeps the text as dated as the image."
+        },
+        {
+          "title": "Use the share link for collaboration",
+          "body": "If a friend wants to try a different hair or outfit on your character, send the share link rather than a screenshot. The link rebuilds the figure exactly, so their edit starts from the real layers instead of a guess. When they send the changed link back, you can reopen it, compare with your own and keep whichever version works. Send the link instead of an image file when someone else needs to keep the same version in progress."
+        },
+        {
+          "title": "Export a clean file for each post",
+          "body": "Download a fresh PNG for every post instead of reusing an old file, because a later change to the hair or outfit will not match the earlier caption. Naming files with the character's name and a short note makes the right file easy to find. Fresh exports keep the picture and the written sheet in step. A folder per character keeps the pictures and their sheets together when a series grows. Name files with date and character."
+        },
+        {
+          "title": "Avoid cropping the feet by accident",
+          "body": "A full body figure cropped at the ankles looks like an error rather than a style. Crop at the knees or at the waist for a deliberate portrait, or keep the whole body inside the frame. When in doubt, leave a margin of empty space around the figure so a platform's own crop has room to work. Look at the crop on a phone before posting, because feeds cut tall images differently from the editor. Check the full body."
+        },
+        {
+          "title": "Keep a palette banner",
+          "body": "A profile banner or header can use the same swatches as the character, so the whole page looks like one design. Pick two colours from the figure and one neutral, and use them consistently on cards, headers and thumbnails. The figure's palette becomes the visual identity of the account, which costs nothing extra to make. Keep the two swatch names written down beside the character sheet so a later banner matches. A swatch row unifies a series of posts."
+        },
+        {
+          "title": "Show the before and after",
+          "body": "Screenshots of OC Maker before and after a change make a readable process post, and the tool's own canvas is the image. Take the first screenshot, make the change, take the second, and put them side by side. The OC Maker layer list visible in the screenshot also shows readers how the character was assembled. Keep the two captures the same size and crop for a clean comparison. Save the old export before editing layers, then post the pair side by side."
+        },
+        {
+          "title": "Write the caption from the sheet",
+          "body": "Read the layer names aloud from the character sheet and use them in the caption: it is fast, accurate and tells readers the design decision behind each part. A caption that says why the boots are cream and the cloak wine is more useful to other character artists than a list of adjectives, and it takes a minute to write. The sheet's layer names give you a caption that matches the picture rather than guessing at it later."
+        },
+        {
+          "title": "Keep the same eye and hair across posts",
+          "body": "When a character appears in many posts, the eye colour and hair colour should stay fixed even if the outfit changes; readers use the face as the anchor. If you need a variation, change one of them deliberately and say so in the caption. Accidental drift over five posts makes a character look like a different person. A reader who has seen the face twice should be able to pick it out again without the caption. Change cloth only."
+        },
+        {
+          "title": "Credit OC Maker in your own words",
+          "body": "If you share a character built in OC Maker, it is enough to say the figure was made in a browser character creator. There is no watermark or required credit on the exported PNG, so the picture is yours to post. A sentence about how it was built helps other people find the same simple route. A plain sentence is enough; no badge, link or permission is needed to post what you made. A short credit line suffices."
+        }
+      ]
+    },
+    {
+      "id": "oc-common-mistakes",
+      "title": "Small mistakes that make a character read badly",
+      "body": "Most character designs that feel flat in OC Maker are not badly drawn or badly chosen; they repeat a handful of small mistakes. Too many bright colours, a hairstyle that hides the face, accessories fighting each other, an outfit from one world and shoes from another are all easy to spot in OC Maker. None of these are fatal alone, and all of them can be fixed with one OC Maker layer change. The list below is an OC Maker checklist you can run through before you download, reading the figure from the top down and checking each part against the whole. None of it requires artistic skill or extra tools, only a moment's look at the OC Maker canvas from a step back, and every fix takes a single click. Run through the OC Maker list once before you download, and again after a break when your eye is fresh. Ask a second pair of eyes before exporting; a fresh viewer spots a clashing scarf or buried face in seconds, where the OC Maker user has stared too long. OC Maker keeps every fix one layer away. A step back from the OC Maker canvas is the most useful habit. Use the OC Maker checklist before the PNG leaves the tab.",
+      "items": [
+        {
+          "title": "Every layer shouting",
+          "body": "When hair, outfit, shoes and accessory all use bright swatches, the eye has nowhere to rest and the figure reads as a colourful blur. Keep one element bright and let the rest support it. If the hair is rose and the dress is butter, the shoes should be ink or cream and the accessory should pick one of the two colours already present. Decide in advance which single layer is allowed to be the brightest colour on the figure."
+        },
+        {
+          "title": "Hair covering the face",
+          "body": "A fringe or a long hairstyle that hides the eyes removes the part of the character people look at first. If the hair shape is the point, keep it, but choose a face shape and eye style that still show through. In token-sized images, a figure whose eyes are hidden reads as a silhouette rather than a person. Choose the face shape first, then pick hair that leaves the eyes and mouth readable. Choose a shorter fringe instead."
+        },
+        {
+          "title": "Too many accessories",
+          "body": "Accessories sit on top of everything and are easy to stack: glasses, scarf, beret, headphones, pendant. Two small accessories can work together, but three or more begin to cover the face and the outfit that you spent time choosing. Choose the one accessory that carries the character's story and leave the rest off. If two accessories both suit the character, try each alone and compare the two exports side by side. One accessory per figure is usually enough."
+        },
+        {
+          "title": "Clashing genres",
+          "body": "A cloak with sneakers, or a hoodie with sandals and a pendant, pulls the character in two directions. Decide which world the figure lives in, then make every layer answer that question. A single contradictory item can be a deliberate joke or a story clue; several contradictory items read as carelessness instead, and they make the palette harder to balance as well. A cloak and headphones can work, but only when the palette explains the joke."
+        },
+        {
+          "title": "Shoes that ignore the upper body",
+          "body": "Shoes are chosen last and often forgotten, so they end up in a colour that appears nowhere else. Either match a colour from the outfit or hair, or use a neutral swatch that lets the rest of the figure stand. A pair of wine boots under a teal dress can work if a wine accessory ties them to the body. Boots under a formal dress read wrong unless the character is travelling; decide which story the shoes tell."
+        },
+        {
+          "title": "No focal point",
+          "body": "A character needs one thing the viewer's eye lands on first: bright hair, a strong cloak, a distinctive accessory or a face turned toward the viewer. When every part is equally busy, or equally plain, the figure has no entry point. Ask yourself what you noticed first; if the answer is nothing, pick one layer to make stronger. One strong element is easier to remember and easier to draw again than a figure where everything is even. Pick one."
+        },
+        {
+          "title": "A backstory with no visual hook",
+          "body": "A rich history does not help a viewer if none of it is visible. If the character is a retired soldier, let the boots or the stance carry it; if they are a scholar, let the glasses or the cloak carry it. One visible cue is enough, and it is more effective than three that cancel each other out. Decide the cue before you pick the layers, then choose the layer that shows it. A job shows in layers."
+        },
+        {
+          "title": "Ignoring the silhouette",
+          "body": "Frequently the layers look fine in colour and merge into a blob in outline. Squint at the OC Maker canvas or look at it small and check that the head, shoulders, cloak and boots form a shape you could recognise as a shadow. If the silhouette is an oval with two lumps, change the hair shape or add a cloak. Change the hair shape or add a cloak before touching any colour. Zoom out before adding more detail, not after."
+        },
+        {
+          "title": "Overloading skin and hair contrast",
+          "body": "Porcelain skin with Ink hair makes a high-contrast head that dominates the outfit below, which can be useful or can pull the eye away from the body. If everything else is muted, the head becomes the only thing visible; if the outfit is bright too, the figure turns busy. Choose contrast in one place on purpose. Pick where the contrast should live and keep the rest of the palette calm around it. Mid-tone pairs are the friendliest."
+        },
+        {
+          "title": "Using every colour you like",
+          "body": "The palette has more colours than one character needs. A figure with seven different swatches looks assembled from parts rather than designed, and it will be harder to draw again. Two or three colours plus a neutral is plenty. Save the remaining swatches for another character so each one keeps a clear identity. Keep the extra swatches for another character so each one stays recognisable at a glance. Three hues plus a neutral cover most figures."
+        },
+        {
+          "title": "Forgetting to name and record",
+          "body": "Downloading the PNG and forgetting the sheet means the next drawing starts from memory. The file is small, it takes no time to save, and it carries the layer and colour names. Without it, matching the same teal hair and ochre tunic a month later becomes guesswork and the character drifts. The download takes one press and the file is tiny, so there is no reason to skip it. Name the file before it leaves your downloads."
+        },
+        {
+          "title": "Never stepping back",
+          "body": "Working at high zoom for a long time makes small details feel important and hides the whole figure. Zoom out, look at the character in a phone-sized window, and ask whether it still reads. Most of the mistakes above are obvious from a distance and invisible up close, which is why the step back is the most useful habit on the list. Zoom to fifty percent every few changes and check whether the character still reads as one person."
+        }
+      ]
+    },
+    {
+      "id": "oc-accessibility-and-devices",
+      "title": "Working on a phone, tablet or a shared computer",
+      "body": "The OC Maker runs in a browser tab, so the device you use matters less than the window you give it. On a phone the OC Maker canvas and the layer list sit close together and tapping is the main gesture; on a tablet there is room for both at once; on a desktop the figure is large and comfortable. A shared computer adds one extra consideration, because OC Maker remembers the current character in the browser between visits. The notes below cover phones, tablets, desktops and the shared-machine case, and none of them require any setup beyond the browser you already have for OC Maker. They are written for someone who just wants to finish an OC Maker character without fighting the screen. None of the notes below asks you to change a browser setting permanently; they are small OC Maker habits for the moment you are building. Bright rooms cut glare better than dim ones, and a larger browser window beats squinting at a small laptop screen. OC Maker keeps the same layers on every device. The OC Maker share link carries the figure between devices. Clear the OC Maker canvas on shared computers when finished. Read the OC Maker labels carefully on a phone.",
+      "items": [
+        {
+          "title": "Clear the character on shared computers",
+          "body": "OC Maker remembers the character you were building in the browser on that device. On a library machine, a classroom computer or a friend's laptop, press Reset when you are finished so the next person starts from the plain base body rather than your character. If you want to keep the figure, copy its share link or download the PNG before you clear it. Close the private window when finished so the next person starts from an empty page."
+        },
+        {
+          "title": "Tap carefully on a phone",
+          "body": "On a small screen the layer list sits near the OC Maker canvas, and fingers are wider than a mouse pointer. Take a moment to read the label before tapping a swatch or an option, because a stray tap changes the figure immediately. The Undo control is next to the actions and returns the previous state, so a mistake is cheap. Read the selected label above the figure after each tap to confirm what changed. Turn the phone sideways."
+        },
+        {
+          "title": "Use one hand for the layers",
+          "body": "In portrait on a phone, the OC Maker canvas and the controls stack vertically, which means scrolling between them. Landscaping the phone, or opening the page on a tablet, puts the figure and the layers side by side so you can watch the change happen as you tap. Choose whichever feels steadier and stick to it. Whichever you pick, keep the same orientation for the whole session so your eye learns where everything sits. Scroll layer buttons with the thumb."
+        },
+        {
+          "title": "Zoom the browser first",
+          "body": "Browser zoom increases the size of the layer names and options without breaking the layout, and it is easier on the eyes than leaning in. If text on the OC Maker layer list feels small, try a zoom step up before anything else. The OC Maker canvas scales along with the rest of the page, so the figure stays whole. One or two steps are usually enough, and the layout reflows rather than clipping. Text stays readable at 150 percent too."
+        },
+        {
+          "title": "Use a keyboard on desktop",
+          "body": "Every option in the OC Maker layer list is a button, so Tab moves through them and Enter or Space selects. That is faster than clicking once you know the order, and it helps anyone who finds a mouse awkward. The keyboard focus follows the OC Maker layer list in the same order the options are drawn on screen. The layers appear in a fixed order, so the keys become predictable after a few runs. Follow links in order with Tab and Enter."
+        },
+        {
+          "title": "Keep the page loaded",
+          "body": "Everything OC Maker does happens in the tab after the page has loaded, and no choice is sent to a server. There is no installable app and no offline cache to open OC Maker without a connection the first time, so load the page while you have one. After that, the figure updates instantly as you tap. If the connection drops, your current figure stays in the browser and keeps updating as you tap. A reload loses edits."
+        },
+        {
+          "title": "Save your work before closing",
+          "body": "Closing the tab does not lose your character, because the browser keeps it on the device, but it is still wise to download the PNG and the sheet for anything you want to keep. Downloads work on phones and tablets as they do on desktop, and the files go to the device's usual downloads location. Do it before clearing browser data, since clearing site data removes the remembered character. Download the PNG and sheet before any refresh."
+        },
+        {
+          "title": "Make text contrast your own habit",
+          "body": "The page uses a light text colour on a dark background. If that is hard to read on your screen, the browser's own contrast or dark-mode settings may change how it renders, and browser zoom enlarges the labels. You can also increase your system's text size before opening the page. None of these changes affect the figure or the exported files. Use a light background behind a dark figure and the reverse for a pale one."
+        },
+        {
+          "title": "Choose a device that fits the session",
+          "body": "A quick swap of hair colour works on a phone in a few taps; building a whole character from scratch is more comfortable on a larger screen where the OC Maker canvas and list are visible together. Starting on one device and finishing on another works via the share link, which carries every current layer choice in its text. Many people start on a phone and finish on a laptop, and nothing is lost along the way. Small edits suit phones."
+        },
+        {
+          "title": "Use the share link instead of an account",
+          "body": "There is no sign-in and nothing to sync, so moving a character between devices means copying the share link. Open the link on the second device and the figure rebuilds exactly. If you have changed the character since, make a new link before you move; old links keep old choices. Copy the address carefully; the whole character lives in the text after the question mark. It also avoids typing a password on a borrowed machine."
+        },
+        {
+          "title": "Take breaks from a small screen",
+          "body": "Building a character involves a lot of looking at small shapes on a bright field. If you are on a phone for a long session, look away at something distant every so often and hold the screen at a comfortable distance. The figure will still be there when you return, and a second look often catches a colour choice you were unsure about. Every twenty minutes, look across the room at something far away."
+        },
+        {
+          "title": "Share OC Maker, not the account",
+          "body": "Because there are no accounts, sharing OC Maker with a classmate, a child or a tablemate is simply a link to the page. They will get their own blank base body on their own device, separate from yours. Nothing you built is visible to them unless you send your character's share link or the PNG itself. Send the page address for OC Maker, or the character link for a specific figure. Send the address rather than login details."
+        }
+      ]
+    },
+    {
       "id": "faq",
       "title": "Questions people ask first",
       "body": "Whether it costs anything, what happens to your work, and what you can do with the result. The OC maker answers the short ones below; longer questions about a single problem go on the [contact page](/contact/)."
@@ -330,7 +770,7 @@
   ],
   "faq": [
     {
-      "question": "Is Oc Maker free to use?",
+      "question": "Is OC Maker free to use?",
       "answer": "Yes. The layered character creator, the transparent PNG export and the character sheet are free, and no account is needed to download. Everything runs in your browser, so there is nothing to sign up for and no waiting for a server."
     },
     {
@@ -343,11 +783,11 @@
     },
     {
       "question": "Can I use the character I make?",
-      "answer": "Yes. Every layer is Oc Maker's own original art, and the character you assemble is yours to download and use. You cannot sell the individual layers or repackage the library, but the finished figure is yours."
+      "answer": "Yes. Every layer is OC Maker's own original art, and the character you assemble is yours to download and use. You cannot sell the individual layers or repackage the library, but the finished figure is yours."
     },
     {
       "question": "Does your character creator use AI?",
-      "answer": "No. This is a hand-drawn layered character creator: each face shape, eye, hairstyle and outfit was drawn for the tool and you choose them one by one. Nothing is generated from a prompt, so you always know exactly which layer you picked."
+      "answer": "No. This is a hand-drawn layered character creator: each face shape, eye, hairstyle and outfit was drawn for OC Maker and you choose them one by one. Nothing is generated from a prompt, so you always know exactly which layer you picked."
     },
     {
       "question": "How is this different from a text-based character generator?",
@@ -360,15 +800,39 @@
     {
       "question": "Where can I ask a question or report a problem?",
       "answer": "Write to us through the message form on the [contact page](/contact/) and include what you were trying to build and what you expected to see. For questions about a paid plan, the [pricing page](/pricing/) shows what each plan includes."
+    },
+    {
+      "question": "Can I make more than one character from the same base?",
+      "answer": "Yes. The base body is just the starting figure; every other layer sits on top of it, so the same body can carry any number of different characters simply by changing face shape, eyes, hair, outfit, shoes and accessories. Nothing you change is shared between them, and each character is exported as its own PNG and sheet. Keep a separate file name for each one so the downloads do not overwrite each other."
+    },
+    {
+      "question": "What character styles does OC Maker suit?",
+      "answer": "It suits clean, stylised figures built from stacked parts: everyday modern characters, fantasy adventurers, period-flavoured dress or quiet slice-of-life designs. It is not a realistic portrait tool, and it has no pose control or custom drawing. Within that range, the layer options and named swatches give you enough room to make a figure that reads as yours. It is best at figures that read clearly as flat shapes rather than at portraits with fine detail."
+    },
+    {
+      "question": "Does the character sheet include colours?",
+      "answer": "Yes. The plain-text sheet lists each layer choice together with its colour name, such as teal hair, ochre cloth or cream boots, exactly as they appear on screen. That makes it a practical reference for drawing the character again or writing a description, without reopening OC Maker. The PNG carries the colours as pixels; the sheet carries them as words."
+    },
+    {
+      "question": "Can I use it offline?",
+      "answer": "OC Maker runs entirely in your browser and never sends your choices anywhere, but the page itself has to load from the site first, so you need a connection once. There is no installable app and no offline cache. Once open, every change is instant and local, and the PNG and character sheet are saved to your device. That means OC Maker works on a train once the tab is open, as long as the page has loaded."
+    },
+    {
+      "question": "How do I keep a character consistent across several images?",
+      "answer": "Download the character sheet with each PNG and keep the two together; the sheet records the layer names and colour swatches that made the figure. Reopen the share link or rebuild those exact layers in OC Maker before exporting a new picture. Change one layer at a time and compare against the sheet so the character does not drift between images."
+    },
+    {
+      "question": "Is there a right order to pick the layers?",
+      "answer": "A practical order is body first, then face shape and eyes, then hair, outfit, shoes and accessories last. The body changes proportions that every other layer sits on, and the outfit colour is easiest to balance once the head is decided. You can go back and change any layer at any point, so the order is a habit rather than a rule."
     }
   ],
   "schema": {
-    "@context": "https://schema.org",
+    "@context": "Https://schema.org",
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "Oc Maker",
-        "url": "https://ocmaker.link/",
+        "name": "OC Maker",
+        "url": "Https://ocmaker.link/",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web browser",
         "description": "A free, browser-based layered character creator. Choose a body, face shape, eyes, hair, outfit, shoes and accessories, set a colour per layer, lock what you like, then download a transparent PNG and a character sheet.",
@@ -383,7 +847,7 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Is Oc Maker free to use?",
+            "name": "Is OC Maker free to use?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. The layered character creator, the transparent PNG export and the character sheet are free, and no account is needed to download."
@@ -410,7 +874,7 @@
             "name": "Can I use the character I make?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Every layer is Oc Maker's own original art, and the character you assemble is yours to download and use. You cannot sell the individual layers or repackage the library."
+              "text": "Yes. Every layer is OC Maker's own original art, and the character you assemble is yours to download and use. You cannot sell the individual layers or repackage the library."
             }
           },
           {
@@ -418,7 +882,7 @@
             "name": "Does your character creator use AI?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. It is a hand-drawn layered character creator: each face shape, eye, hairstyle and outfit was drawn for the tool and you choose them one by one, with nothing generated from a prompt."
+              "text": "No. It is a hand-drawn layered character creator: each face shape, eye, hairstyle and outfit was drawn for OC Maker and you choose them one by one, with nothing generated from a prompt."
             }
           },
           {
@@ -443,6 +907,54 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Write through the message form on the contact page and include what you were trying to build and what you expected to see."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I make more than one character from the same base?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The base body is just the starting figure; every other layer sits on top of it, so the same body can carry any number of different characters simply by changing face shape, eyes, hair, outfit, shoes and accessories. Nothing you change is shared between them, and each character is exported as its own PNG and sheet. Keep a separate file name for each one so the downloads do not overwrite each other."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What character styles does OC Maker suit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It suits clean, stylised figures built from stacked parts: everyday modern characters, fantasy adventurers, period-flavoured dress or quiet slice-of-life designs. It is not a realistic portrait tool, and it has no pose control or custom drawing. Within that range, the layer options and named swatches give you enough room to make a figure that reads as yours. It is best at figures that read clearly as flat shapes rather than at portraits with fine detail."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the character sheet include colours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The plain-text sheet lists each layer choice together with its colour name, such as teal hair, ochre cloth or cream boots, exactly as they appear on screen. That makes it a practical reference for drawing the character again or writing a description, without reopening OC Maker. The PNG carries the colours as pixels; the sheet carries them as words."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use it offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "OC Maker runs entirely in your browser and never sends your choices anywhere, but the page itself has to load from the site first, so you need a connection once. There is no installable app and no offline cache. Once open, every change is instant and local, and the PNG and character sheet are saved to your device. That means OC Maker works on a train once the tab is open, as long as the page has loaded."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I keep a character consistent across several images?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Download the character sheet with each PNG and keep the two together; the sheet records the layer names and colour swatches that made the figure. Reopen the share link or rebuild those exact layers in OC Maker before exporting a new picture. Change one layer at a time and compare against the sheet so the character does not drift between images."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a right order to pick the layers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A practical order is body first, then face shape and eyes, then hair, outfit, shoes and accessories last. The body changes proportions that every other layer sits on, and the outfit colour is easiest to balance once the head is decided. You can go back and change any layer at any point, so the order is a habit rather than a rule."
             }
           }
         ]
