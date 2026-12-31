@@ -1,0 +1,452 @@
+{
+  "title": "OC Maker – Free Layered OC Creator, No Sign-Up, PNG Export",
+  "description": "Build an OC layer by layer: face, eyes, hair, outfit, accessories, colors. Lock a layer, randomize the rest, undo, download a PNG and a character sheet. Free, no sign-up.",
+  "h1": "OC Maker – build a full-body original character in your browser",
+  "heroText": "Oc Maker is a free, browser-based character creator: stack a body, a face shape, eyes, hair, an outfit, shoes and accessories, change each layer's colour, then download a transparent PNG and a short character sheet. Nothing is uploaded and no account is needed to download.",
+  "ctas": [
+    {
+      "label": "Download my character PNG",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the paid plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "studio-panel",
+      "title": "Build the character",
+      "body": "The working OC maker opens as one bounded panel: the figure in the middle, the layers down the side. Every change lands on the canvas as you make it, so the character you see is the character you download.",
+      "items": [
+        {
+          "title": "The canvas",
+          "body": "Your full body figure, with a transparent background behind it. Zoom out to check the silhouette as a shape before you commit to a download."
+        },
+        {
+          "title": "The layer list",
+          "body": "Body, face shape, eyes, hair, outfit, shoes and accessories, in the order they stack. Click a layer to open its options; click again to close it."
+        },
+        {
+          "title": "The Export panel",
+          "body": "Download the figure as a transparent PNG and the character sheet as a plain-text file. Both carry the layer names and colours you picked, exactly as they are on screen."
+        },
+        {
+          "title": "What it never does",
+          "body": "It never uploads your figure anywhere, never asks you to describe the character in words, and never needs an account. The whole tool runs in your browser and nothing you pick leaves the tab, as the [privacy policy](/privacy/) sets out."
+        },
+        {
+          "title": "Who this is for",
+          "body": "OC creators, fan artists and tabletop players who want the character now and want to choose every part themselves. If you would rather describe a character and wait for a picture, this is the wrong kind of tool."
+        },
+        {
+          "title": "A character starts as a body",
+          "body": "On first load the canvas shows the base body alone, with a plain face and no hair, outfit or accessories. Nothing is preselected to look finished, so the first choice you make is genuinely yours."
+        },
+        {
+          "title": "Where the tool sits",
+          "body": "The canvas, the layer list and the download buttons are all on this page, one screen down. There is no wizard, no sign-in wall and no step to skip before a figure appears, so a visitor lands on an OC maker that already works."
+        },
+        {
+          "title": "On a small screen",
+          "body": "The same layered creator runs on a phone browser, with the layer list under the figure instead of beside it. A character built on a laptop can be rebuilt on a phone in the same order, since every option is reachable from either."
+        },
+        {
+          "title": "What a visitor can pick first",
+          "body": "Nothing is blocked behind a choice. On the first screen the OC maker already shows a body the visitor can dress, so a figure exists before the first option is picked and every later choice only adds to it."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A full character, layer by layer",
+      "body": "This is a real build, in the order the panels are stacked. Follow it once and you have a character of your own; the next time you can skip straight to the layers you care about.",
+      "items": [
+        {
+          "title": "The starting point",
+          "body": "A blank body layer with no face, hair, outfit or accessories. Set nothing first and the figure is a neutral base with the default colours."
+        },
+        {
+          "title": "The finished figure",
+          "body": "A long-faced character, narrow eyes, a short fringe, a belted tunic, dark boots and round glasses. Every one of those parts is still editable after the fact."
+        },
+        {
+          "title": "What to check on the way",
+          "body": "At each step the canvas shows the result before you move on. If a layer overlaps something you liked, undo one step and pick a different option rather than starting over."
+        },
+        {
+          "title": "What this build cannot do",
+          "body": "There is no face editor with sliders for the nose, no pose change beyond the draws on offer, and no upload of your own drawings. Those are not what this creator is for."
+        },
+        {
+          "title": "Why the order matters",
+          "body": "Layers cover each other from the bottom up, the way stacked paper does. A body chosen after the outfit still ends up underneath it, but the shape you wanted may be gone, so choosing top-down the first time saves rework. Most people who use an OC maker go body, face, eyes, hair, then clothing."
+        },
+        {
+          "title": "Where the example stops",
+          "body": "This walk-through covers one figure from an empty body to a finished download. It does not list every layer option the tool carries; the panels scroll, so the examples here are one pick per layer, not the full set."
+        },
+        {
+          "title": "A second build, different choices",
+          "body": "Take the same order again with a different goal: a round face, wide eyes, long hair tied back, a short cape and no glasses. The face shape changes how the eyes read, so the same eye option reads younger here than it did on the long face."
+        },
+        {
+          "title": "Checking your own work",
+          "body": "Before you download, look at the figure at the size it will be shown and check three things: the hair does not cut across an eye, the outfit hem reaches the shoes, and the colours do not merge two touching layers into one shape."
+        },
+        {
+          "title": "Building a cast from one face",
+          "body": "Fan artists often need one character in three outfits. Lock the face shape, the eyes and the hair, then change only the outfit and the shoes three times. Each pass costs one or two picks, and the OC maker keeps the identity fixed while the clothing changes."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Start with the body",
+          "body": "Pick the body layer first, because every other layer sits on top of it. Choose the build and the stance, then set the skin colour. If you pick the body last, the outfit may already block the arms you wanted. Nothing else moves until you choose it."
+        },
+        {
+          "title": "Set the face shape",
+          "body": "The face shape decides how jaw, chin and cheek read at a distance; the eyes sit on top. Pick the face that suits the character, then adjust its eyes. A round face with narrow eyes reads older than the same eyes on a long face, so try both before you commit."
+        },
+        {
+          "title": "Pick eyes and hair",
+          "body": "Eyes come before hair, because a fringe covers eyebrows. Choose an eye shape and its colour, then a hairstyle and a hair colour. If the fringe hides too much of the face, swap to a different hair before you repaint anything else."
+        },
+        {
+          "title": "Dress the figure",
+          "body": "Outfits sit above the body and shoes go on last. Set the garment colour, then any accent colour the outfit carries. Shoes cover the ankles, so check where the outfit hem lands once they are on; a hem that shows only bare legs will be hidden."
+        },
+        {
+          "title": "Add accessories and finish colours",
+          "body": "Glasses, hats, scarves and held props sit above everything else. Add them one at a time and watch which layer they cover. Colours are per layer, so the tunic and the scarf can each carry their own shade, and the hair keeps its colour when the outfit changes."
+        },
+        {
+          "title": "Check the silhouette, then download",
+          "body": "Zoom out so the figure is small on the screen. If the outline still reads clearly, the character works at thumbnail size on the profile it will be used on. If not, undo the last colour change and try again."
+        },
+        {
+          "title": "Read the character sheet back",
+          "body": "Open the files you downloaded. The sheet should list the same face, eyes, hair, outfit and accessories that are on the canvas. If a layer name is missing, check whether that layer was set at all before you download again."
+        },
+        {
+          "title": "Keep the face, swap the hair",
+          "body": "For a second take on the same character, lock the face shape and the eyes, then change only the hair and the outfit. The new figure reads as a relative of the first rather than a stranger, and you never redraw the part you were happy with."
+        },
+        {
+          "title": "When to undo instead of starting over",
+          "body": "Undo is for a single wrong pick. Reset is for a character that has drifted too far from the idea you started with. If two or three changes in a row each felt off, reset and rebuild from the layers you liked."
+        }
+      ]
+    },
+    {
+      "id": "layers",
+      "title": "Layers you can change on their own",
+      "body": "Each part of the figure is its own layer, so changing hairstyles never touches the face, and changing outfits never moves the eyes. That is what separates this character creator from a single flat sticker. In this OC maker the layer list runs in the order the parts stack, top to bottom on the canvas.",
+      "items": [
+        {
+          "title": "Body",
+          "body": "Sets the build and the stance. This is the layer every other layer sits on, so it changes the figure most."
+        },
+        {
+          "title": "Face shape",
+          "body": "Sets jaw, chin and cheeks. One choice per figure, and the base for every expression you will ever give it."
+        },
+        {
+          "title": "Eyes",
+          "body": "Eye shape and eye colour as one layer, sitting over the face and under hair. Narrow eyes on a round face read older than wide eyes on the same face."
+        },
+        {
+          "title": "Hair",
+          "body": "A drawn hairstyle with its own colour, so a fringe can sit over or under the brow. Swap the hairstyle and the face stays put."
+        },
+        {
+          "title": "Outfits and shoes",
+          "body": "Outfits stack above the body and shoes close the figure. Both carry an accent colour, so a tunic and its trim can be different shades."
+        },
+        {
+          "title": "Accessories",
+          "body": "Glasses, hats, scarves and props, each a separate piece you add or leave off. They sit above everything else, which is why hats cover hair."
+        },
+        {
+          "title": "Colours, layer by layer",
+          "body": "Each layer keeps its own colour, so a navy outfit and a copper scarf stay separate choices. Recolouring the hair never repaints the tunic, and the skin colour you set on the body stays wherever the outfit leaves it visible."
+        },
+        {
+          "title": "Why the layers stay separate",
+          "body": "Because no layer is flattened into another, you can come back at any point and change one part without disturbing the rest. A character built this way can be reworked for a different scene instead of redrawn."
+        },
+        {
+          "title": "Pick layers, not a preset",
+          "body": "Each part is chosen on its own, so nothing changes that you did not choose. There is no preset character that overrides your picks, which is what keeps a build from drifting into a look you did not want."
+        },
+        {
+          "title": "Reusing a layer across figures",
+          "body": "Because the layers belong to the tool rather than to one character, the same body and face shape can sit under any outfit or hairstyle. Build the figure you want, then change one layer at a time to spin it into a squad of related characters."
+        }
+      ]
+    },
+    {
+      "id": "lock-and-randomize",
+      "title": "Lock what you like, randomize the rest",
+      "body": "Not sure what to change? Lock the layers that are already right and roll everything else. An OC maker that locks per layer lets you keep the parts that work while the figure changes around them.",
+      "items": [
+        {
+          "title": "Good layers to lock",
+          "body": "Lock the face shape and the eyes first. They carry the character's identity, so rolling hair and outfits around them gives variations that still read as the same person."
+        },
+        {
+          "title": "Good layers to leave free",
+          "body": "Hair, outfits, shoes and accessories are the ones worth rolling. Their combinations change the silhouette most, so they deliver the widest spread of new looks per roll."
+        },
+        {
+          "title": "When a randomizer is badly behaved",
+          "body": "Nothing is filtered, so a roll can pair a heavy coat with sandals or a bright palette with a dark one. That is how you find combinations you would not have tried; lock the one you like and roll again."
+        },
+        {
+          "title": "Variations for a cast",
+          "body": "Building a group for a story or a campaign, lock the body and the face shape of one figure and roll the rest for each sibling character. Family resemblance works better when it lives in the layer that cannot be rolled away."
+        },
+        {
+          "title": "Saving yourself a reset",
+          "body": "Before you roll, take one last look at what is unlocked. A forgotten lock is what sends a good face into a new body you did not ask for, and undo will not help if you liked the roll after it."
+        },
+        {
+          "title": "What the randomizer is not",
+          "body": "It is not a prompt and it does not judge the result. Every option in an unlocked layer is fair game, which is why some rolls look wrong at first glance and worth a second look before you roll past them."
+        },
+        {
+          "title": "Roll one layer at a time",
+          "body": "If a full roll is too much at once, roll again with fewer layers left unlocked. Locking four of the seven layers narrows the OC maker to the one part you are still deciding about, and that is where a variation stops feeling random."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Lock a layer",
+          "body": "Lock the face shape, the hair, or any single layer you want to keep. A locked layer stays exactly as it is while the rest of the figure changes around it."
+        },
+        {
+          "title": "Roll the rest",
+          "body": "Randomize rebuilds every unlocked layer at once, giving you a whole new variation in one action. Roll again until something interesting appears, then lock that too."
+        },
+        {
+          "title": "Compare two rolls",
+          "body": "Undo returns to the previous variation, so you can keep the one you liked and try again. There is no list of past rolls to scroll: undo walks straight back one step at a time."
+        },
+        {
+          "title": "Undo or reset",
+          "body": "Undo steps back one change at a time. Reset clears the canvas back to the first body, and you begin again from nothing."
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "title": "What you get when you download",
+      "body": "Two files leave the browser: the figure, and the character sheet that names it. Neither leaves your device, and neither is held on a server you have to wait for.",
+      "items": [
+        {
+          "title": "Transparent PNG",
+          "body": "The PNG keeps its transparent background, so the character drops onto any colour, avatar circle or profile panel without a white halo."
+        },
+        {
+          "title": "Character sheet",
+          "body": "A short plain-text sheet listing the layers you chose, ready to paste into a profile, a folder note or a commission brief."
+        },
+        {
+          "title": "Full body proportions",
+          "body": "The figure is drawn head to toe at the colours you set, not a cropped portrait and not a re-coloured sample image."
+        },
+        {
+          "title": "If a download fails",
+          "body": "Reopen the Export panel and download again. The canvas is still there, so nothing you built is lost. If it happens twice for the same figure, the [contact page](/contact/) takes the details."
+        },
+        {
+          "title": "What the free download covers",
+          "body": "The free download gives you one transparent PNG of the figure and the character sheet, with no sign-up in the way. When you want a heavier file, a set of expressions or a saved library of characters, the [pricing page](/pricing/) lists the plans that add them, and the [refund policy](/refund/) covers paid orders."
+        },
+        {
+          "title": "The file name and the sheet together",
+          "body": "The downloaded PNG and the character sheet describe the same figure, so keep them side by side. If you send the sheet to a collaborator, the names on it are the layers they will need to match when they rebuild the character."
+        },
+        {
+          "title": "Using the PNG on a page",
+          "body": "Because the figure is transparent, place it on any surface and it keeps its own outline. For a profile picture, crop to the head and shoulders; for a reference, show the whole body so proportions stay readable."
+        },
+        {
+          "title": "Two formats, one click each",
+          "body": "The OC maker hands back a picture and a text description from the same download panel. Save both before you close the tab, since neither is stored anywhere after the page is closed and nothing can be recovered later."
+        }
+      ]
+    },
+    {
+      "id": "hand-drawn-not-ai",
+      "title": "Hand-drawn art, not a prompt",
+      "body": "Every layer was drawn for this tool. Nothing is generated when you press an action, so no two characters come out looking like the same repeat.",
+      "items": [
+        {
+          "title": "One drawing, one style",
+          "body": "Body, face and eyes come from the same set of drawings, so they fit together without a seam or a mismatched outline."
+        },
+        {
+          "title": "No prompt, no waiting",
+          "body": "You pick each part yourself. There is no text box to describe a character in words, and no wait for a result to arrive."
+        },
+        {
+          "title": "Yours to use",
+          "body": "Every layer is Oc Maker's own original art, and the character you assemble is yours to download and use."
+        },
+        {
+          "title": "Not a replacement for drawing",
+          "body": "This is a creator for original characters you assemble now. It does not replace painting your own art by hand."
+        },
+        {
+          "title": "Where the art comes from",
+          "body": "The layers were drawn for this site rather than collected from a library of user uploads, which is why the whole set shares one outline and one hand. The site is independent and not affiliated with the other character makers it may be compared to; the [terms page](/terms/) sets that out."
+        },
+        {
+          "title": "Can a character look like an existing one",
+          "body": "Only as far as any layered system can. The parts are shared between everyone, so two creators who pick the same layers will get the same figure. What makes it yours is the combination and the colours you chose."
+        },
+        {
+          "title": "What a generated image cannot give you",
+          "body": "A picture generated from a sentence is a single flattened file, and changing one detail means describing the whole thing again. A layered character can be re-picked one part at a time, which is the difference you feel after the third change of heart."
+        },
+        {
+          "title": "A different job from a prompt tool",
+          "body": "An OC maker that draws from words is answering a different question: it invents the character. This one assumes you already know who the character is and want to pick the face shape, the hair and the outfit yourself."
+        },
+        {
+          "title": "Every option was drawn for this site",
+          "body": "The OC maker does not lean on a model that invents a picture on demand. Each option exists because it was drawn and added here, so the number of looks is fixed and every one of them fits the style of the rest."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions people ask first",
+      "body": "Whether it costs anything, what happens to your work, and what you can do with the result. The OC maker answers the short ones below; longer questions about a single problem go on the [contact page](/contact/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Oc Maker free to use?",
+      "answer": "Yes. The layered character creator, the transparent PNG export and the character sheet are free, and no account is needed to download. Everything runs in your browser, so there is nothing to sign up for and no waiting for a server."
+    },
+    {
+      "question": "Do I need an account to download?",
+      "answer": "No. You can build the whole character and download the PNG and the character sheet without signing in. An account is only needed if you want the paid plans, which add larger files and saved characters."
+    },
+    {
+      "question": "What does the downloaded file look like?",
+      "answer": "You get a full-body figure as a transparent PNG, plus a short character sheet that lists the layers you chose so you can describe the character elsewhere. The PNG has no background, so it sits cleanly over any colour."
+    },
+    {
+      "question": "Can I use the character I make?",
+      "answer": "Yes. Every layer is Oc Maker's own original art, and the character you assemble is yours to download and use. You cannot sell the individual layers or repackage the library, but the finished figure is yours."
+    },
+    {
+      "question": "Does your character creator use AI?",
+      "answer": "No. This is a hand-drawn layered character creator: each face shape, eye, hairstyle and outfit was drawn for the tool and you choose them one by one. Nothing is generated from a prompt, so you always know exactly which layer you picked."
+    },
+    {
+      "question": "How is this different from a text-based character generator?",
+      "answer": "A text generator describes a character in words; this is an editable visual tool. You see the figure as you build it, change any single layer at any time, and download an actual image instead of a description you would need to draw yourself."
+    },
+    {
+      "question": "Can I change just the hair or the outfit?",
+      "answer": "Yes. Every part of the figure is its own layer, so you can swap hairstyles or outfits without touching the face. Lock a layer and it stays put while the rest of the character changes."
+    },
+    {
+      "question": "Where can I ask a question or report a problem?",
+      "answer": "Write to us through the message form on the [contact page](/contact/) and include what you were trying to build and what you expected to see. For questions about a paid plan, the [pricing page](/pricing/) shows what each plan includes."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Oc Maker",
+        "url": "https://ocmaker.link/",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web browser",
+        "description": "A free, browser-based layered character creator. Choose a body, face shape, eyes, hair, outfit, shoes and accessories, set a colour per layer, lock what you like, then download a transparent PNG and a character sheet.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Oc Maker free to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The layered character creator, the transparent PNG export and the character sheet are free, and no account is needed to download."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an account to download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. You can build the whole character and download the PNG and the character sheet without signing in. An account is only needed for the paid plans."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the downloaded file look like?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A full-body figure as a transparent PNG, plus a short character sheet that lists the layers you chose so you can describe the character elsewhere."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the character I make?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every layer is Oc Maker's own original art, and the character you assemble is yours to download and use. You cannot sell the individual layers or repackage the library."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does your character creator use AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It is a hand-drawn layered character creator: each face shape, eye, hairstyle and outfit was drawn for the tool and you choose them one by one, with nothing generated from a prompt."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is this different from a text-based character generator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A text generator describes a character in words; this is an editable visual tool. You see the figure as you build it, change any single layer, and download an actual image instead of a description."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I change just the hair or the outfit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every part of the figure is its own layer, so you can swap hairstyles or outfits without touching the face, and a locked layer stays put while the rest changes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I ask a question or report a problem?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Write through the message form on the contact page and include what you were trying to build and what you expected to see."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
