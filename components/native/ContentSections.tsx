@@ -1,22 +1,9 @@
 import type { ReactNode } from "react";
-
-export type ContentSection = {
-  id: string;
-  title?: string;
-  body?: string;
-  items?: { title: string; body: string }[];
-  steps?: string[];
-  table?: {
-    caption?: string;
-    columns?: string[];
-    rows?: { cells: string[] }[];
-    lastCheckedAt?: string;
-  };
-};
+import type { PageSection } from "@/lib/content";
 
 export type FaqItem = { question: string; answer: string };
 
-/** Turn approved copy into React nodes: [label](href), **bold**, \n paragraphs. */
+/** Turn approved copy into React nodes: [label](href), **bold**. */
 export function richText(text: string): ReactNode {
   if (!text) return null;
   const nodes: ReactNode[] = [];
@@ -55,81 +42,85 @@ export function richText(text: string): ReactNode {
   return nodes;
 }
 
-export function ContentSections({ sections }: { sections: ContentSection[] }) {
+export function ContentSections({ sections }: { sections: PageSection[] }) {
   return (
-    <>
+    <div className="oc-sections">
       {sections.map((section) => (
         <section key={section.id} id={section.id} className="oc-section">
-          {section.title ? <h2>{section.title}</h2> : null}
-          {section.body
-            ? section.body.split(/\n+/).map((p, i) => (
-                <p key={i} className="oc-prose">
-                  {richText(p)}
-                </p>
-              ))
-            : null}
-          {section.steps && section.steps.length ? (
-            <ol className="oc-steps">
-              {section.steps.map((step, i) => (
-                <li key={i}>{richText(step)}</li>
-              ))}
-            </ol>
-          ) : null}
-          {section.items && section.items.length ? (
-            <ul className="oc-items">
-              {section.items.map((item, i) => (
-                <li key={i}>
-                  <h3>{item.title}</h3>
-                  <p>{richText(item.body)}</p>
-                </li>
-              ))}
-            </ul>
-          ) : null}
-          {section.table ? (
-            <div>
-              <div className="oc-table-wrap">
-                <table className="oc-table">
-                  {section.table.caption ? (
-                    <caption>{section.table.caption}</caption>
-                  ) : null}
-                  {section.table.columns ? (
-                    <thead>
-                      <tr>
-                        {section.table.columns.map((col, i) => (
-                          <th key={i} scope="col">
-                            {col}
-                          </th>
-                        ))}
-                      </tr>
-                    </thead>
-                  ) : null}
-                  <tbody>
-                    {(section.table.rows ?? []).map((row, ri) => (
-                      <tr key={ri}>
-                        {row.cells.map((cell, ci) =>
-                          ci === 0 ? (
-                            <th key={ci} scope="row">
-                              {richText(cell)}
+          <div className="oc-wrap">
+            {section.title ? <h2>{section.title}</h2> : null}
+            {section.body
+              ? section.body.split(/\n+/).map((p, i) => (
+                  <p key={i} className="oc-prose">
+                    {richText(p)}
+                  </p>
+                ))
+              : null}
+            {section.steps && section.steps.length ? (
+              <ol className="oc-steps">
+                {section.steps.map((step, i) => (
+                  <li key={i}>
+                    <h3>{step.title}</h3>
+                    {step.body ? <p>{richText(step.body)}</p> : null}
+                  </li>
+                ))}
+              </ol>
+            ) : null}
+            {section.items && section.items.length ? (
+              <ul className="oc-items">
+                {section.items.map((item, i) => (
+                  <li key={i}>
+                    <h3>{item.title}</h3>
+                    <p>{richText(item.body)}</p>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+            {section.table ? (
+              <div>
+                <div className="oc-table-wrap">
+                  <table className="oc-table">
+                    {section.table.caption ? <caption>{section.table.caption}</caption> : null}
+                    {section.table.columns ? (
+                      <thead>
+                        <tr>
+                          {section.table.columns.map((col, i) => (
+                            <th key={i} scope="col">
+                              {col}
                             </th>
-                          ) : (
-                            <td key={ci}>{richText(cell)}</td>
-                          ),
-                        )}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
+                          ))}
+                        </tr>
+                      </thead>
+                    ) : null}
+                    <tbody>
+                      {(section.table.rows ?? []).map((row, ri) => (
+                        <tr key={ri}>
+                          {row.cells.map((cell, ci) =>
+                            ci === 0 ? (
+                              <th key={ci} scope="row">
+                                {richText(cell)}
+                              </th>
+                            ) : (
+                              <td key={ci}>{richText(cell)}</td>
+                            ),
+                          )}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                {section.table.lastCheckedAt ? (
+                  <p className="oc-table-note">
+                    Last checked{" "}
+                    <time dateTime={section.table.lastCheckedAt}>{section.table.lastCheckedAt}</time>
+                  </p>
+                ) : null}
               </div>
-              {section.table.lastCheckedAt ? (
-                <p className="oc-table-note">
-                  Last checked <time dateTime={section.table.lastCheckedAt}>{section.table.lastCheckedAt}</time>
-                </p>
-              ) : null}
-            </div>
-          ) : null}
+            ) : null}
+          </div>
         </section>
       ))}
-    </>
+    </div>
   );
 }
 

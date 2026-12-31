@@ -272,17 +272,18 @@ export function randomizeUnlocked(s: CharacterState): CharacterState {
     if (cur.locked) continue;
     const real = layer.options.filter((o) => o.id !== "none");
     const pool = real.length ? real : layer.options;
-    const avoid = cur.option === "none" ? undefined : cur.option;
+    const avoid = cur.option === "none" ? undefined : pool.find((o) => o.id === cur.option);
     const chosen = pick(pool, avoid);
-    const colorAvoid = cur.color;
+    const colorAvoid = layer.colors.find((c) => c.hex === cur.color);
     const color = layer.id === "face" && next.body.color && !next.body.locked
       ? next.body.color
       : pick(layer.colors, colorAvoid).hex;
     const updated: LayerState = { ...cur, option: chosen.id, color };
     if (layer.trimColors) {
-      updated.trim = pick(layer.trimColors, cur.trim ?? cur.color).hex;
+      const trimAvoid = layer.trimColors.find((c) => c.hex === (cur.trim ?? cur.color));
+      updated.trim = pick(layer.trimColors, trimAvoid).hex;
       if (updated.trim === updated.color && layer.trimColors.length > 1) {
-        updated.trim = pick(layer.trimColors, updated.color).hex;
+        updated.trim = pick(layer.trimColors, layer.trimColors.find((c) => c.hex === updated.trim)).hex;
       }
     }
     next[layer.id] = updated;

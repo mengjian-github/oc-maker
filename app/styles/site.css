@@ -520,6 +520,13 @@ img, svg { max-width: 100%; }
 .oc-faq details p { margin: 0 0 16px; color: var(--muted); }
 .oc-faq summary:focus-visible { outline: 3px solid var(--rose); outline-offset: 2px; }
 
+.oc-plan-body { margin: 0; font-size: 0.95rem; color: var(--cream); line-height: 1.55; flex: 1; }
+.oc-plan-cta { margin-top: auto; text-align: center; text-decoration: none; justify-content: center; }
+.oc-plan-grid[data-billing="monthly"] .oc-plan[data-period="annual"],
+.oc-plan-grid[data-billing="annual"] .oc-plan[data-period="monthly"] { display: none; }
+.oc-pricing-lede { max-width: var(--measure); color: var(--muted); }
+.oc-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
 /* contact form */
 .oc-form { max-width: 620px; display: grid; gap: 16px; margin-top: 20px; }
 .oc-field { display: grid; gap: 6px; }

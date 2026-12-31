@@ -1,7 +1,7 @@
 import type { NativeRouteProps } from "./registry";
 import { SiteHeader, SiteFooter, type SiteChromeProps } from "@/components/site/SiteChrome";
 import { ContentSections, FaqList } from "./ContentSections";
-import { OcStudioTool } from "./OcStudioTool";
+import OcStudioTool from "./OcStudioTool";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 function str(t: unknown, key: string, fallback: string): string {
@@ -26,7 +26,7 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
       </a>
       <SiteHeader config={chrome} currentPath={route.path} />
       <main id="main">
-        <section className="oc-hero" aria-labelledby="oc-home-title">
+        <section id="tool" className="oc-hero" aria-labelledby="oc-home-title">
           <div className="oc-wrap">
             <h1 id="oc-home-title" className="oc-hero-title">
               {content.h1}

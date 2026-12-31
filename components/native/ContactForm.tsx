@@ -17,10 +17,15 @@ export function ContactForm({ t }: { t: UiStrings }) {
     }
     setState("sending");
     try {
-      const res = await fetch("/api/contact", {
+      const res = await fetch("/api/_site/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: name.trim(), email: email.trim(), message: message.trim() }),
+        body: JSON.stringify({
+          name: name.trim(),
+          email: email.trim(),
+          message: message.trim(),
+          path: typeof window !== "undefined" ? window.location.pathname : "/contact/",
+        }),
       });
       if (!res.ok) throw new Error("contact_failed");
       setState("sent");

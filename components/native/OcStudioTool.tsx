@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { track } from "@/lib/shipsite-events";
 import {
   DEFAULT_STATE,
   LAYERS,
@@ -143,12 +144,14 @@ export default function OcStudioTool({ canvasLabel }: OcStudioToolProps) {
   const onRandomise = useCallback(() => {
     const next = randomizeUnlocked(state);
     const locked = lockedSummary(state);
+    track("task_start", { capability: "oc-layer-studio" });
     commit(
       next,
       locked
         ? `Randomised the unlocked layers. ${locked}. Undo to go back.`
         : "Randomised all 7 layers. Undo to go back.",
     );
+    track("task_complete", { capability: "oc-layer-studio" });
   }, [state, commit]);
 
   const onUndo = useCallback(() => {
@@ -186,6 +189,7 @@ export default function OcStudioTool({ canvasLabel }: OcStudioToolProps) {
         return;
       }
       downloadBlob(blob, "oc-transparent-1024.png");
+      track("export", { format: "png", capability: "oc-layer-studio" });
       setStatus(
         `Saved oc-transparent-1024.png — ${state.hair.option === "none" ? "no hair" : layerOptionLabel("hair", state.hair.option)} · 1024×1024 transparent PNG.`,
       );
@@ -200,6 +204,7 @@ export default function OcStudioTool({ canvasLabel }: OcStudioToolProps) {
       const text = characterSheet(state);
       const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
       downloadBlob(blob, "oc-character-sheet.txt");
+      track("export", { format: "txt", capability: "oc-layer-studio" });
       setStatus(
         `Saved oc-character-sheet.txt — the 7 layer settings and colours written out. ${
           history.length ? "Undo still works." : ""
