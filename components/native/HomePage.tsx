@@ -37,22 +37,10 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
         </section>
 
         <div className="oc-sections">
-          {sections.map((raw, index) => {
+          {sections.map((raw) => {
             const section =
               raw.id === "tool" ? { ...raw, id: "how-the-studio-works" } : raw;
-            if (index === 0 || section.id === "faq") {
-              return <ContentSection key={section.id} section={section} />;
-            }
-            return (
-              <details key={section.id} id={section.id} className="oc-fold oc-section">
-                <summary>
-                  <h2>{section.title}</h2>
-                </summary>
-                <div className="oc-wrap oc-fold-body">
-                  <SectionBody section={section} />
-                </div>
-              </details>
-            );
+            return <ContentSection key={section.id} section={section} />;
           })}
         </div>
 

@@ -575,10 +575,18 @@ main a:not(.oc-btn):not(.oc-linkbtn),
 
 /* faq */
 .oc-faq { display: grid; gap: 10px; margin-top: 18px; max-width: var(--measure); }
-.oc-faq details {
+.oc-faq details,
+.oc-faq-item {
   background: var(--surface);
   border-radius: var(--r-md);
   padding: 0 18px;
+}
+.oc-faq-q {
+  margin: 0;
+  padding: 16px 0 10px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--cream);
 }
 .oc-faq summary {
   cursor: pointer;
@@ -595,7 +603,8 @@ main a:not(.oc-btn):not(.oc-linkbtn),
 .oc-faq summary::-webkit-details-marker { display: none; }
 .oc-faq summary::after { content: "+"; color: var(--accent); font-size: 1.3rem; line-height: 1; }
 .oc-faq details[open] summary::after { content: "–"; }
-.oc-faq details p { margin: 0 0 16px; color: var(--muted); }
+.oc-faq details p,
+.oc-faq .oc-faq-item p { margin: 0 0 16px; color: var(--muted); }
 .oc-faq summary:focus-visible { outline: 3px solid var(--rose); outline-offset: 2px; }
 
 .oc-plan-body { margin: 0; font-size: 0.95rem; color: var(--cream); line-height: 1.55; flex: 1; }
