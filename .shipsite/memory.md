@@ -20,4 +20,4 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
-_(none yet)_
+- 2026-12-31 · The primary keyword OC Maker appears at most once per sentence and keyword density stays within the 1–3% target instead of being underused. — why: QA sent it back on / (from copy agent)
