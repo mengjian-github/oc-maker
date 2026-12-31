@@ -143,7 +143,10 @@ function paymentConfig(env) {
     key: key || "",
     webhookSecret: webhookSecret || "",
     prices,
-    introCoupon: env.STRIPE_INTRO_COUPON || "",
+    // First-month Pro offer: a Stripe promotion code restricted to
+    // first-time customers (restrictions.first_time_transaction), never a
+    // plain coupon every returning buyer could reuse.
+    introPromo: env.STRIPE_INTRO_PROMO || "",
   };
 }
 
@@ -386,7 +389,7 @@ async function handlePayCheckout(request, env) {
     "line_items[0][quantity]": 1,
   };
   if (mode === "subscription") params["subscription_data[metadata]"] = metadata;
-  if (tier.id === "pro" && config.introCoupon) params["discounts[0][coupon]"] = config.introCoupon;
+  if (tier.id === "pro" && config.introPromo) params["discounts[0][promotion_code]"] = config.introPromo;
   const result = await stripeFetch(config, "/checkout/sessions", params);
   if (!result.ok || !result.data?.url) {
     return html(

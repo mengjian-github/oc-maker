@@ -43,6 +43,12 @@ binding = "CF_VERSION_METADATA"
 SHIPSITE_PROJECT_ID = "prj_499c5057-198"
 NEXT_PUBLIC_SITE_URL = "https://prj-499c5057-198-oc-maker.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+STRIPE_PRICE_PRO = "price_1UsgSxGILeKe9Uoa3G9tQKwt"
+STRIPE_PRICE_PRO_ANNUAL = "price_1UsgSyGILeKe9UoasvLe0Jky"
+STRIPE_PRICE_STUDIO = "price_1UsgSzGILeKe9UoaERF9N2Ny"
+STRIPE_PRICE_STUDIO_ANNUAL = "price_1UsgT0GILeKe9UoawomqGmFs"
+STRIPE_PRICE_PRO_PASS = "price_1UsgT1GILeKe9UoaMFIbEibh"
+STRIPE_INTRO_PROMO = "promo_1UsgUhGILeKe9UoabGyAJb8C"
 
 [env.production]
 name = "ocmaker-link"
