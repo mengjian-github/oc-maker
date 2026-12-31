@@ -92,14 +92,21 @@ export function SiteHeader({ config, currentPath }: SiteChromeProps) {
   const nav: NavEntry[] = config && config.nav && config.nav.length ? config.nav : FALLBACK_NAV;
   // The brand already links to "/" on the same row, and Contact is always
   // reachable; keep one entry per destination (phone drawer included).
+  const normHref = (href: string) => {
+    const p = (href || "/").split("#")[0].split("?")[0];
+    if (p.length > 1 && p.endsWith("/")) return p.slice(0, -1);
+    return p || "/";
+  };
   const seenHrefs = new Set<string>(["/"]);
   const headerNav: NavEntry[] = [];
   for (const entry of nav) {
-    if (seenHrefs.has(entry.href)) continue;
-    seenHrefs.add(entry.href);
+    const key = normHref(entry.href);
+    if (seenHrefs.has(key)) continue;
+    seenHrefs.add(key);
     headerNav.push(entry);
   }
-  if (!seenHrefs.has("/contact/")) {
+  if (!seenHrefs.has("/contact")) {
+    seenHrefs.add("/contact");
     headerNav.push({ label: t.footerContact, href: "/contact/" });
   }
   const brandName = cfg.brandName || cfg.siteName || cfg.name || t.brandName;
@@ -156,7 +163,7 @@ export function SiteHeader({ config, currentPath }: SiteChromeProps) {
           </button>
         </div>
       </div>
-      <div id={drawerId} className={`oc-drawer${open ? " is-open" : ""}`}>
+      <div id={drawerId} className={`oc-drawer${open ? " is-open" : ""}`} hidden={!open}>
         <div className="oc-drawer-links">
           {headerNav.map((entry) => (
             <a

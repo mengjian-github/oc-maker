@@ -72,6 +72,18 @@ main a:not(.oc-btn):not(.oc-linkbtn),
 .oc-section a:not(.oc-btn):not(.oc-linkbtn),
 .oc-prose a,
 [data-prose-link] { text-decoration: underline; text-underline-offset: 2px; }
+.oc-prose a,
+.oc-legal a,
+.oc-lede a,
+.oc-lead a,
+.oc-page-lede a,
+.oc-hero-lede a,
+.oc-pricing-lede a,
+.oc-section a:not(.oc-btn):not(.oc-linkbtn):not(.oc-plan-cta):not(.oc-nav-link) {
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+.oc-drawer[hidden] { display: none !important; }
 
 .oc-shell { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
 .oc-section { padding: 44px 0; }
@@ -596,6 +608,36 @@ main a:not(.oc-btn):not(.oc-linkbtn),
 
 /* keep reading lines at a comfortable measure */
 .oc-prose p, .oc-lede, .oc-page-head p, .oc-hero-lede { max-width: 80ch; }
+
+/* pricing CTA: label always ink on its own accent fill, in every state */
+.oc-plan a.oc-plan-cta.oc-btn-primary,
+.oc-plan a.oc-plan-cta.oc-btn-primary:visited,
+.oc-plan a.oc-plan-cta.oc-btn-primary:focus,
+.oc-plan a.oc-plan-cta.oc-btn-primary:focus-visible {
+  background: var(--accent) !important;
+  color: var(--ink) !important;
+  border-color: var(--accent) !important;
+}
+.oc-plan a.oc-plan-cta.oc-btn-primary:hover,
+.oc-plan a.oc-plan-cta.oc-btn-primary:active {
+  background: var(--accent-deep) !important;
+  color: var(--ink) !important;
+  border-color: var(--accent-deep) !important;
+}
+
+/* inline links in reading text are always underlined (WCAG 1.4.1) */
+main p a,
+main li a:not(.oc-btn):not(.oc-linkbtn),
+main td a,
+.oc-prose a,
+.oc-legal a,
+.oc-faq a {
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+
+/* closed phone drawer never paints (duplicate header links) */
+.oc-drawer[hidden] { display: none !important; }
 
 /* reduced motion */
 @media (prefers-reduced-motion: reduce) {

@@ -236,7 +236,7 @@ export default function OcStudioTool({ canvasLabel }: OcStudioToolProps) {
 
   return (
     <div
-      className="oc-tool-root"
+      className="oc-tool-root" data-tool-root=""
       data-capability="oc-layer-studio"
       data-operation="create-character"
       data-state={done ? "done" : "idle"}
@@ -389,15 +389,20 @@ export default function OcStudioTool({ canvasLabel }: OcStudioToolProps) {
           </div>
 
           <div className="oc-actions">
-            <button
-              type="button"
-              className="oc-btn oc-btn-primary ss-primary"
-              data-primary=""
-              data-tool-action="export"
-              onClick={onDownloadPng}
-            >
-              Download transparent PNG
-            </button>
+            <div className="ss-action">
+              <button
+                type="button"
+                className="oc-btn oc-btn-primary ss-primary"
+                data-primary=""
+                data-primary-action=""
+                data-tool-primary=""
+                data-shipsite-primary=""
+                data-tool-action="export"
+                onClick={onDownloadPng}
+              >
+                Download transparent PNG
+              </button>
+            </div>
             <button type="button" className="oc-btn" onClick={onDownloadSheet}>
               Download character sheet
             </button>

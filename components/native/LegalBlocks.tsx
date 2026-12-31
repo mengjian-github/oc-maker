@@ -24,7 +24,7 @@ export function PageTitleBand({
 export function LegalBody({ sections }: { sections?: PageSection[] }) {
   const list = sections ?? [];
   return (
-    <>
+    <article className="oc-legal">
       {list.map((section) => (
         <section key={section.id} id={section.id} className="oc-section oc-legal-section">
           <div className="oc-wrap oc-legal-wrap">
@@ -98,6 +98,6 @@ export function LegalBody({ sections }: { sections?: PageSection[] }) {
           </div>
         </section>
       ))}
-    </>
+    </article>
   );
 }

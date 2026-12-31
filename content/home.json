@@ -17,7 +17,7 @@
   ],
   "sections": [
     {
-      "id": "tool",
+      "id": "studio-panel",
       "title": "Build the character",
       "body": "The working OC maker opens as one bounded panel: the figure in the middle, the layers down the side. Every change lands on the canvas as you make it, so the character you see is the character you download.",
       "items": [

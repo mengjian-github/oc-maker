@@ -206,9 +206,25 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
-    const authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID || "" });
+    let authResponse = null;
+    try {
+      authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID || "" });
+    } catch (error) {
+      console.warn(`auth-unavailable:${error?.message ?? error}`);
+      if (new URL(request.url).pathname.startsWith("/api/auth/")) {
+        return new Response(JSON.stringify({ ok: false, error: "auth_unavailable" }), {
+          status: 503,
+          headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
+        });
+      }
+    }
     if (authResponse) return authResponse;
-    const relayResponse = await handleShipsiteRelay(request, env, { fulfill: fulfillRelayEvent });
+    let relayResponse = null;
+    try {
+      relayResponse = await handleShipsiteRelay(request, env, { fulfill: fulfillRelayEvent });
+    } catch (error) {
+      console.warn(`relay-unavailable:${error?.message ?? error}`);
+    }
     if (relayResponse) return relayResponse;
     const apiResponse = await handleApi(request, env);
     if (apiResponse) return apiResponse;
