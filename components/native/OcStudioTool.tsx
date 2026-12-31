@@ -369,18 +369,18 @@ export default function OcStudioTool({ canvasLabel }: OcStudioToolProps) {
           </div>
 
           <div className="oc-actions">
-            <button type="button" className="oc-btn" onClick={onRandomise}>
+            <button type="button" className="oc-linkbtn" onClick={onRandomise}>
               Randomise rest
             </button>
             <button
               type="button"
-              className="oc-btn"
+              className="oc-linkbtn"
               onClick={onUndo}
               disabled={history.length === 0}
             >
               Undo
             </button>
-            <button type="button" className="oc-btn" onClick={onReset}>
+            <button type="button" className="oc-linkbtn" onClick={onReset}>
               Reset
             </button>
             <button type="button" className="oc-linkbtn" onClick={onSample}>

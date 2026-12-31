@@ -17,6 +17,7 @@
   --r-lg: 14px;
   --r-md: 10px;
   --r-ctl: 8px;
+  --radius-control: var(--r-ctl);
   --maxw: 1200px;
   --measure: 74ch;
   --font-head: "Young Serif", Georgia, "Times New Roman", serif;
@@ -87,6 +88,24 @@ main a:not(.oc-btn):not(.oc-linkbtn),
 
 .oc-shell { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
 .oc-section { padding: 44px 0; }
+.oc-fold { padding: 0; }
+.oc-fold > summary {
+  list-style: none;
+  cursor: pointer;
+  min-height: 44px;
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.oc-fold > summary::-webkit-details-marker { display: none; }
+.oc-fold > summary h2 { margin: 0; font-size: clamp(1.3rem, 1.1rem + 0.7vw, 1.6rem); max-width: 28ch; }
+.oc-fold > summary::after { content: "+"; color: var(--accent); font-size: 1.5rem; line-height: 1; }
+.oc-fold[open] > summary::after { content: "–"; }
+.oc-fold > summary:hover h2 { color: var(--accent); }
+.oc-fold > summary:focus-visible { outline: 3px solid var(--rose); outline-offset: 2px; }
+.oc-fold .oc-fold-body { padding-top: 0; padding-bottom: 32px; }
 .oc-section > .oc-shell > h2 { max-width: 28ch; }
 .oc-lede { font-size: 1.15rem; max-width: var(--measure); color: var(--muted); }
 .oc-prose { max-width: var(--measure); }
@@ -187,8 +206,12 @@ main a:not(.oc-btn):not(.oc-linkbtn),
   .oc-footer-brand-col { grid-column: 1 / -1; }
 }
 
-/* ---- buttons ---- */
-.oc-btn {
+/* ---- buttons: one primary, one secondary, one quiet ---- */
+.oc-btn,
+.oc-btn-quiet,
+.oc-linkbtn,
+.ss-primary,
+.ss-secondary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -205,39 +228,66 @@ main a:not(.oc-btn):not(.oc-linkbtn),
   cursor: pointer;
   transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
 }
-.oc-btn:focus-visible { outline: 3px solid var(--rose); outline-offset: 2px; }
-.oc-btn-primary {
-  background: var(--accent);
-  color: var(--ink);
-  min-height: 52px;
-  padding: 12px 26px;
-  font-size: 1.05rem;
-}
-.oc-btn-primary:hover { background: var(--accent-deep); color: var(--ink); }
-.oc-btn-primary:active { background: var(--accent-press); }
-.oc-btn-primary[aria-disabled="true"] {
-  background: var(--accent);
-  color: var(--ink);
-  opacity: 0.55;
-  cursor: pointer;
-}
-.oc-btn-secondary {
+.oc-btn:focus-visible,
+.oc-btn-quiet:focus-visible,
+.oc-linkbtn:focus-visible,
+.ss-primary:focus-visible,
+.ss-secondary:focus-visible { outline: 3px solid var(--rose); outline-offset: 2px; }
+.oc-btn {
   background: var(--surface);
   color: var(--cream);
   border-color: var(--line);
 }
-.oc-btn-secondary:hover { border-color: var(--accent); color: var(--accent); background: var(--surface); }
-.oc-btn-secondary:active { background: var(--surface-ink); }
-.oc-btn-quiet {
+.oc-btn:hover { border-color: var(--accent); color: var(--accent); background: var(--surface); }
+.oc-btn:active { background: var(--surface-ink); }
+.oc-btn:disabled,
+.oc-btn[aria-disabled="true"],
+.oc-linkbtn:disabled,
+.oc-btn-quiet:disabled { opacity: 0.55; cursor: not-allowed; }
+.oc-btn-primary,
+.ss-primary {
+  background: var(--accent);
+  color: var(--ink);
+  border-color: var(--accent);
+  min-height: 52px;
+  padding: 12px 26px;
+  font-size: 1.05rem;
+}
+.oc-btn-primary:hover,
+.ss-primary:hover { background: var(--accent-deep); border-color: var(--accent-deep); color: var(--ink); }
+.oc-btn-primary:active,
+.ss-primary:active { background: var(--accent-press); border-color: var(--accent-press); }
+.oc-btn-primary[aria-disabled="true"],
+.ss-primary[aria-disabled="true"],
+.ss-primary:disabled {
+  background: var(--accent);
+  color: var(--ink);
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.oc-btn-secondary,
+.ss-secondary {
+  background: var(--surface);
+  color: var(--cream);
+  border-color: var(--line);
+}
+.oc-btn-secondary:hover,
+.ss-secondary:hover { border-color: var(--accent); color: var(--accent); background: var(--surface); }
+.oc-btn-secondary:active,
+.ss-secondary:active { background: var(--surface-ink); }
+.oc-btn-quiet,
+.oc-linkbtn {
   background: transparent;
   color: var(--cream);
+  border: 0;
   text-decoration: underline;
   text-underline-offset: 3px;
   min-height: 44px;
   padding: 8px 6px;
-  border: 0;
+  font-size: 0.95rem;
 }
-.oc-btn-quiet:hover { color: var(--accent); }
+.oc-btn-quiet:hover,
+.oc-linkbtn:hover { color: var(--accent); }
 
 /* ---- home first screen ---- */
 .oc-hero-title {
@@ -481,7 +531,11 @@ main a:not(.oc-btn):not(.oc-linkbtn),
   font-weight: 700;
   cursor: pointer;
 }
-.oc-billing-toggle button[aria-pressed="true"] { background: var(--accent); color: var(--ink); }
+.oc-billing-toggle button[aria-pressed="true"] {
+  background: rgba(245, 193, 60, 0.18);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
 .oc-billing-toggle button:focus-visible { outline: 3px solid var(--rose); outline-offset: 2px; }
 .oc-plan-grid {
   display: grid;
@@ -595,46 +649,8 @@ main a:not(.oc-btn):not(.oc-linkbtn),
 /* offer / paywall cards from @/components/Paywall inherit the site tokens */
 .oc-paywall-slot { margin-top: 16px; }
 
-/* pricing CTA colour guard: keep the checkout label readable on its own fill */
-.oc-plan a.oc-plan-cta {
-  background: var(--surface-ink);
-  color: var(--cream);
-  border-color: var(--line);
-  text-decoration: none;
-}
-.oc-plan a.oc-plan-cta:hover { background: var(--surface-ink); color: var(--accent); border-color: var(--accent); }
-.oc-plan a.oc-plan-cta.oc-btn-primary { background: var(--accent); color: var(--ink); border-color: var(--accent); }
-.oc-plan a.oc-plan-cta.oc-btn-primary:hover { background: var(--accent-deep); color: var(--ink); border-color: var(--accent-deep); }
-
 /* keep reading lines at a comfortable measure */
 .oc-prose p, .oc-lede, .oc-page-head p, .oc-hero-lede { max-width: 80ch; }
-
-/* pricing CTA: label always ink on its own accent fill, in every state */
-.oc-plan a.oc-plan-cta.oc-btn-primary,
-.oc-plan a.oc-plan-cta.oc-btn-primary:visited,
-.oc-plan a.oc-plan-cta.oc-btn-primary:focus,
-.oc-plan a.oc-plan-cta.oc-btn-primary:focus-visible {
-  background: var(--accent) !important;
-  color: var(--ink) !important;
-  border-color: var(--accent) !important;
-}
-.oc-plan a.oc-plan-cta.oc-btn-primary:hover,
-.oc-plan a.oc-plan-cta.oc-btn-primary:active {
-  background: var(--accent-deep) !important;
-  color: var(--ink) !important;
-  border-color: var(--accent-deep) !important;
-}
-
-/* inline links in reading text are always underlined (WCAG 1.4.1) */
-main p a,
-main li a:not(.oc-btn):not(.oc-linkbtn),
-main td a,
-.oc-prose a,
-.oc-legal a,
-.oc-faq a {
-  text-decoration: underline !important;
-  text-underline-offset: 3px;
-}
 
 /* closed phone drawer never paints (duplicate header links) */
 .oc-drawer[hidden] { display: none !important; }

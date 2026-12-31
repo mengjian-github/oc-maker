@@ -1,6 +1,6 @@
 import type { NativeRouteProps } from "./registry";
 import { SiteHeader, SiteFooter, type SiteChromeProps } from "@/components/site/SiteChrome";
-import { ContentSections, FaqList } from "./ContentSections";
+import { ContentSection, FaqList, SectionBody } from "./ContentSections";
 import OcStudioTool from "./OcStudioTool";
 import { uiStringsFor } from "@/lib/ui-strings";
 
@@ -36,11 +36,25 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           </div>
         </section>
 
-        <ContentSections
-          sections={sections.map((s) =>
-            s.id === "tool" ? { ...s, id: "how-the-studio-works" } : s,
-          )}
-        />
+        <div className="oc-sections">
+          {sections.map((raw, index) => {
+            const section =
+              raw.id === "tool" ? { ...raw, id: "how-the-studio-works" } : raw;
+            if (index === 0 || section.id === "faq") {
+              return <ContentSection key={section.id} section={section} />;
+            }
+            return (
+              <details key={section.id} id={section.id} className="oc-fold oc-section">
+                <summary>
+                  <h2>{section.title}</h2>
+                </summary>
+                <div className="oc-wrap oc-fold-body">
+                  <SectionBody section={section} />
+                </div>
+              </details>
+            );
+          })}
+        </div>
 
         {faq.length > 0 ? (
           <section className="oc-section oc-faq-section" aria-labelledby="oc-home-faq">

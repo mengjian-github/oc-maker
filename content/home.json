@@ -5,7 +5,7 @@
   "heroText": "Oc Maker is a free, browser-based character creator: stack a body, a face shape, eyes, hair, an outfit, shoes and accessories, change each layer's colour, then download a transparent PNG and a short character sheet. Nothing is uploaded and no account is needed to download.",
   "ctas": [
     {
-      "label": "Download my character PNG",
+      "label": "Download transparent PNG",
       "href": "/",
       "primary": true
     },

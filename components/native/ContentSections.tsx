@@ -42,13 +42,9 @@ export function richText(text: string): ReactNode {
   return nodes;
 }
 
-export function ContentSections({ sections }: { sections: PageSection[] }) {
+export function SectionBody({ section }: { section: PageSection }) {
   return (
-    <div className="oc-sections">
-      {sections.map((section) => (
-        <section key={section.id} id={section.id} className="oc-section">
-          <div className="oc-wrap">
-            {section.title ? <h2>{section.title}</h2> : null}
+    <>
             {section.body
               ? section.body.split(/\n+/).map((p, i) => (
                   <p key={i} className="oc-prose">
@@ -117,8 +113,26 @@ export function ContentSections({ sections }: { sections: PageSection[] }) {
                 ) : null}
               </div>
             ) : null}
-          </div>
-        </section>
+    </>
+  );
+}
+
+export function ContentSection({ section }: { section: PageSection }) {
+  return (
+    <section id={section.id} className="oc-section">
+      <div className="oc-wrap">
+        {section.title ? <h2>{section.title}</h2> : null}
+        <SectionBody section={section} />
+      </div>
+    </section>
+  );
+}
+
+export function ContentSections({ sections }: { sections: PageSection[] }) {
+  return (
+    <div className="oc-sections">
+      {sections.map((section) => (
+        <ContentSection key={section.id} section={section} />
       ))}
     </div>
   );
