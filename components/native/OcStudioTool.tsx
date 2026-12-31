@@ -9,7 +9,9 @@ import {
   SAMPLE_STATE,
   characterSheet,
   cloneState,
+  decodeState,
   drawCharacter,
+  encodeState,
   layerOptionLabel,
   lockedSummary,
   normalizeState,
@@ -19,44 +21,6 @@ import {
 } from "@/lib/oc-studio";
 
 const STORAGE_KEY = "oc-maker-state-v1";
-
-function encodeState(state: CharacterState): string {
-  const compact: Record<string, { o: string; c: string; t?: string; l: 0 | 1 }> = {};
-  for (const layer of LAYERS) {
-    const s = state[layer.id];
-    compact[layer.id] = { o: s.option, c: s.color, t: s.trim, l: s.locked ? 1 : 0 };
-  }
-  const bytes = new TextEncoder().encode(JSON.stringify(compact));
-  let bin = "";
-  for (const b of bytes) bin += String.fromCharCode(b);
-  return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
-}
-
-function decodeState(token: string): CharacterState | null {
-  try {
-    const b64 = token.replace(/-/g, "+").replace(/_/g, "/");
-    const bin = atob(b64);
-    const bytes = Uint8Array.from(bin, (ch) => ch.charCodeAt(0));
-    const json = JSON.parse(new TextDecoder().decode(bytes));
-    const raw: Record<string, unknown> = {};
-    for (const layer of LAYERS) {
-      const c = (json as Record<string, { o?: string; c?: string; t?: string; l?: number }>)[
-        layer.id
-      ];
-      if (c && typeof c === "object") {
-        raw[layer.id] = {
-          option: c.o,
-          color: c.c,
-          trim: c.t,
-          locked: Boolean(c.l),
-        };
-      }
-    }
-    return normalizeState(raw);
-  } catch {
-    return null;
-  }
-}
 
 function downloadBlob(blob: Blob, name: string) {
   const url = URL.createObjectURL(blob);

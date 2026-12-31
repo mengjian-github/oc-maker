@@ -218,6 +218,41 @@
       "navLabel": "How to Make an OC",
       "lastModified": "2026-12-31",
       "canonical": "/how-to-make-an-oc/"
+    },
+    {
+      "path": "/new-page/",
+      "contentKey": "new-page",
+      "title": "Picrew Alternative Without Sign-Up: Layered OC Maker Compared",
+      "description": "Compare Picrew and CHARAT with a layered OC maker: what the first screen asks, where templates come from, and how transparent PNG export works without an account.",
+      "index": true,
+      "canonical": "/new-page/",
+      "navLabel": "Picrew Alternative",
+      "role": "home",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:fddd7b2b0e6f1e300068be09f53651b27f7f2c30bdbc7d49dae541467fefe47c",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
     }
   ],
   "nav": [
@@ -232,6 +267,10 @@
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "label": "Picrew Alternative",
+      "href": "/new-page/"
     }
   ],
   "navGroups": [],

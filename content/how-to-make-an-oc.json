@@ -12,6 +12,11 @@
     {
       "label": "Compare free and Pro export sizes",
       "href": "/pricing/"
+    },
+    {
+      "label": "Compare Picrew and other alternatives",
+      "href": "/new-page/",
+      "variant": "secondary"
     }
   ],
   "sections": [

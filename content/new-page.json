@@ -1,0 +1,341 @@
+{
+  "title": "Picrew Alternative Without Sign-Up: Layered OC Maker Compared",
+  "description": "Compare Picrew and CHARAT with a layered OC maker: what the first screen asks, where templates come from, and how transparent PNG export works without an account.",
+  "h1": "Picrew alternative? What a free OC maker without sign-up lets you change",
+  "heroText": "A side-by-side look at what the public homepages of two big character-maker platforms showed on 2026-12-31 and what this site's layered OC maker does, with the parts nobody verified marked as unknown.",
+  "ctas": [
+    {
+      "label": "Open the OC maker",
+      "href": "/#tool",
+      "variant": "primary"
+    },
+    {
+      "label": "Load the example preset",
+      "href": "/#tool",
+      "variant": "secondary"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-compare",
+      "title": "What to actually compare when you want a Picrew alternative",
+      "body": "Searching for a picrew alternative usually comes down to one of three needs: a free oc maker that never asks you to register, an oc character creator where every layer is yours to change, or a character creator with no sign up that hands you a transparent PNG at the end. Those are different demands, and tools that look alike at a glance answer them differently.\nBefore you pick, compare makers on the questions that decide whether you can finish the character you have in mind — not on how many templates the landing page shows.",
+      "items": [
+        {
+          "title": "What the first screen asks from you",
+          "body": "Open the maker and count the decisions before you see any character: a single working canvas, a feed of template thumbnails, or a menu of tools. A first screen that makes you choose a template is not worse, it is just a different route — but it adds a step before your first result."
+        },
+        {
+          "title": "Which step the account appears on",
+          "body": "Some tools let you build as a guest and only ask you to sign in to save; others want an account before the export. Find where the sign-in sits, because a sign-up wall in front of the download changes the free path entirely."
+        },
+        {
+          "title": "Where the parts come from",
+          "body": "On a platform, each maker is drawn by a different creator, so layer names, style and available parts change from one maker to the next. On a single-maker site, one drawn style covers all seven layers and the list of parts is the same every visit."
+        },
+        {
+          "title": "Which layers you can actually edit",
+          "body": "A maker that lets you swap hair but not body type is a different tool from one with seven separate layers and a colour set for each. Count the layers and check whether the colour of each layer is selectable or fixed."
+        },
+        {
+          "title": "What the export gives you",
+          "body": "Ask whether the result is a transparent PNG at a usable size, a JPEG with a background that has to be cut out later, or only a link back to the maker. Also check whether export is part of the free path or a paid step."
+        },
+        {
+          "title": "How missing facts are presented",
+          "body": "If a site does not state a limit, that is not the same as no limit. Treat unstated sizes, prices and account rules as unknown until you test them on a character you care about."
+        }
+      ]
+    },
+    {
+      "id": "measured-differences",
+      "title": "Measured differences: first-screen flow, account, template source",
+      "body": "Everything in this table was read on the public homepages of Picrew (picrew.me/en/) and CHARAT (charat.me/en/) on 2026-12-31, beside this site on the same day. Rows marked unknown were not verified: we did not create a platform account, finish a platform character or buy anything. Nothing here is a ranking — each column is the better fit for a different kind of visitor.",
+      "table": {
+        "caption": "Homepage facts observed on 2026-12-31",
+        "columns": [
+          "What you compare",
+          "Picrew (picrew.me/en/)",
+          "CHARAT (charat.me/en/)",
+          "OC Maker (this site)"
+        ],
+        "lastCheckedAt": "2026-12-31",
+        "rows": [
+          {
+            "cells": [
+              "First screen",
+              "A discovery feed: hot and updated image-maker thumbnails with the creator's name, featured tags (cute, character, oc, icon, avatar, fantasy) and search. You choose a maker before you make a character.",
+              "A heading (\"CHARAT Avatar Maker — Who will you create?\"), one line describing a free character maker, a news list, then makers grouped as full body, popular and classic.",
+              "The seven-layer maker sits directly on the home page. No template gallery stands in front of it."
+            ],
+            "observedAt": "2026-12-31"
+          },
+          {
+            "cells": [
+              "Template source",
+              "User-submitted image makers, each drawn by a separate creator whose name sits beside the thumbnail.",
+              "Makers drawn by the CHARAT team and listed by style and body type, for example GENESIS2, CHOCO and DRESSUP.",
+              "One built-in set of seven drawn layers. There is no gallery of third-party templates."
+            ],
+            "observedAt": "2026-12-31"
+          },
+          {
+            "cells": [
+              "Account before you start",
+              "Unknown. The homepage does not state whether saving needs an account; we did not sign up.",
+              "Unknown. The homepage mentions save/load slots and a showcase, not whether an account is required; we did not sign up.",
+              "No account. The maker runs in the browser and the download works without signing in."
+            ],
+            "observedAt": "2026-12-31"
+          },
+          {
+            "cells": [
+              "Layers you control",
+              "Depends on each maker: the individual creator decides the part list.",
+              "Depends on each maker: body, face, hair, outfit and colours vary by title.",
+              "Body, face shape, eyes, hair, outfit, shoes and accessories, each with its own style and colour."
+            ],
+            "observedAt": "2026-12-31"
+          },
+          {
+            "cells": [
+              "Export stated on the homepage",
+              "Unknown for the makers we saw: the homepage does not state an export format.",
+              "The homepage states PNG, GIF or profile-icon output for one pixel-art maker; formats for the other makers are unknown.",
+              "Transparent 1024×1024 PNG and a plain-text character sheet, both produced in the browser."
+            ],
+            "observedAt": "2026-12-31"
+          },
+          {
+            "cells": [
+              "Price shown on the homepage",
+              "No price appeared in the homepage text we fetched on 2026-12-31.",
+              "No price appeared in the homepage text we fetched on 2026-12-31.",
+              "The free path builds and exports at 1024 px; paid plans cover larger canvases and saved archives (see the pricing page)."
+            ],
+            "observedAt": "2026-12-31"
+          }
+        ]
+      }
+    },
+    {
+      "id": "layers",
+      "title": "The layers you can edit here: body, face shape, eyes, hair, outfit, shoes, accessories, colors",
+      "body": "Every layer is independent: you pick a shape and a colour for it, and you can lock a layer so a randomise pass leaves it alone. This is the full list the oc character creator offers — no layer is hidden behind a sign-in.",
+      "table": {
+        "columns": [
+          "Layer",
+          "Shapes and styles",
+          "Colours"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Body",
+              "Standard, Tall, Short, Sturdy",
+              "5 skin tones, Porcelain to Deep"
+            ]
+          },
+          {
+            "cells": [
+              "Face shape",
+              "Oval, Round, Square, Long, Heart",
+              "The same 5 skin tones"
+            ]
+          },
+          {
+            "cells": [
+              "Eyes",
+              "Soft, Wide, Narrow, Sleepy, Surprised",
+              "5 iris colours: Fern, Chestnut, Cobalt, Amber, Crimson"
+            ]
+          },
+          {
+            "cells": [
+              "Hair",
+              "None, Short fringe, Bob, Long, Ponytail, Buns, Curls",
+              "6 colours: Ink, Chestnut, Butter, Rose, Teal, Silver"
+            ]
+          },
+          {
+            "cells": [
+              "Outfit",
+              "None, Hoodie, Belted tunic, Dress, Jacket, Cloak",
+              "7 cloth colours plus a separate trim colour"
+            ]
+          },
+          {
+            "cells": [
+              "Shoes",
+              "Barefoot, Boots, Sneakers, Sandals",
+              "5 colours: Ink, Chestnut, Wine, Slate, Cream"
+            ]
+          },
+          {
+            "cells": [
+              "Accessories",
+              "None, Round glasses, Scarf, Beret, Headphones, Pendant",
+              "6 colours: Butter, Ink, Rose, Teal, Wine, Ochre"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "export-without-account",
+      "title": "Export a transparent PNG without an account: the actual steps and limits",
+      "body": "The free path is five steps and none of them asks who you are. Here is exactly what happens, in order.",
+      "steps": [
+        {
+          "title": "Open the maker",
+          "body": "The OC maker is the first thing on the home page. A full-body figure stands on a transparent 1024×1024 canvas before you touch anything."
+        },
+        {
+          "title": "Pick a layer and change it",
+          "body": "Choose one of the seven layer tabs, then a style and a colour. Lock any layer you want to keep while you randomise the rest."
+        },
+        {
+          "title": "Watch the same canvas redraw",
+          "body": "Each change is drawn locally on the same canvas. Nothing is uploaded and no account is created along the way."
+        },
+        {
+          "title": "Press Download transparent PNG",
+          "body": "The PNG is encoded in your browser at 1024×1024 with a transparent background and saved as oc-transparent-1024.png."
+        },
+        {
+          "title": "Keep a record of the settings",
+          "body": "Download character sheet writes the seven layer choices and colours to a plain-text file. Copy link to this character packs the whole state into a ?c= link that reopens the exact character later."
+        }
+      ],
+      "items": [
+        {
+          "title": "1024 px is the free size",
+          "body": "The free transparent PNG is 1024×1024. Larger canvases (Pro at 2048 px and Studio at 4096 px) are part of the paid plans; the free download is never locked behind them."
+        },
+        {
+          "title": "Curated palettes, not a colour wheel",
+          "body": "Each layer offers a fixed set of swatches chosen to sit with the drawn art. If you need an exact hex value outside those palettes, this maker will not produce it."
+        },
+        {
+          "title": "One browser keeps the character",
+          "body": "Your character is remembered in this browser's local storage. Moving to another browser or device means opening the ?c= link you copied."
+        },
+        {
+          "title": "Nothing to cut out afterwards",
+          "body": "The canvas starts transparent, so there is no background to remove after export. The figure keeps its alpha edge at full size."
+        },
+        {
+          "title": "No sign-in anywhere on the free path",
+          "body": "The free oc maker never puts a login in front of building, editing or exporting. Sign-in only exists for the paid archives and larger exports."
+        }
+      ]
+    },
+    {
+      "id": "when-a-platform-fits",
+      "title": "When a platform is the better fit (honest list)",
+      "body": "A platform has real advantages that a single maker does not. Those are not arguments against either model; they are the cases where a platform is the more direct answer.",
+      "items": [
+        {
+          "title": "You want a particular art style",
+          "body": "Picrew hosts many creators, so you can find a style that matches a fandom, a pairing or a mood. This site draws one style and one figure shape."
+        },
+        {
+          "title": "You want chibi, pixel or icon formats",
+          "body": "CHARAT's homepage lists chibi, pixel-art, portrait and full-body makers, plus extras such as a PNGTuber maker that lip-syncs to a microphone. This maker exports one full-body PNG."
+        },
+        {
+          "title": "You want to browse and remix other people's characters",
+          "body": "Platforms have feeds, tags, showcases and community rooms. This site has one maker and no gallery to browse."
+        },
+        {
+          "title": "You want parts that unlock through play",
+          "body": "Some platform features open after repeated use — CHARAT notes that drawing your own hats and face paint in CHOCO unlocks after three days of play. That is a different model from a flat list of parts."
+        },
+        {
+          "title": "You want a ready-made character template",
+          "body": "If what you need is an existing template for a specific character type rather than a layered figure built from scratch, choosing a maker on a platform is the shorter route."
+        }
+      ]
+    },
+    {
+      "id": "unknowns",
+      "title": "What we have not verified — marked unknown",
+      "body": "Saying what is unknown matters more than filling gaps with guesses. On 2026-12-31 we read the two platform homepages and did not register, finish a character or buy anything, so these points stay unknown:",
+      "items": [
+        {
+          "title": "Account rules on the platforms",
+          "body": "Whether Picrew or CHARAT require an account before saving or exporting on the makers we looked at. The homepages do not say, and we did not sign up to find out."
+        },
+        {
+          "title": "Export size and transparency per platform maker",
+          "body": "The CHARAT homepage states PNG output for one pixel-art maker; sizes and transparency for that maker and for the others are not stated on the homepage."
+        },
+        {
+          "title": "Platform pricing",
+          "body": "No price appeared in the homepage text we fetched from either platform. Whether any platform feature is paid is unknown here."
+        },
+        {
+          "title": "Commercial-use terms for platform characters",
+          "body": "Rules for using a character made on a platform commercially are set per creator or per maker; read the maker's own page before publishing."
+        },
+        {
+          "title": "Anything that changes after 2026-12-31",
+          "body": "Platform homepages change often — both list news items from late 2026. Re-check the source page before you rely on a row of the table."
+        }
+      ]
+    },
+    {
+      "id": "try-it",
+      "title": "Try it yourself: an example preset and the maker",
+      "body": "The example character is a real, editable state from the same engine: Standard body, Long face, Narrow eyes, Short fringe, Belted tunic with a Butter trim, Boots and Round glasses. Loading the preset opens the maker with every layer filled in, and every layer stays editable — change any of them, or undo back.\nNothing is saved to an account. The preset link carries the character in the address, so it works in a fresh browser, and the character-sheet download records whatever you change it into."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this site a Picrew alternative?",
+      "answer": "It is a different kind of tool. This is one layered free oc maker with seven editable layers and no sign-up, while Picrew is a platform hosting many creators' makers. Use the table above to see which suits the character you have in mind; the honest answer is that neither replaces the other for every need."
+    },
+    {
+      "question": "Can I use the OC maker without signing up?",
+      "answer": "Yes. Building a character, changing any of the seven layers and downloading the transparent PNG all work without an account. Sign-in is only for paid archives and larger exports."
+    },
+    {
+      "question": "Is the OC maker free?",
+      "answer": "Building and exporting a 1024×1024 transparent PNG is free. Larger canvases (Pro at 2048 px, Studio at 4096 px) and saved archives belong to the paid plans on the pricing page."
+    },
+    {
+      "question": "What do I get when I download?",
+      "answer": "A 1024×1024 PNG with a transparent background, encoded in your browser and named oc-transparent-1024.png. The character sheet is a separate plain-text file with the seven layer settings and colours."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Picrew alternative? What a free OC maker without sign-up lets you change",
+        "description": "Compare Picrew and CHARAT with a layered OC maker: what the first screen asks, where templates come from, and how transparent PNG export works without an account.",
+        "url": "/new-page/",
+        "datePublished": "2026-12-31",
+        "dateModified": "2026-12-31"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Picrew alternative compared",
+            "item": "/new-page/"
+          }
+        ]
+      }
+    ]
+  }
+}
