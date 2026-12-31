@@ -1026,6 +1026,8 @@
     }
   ],
   "footerNote": "OC Maker is an independent browser tool run by its owner, with no affiliation to Picrew, CHARAT or any other character maker. Every layer is original art drawn for this site, no AI generates your character, and nothing you build is uploaded — your character stays in your browser until you export it.",
+  "contactEmail": "hello@ocmaker.link",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-Z64D8NWVC9",
     "clarity": "101fc5frc61",
