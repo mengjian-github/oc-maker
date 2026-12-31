@@ -433,6 +433,13 @@
   color: var(--text-muted, #e4c9c0);
 }
 
+.oc-closing .oc-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
 /* ---- pricing ---- */
 .oc-toggle {
   display: inline-flex;

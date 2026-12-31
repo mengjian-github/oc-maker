@@ -1,0 +1,237 @@
+{
+  "title": "How to Make an OC – Step-by-Step Character Design Guide",
+  "description": "Learn how to make an OC step by step: body proportions, face shape and features, hair, outfit, accessories and color palette, then check and export.",
+  "h1": "How to make an OC: character design steps from body to export",
+  "heroText": "Open the OC maker, and the short answer to how to make an OC is a working order: body type and head-to-body proportions first, then face shape and eyes, hair, outfit, shoes and accessories, color palette, then check and export. Step one is to set the body layer and the head-to-body proportions before anything else, because every later choice sits on that silhouette. The maker opens with a rendered default character and 7 layers — body, face, eyes, hair, outfit, shoes and accessories — so start there, zoom out to the full body, and change the body layer until the head-to-body ratio looks right. [Open the OC maker](/) to follow the steps in the live tool.",
+  "ctas": [
+    {
+      "label": "Open the OC maker",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Compare free and Pro export sizes",
+      "href": "/pricing/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "start-with-body",
+      "title": "Step 1: set the body layer and proportions first",
+      "body": "Step one is the body layer, and it is first for a practical reason: face, hair, clothes, shoes and accessories are all placed on the silhouette you set here. If the body is too tall, too short, too wide or too narrow, every later layer inherits that imbalance. The order below is the practical answer to how to make an OC, and it starts with the whole figure rather than the face. Start from the maker's rendered default character instead of an empty canvas; it gives you a complete figure to judge. Zoom out to the full body before changing anything, then use the body layer to choose the body type and head-to-body proportions you want. Keep the whole figure, head to shoes, in view while you decide. A head that looks fine at close range can look too large or too small against the full body. Once the body reads correctly at full-body scale, stop adjusting it and move to the face. The body layer remains editable, so you can return to it after the face and outfit if the silhouette changes.",
+      "items": [
+        {
+          "title": "Set the body layer first",
+          "body": "Choose body type and head-to-body proportions on the body layer before face shape, eyes, hair, outfit, shoes or accessories."
+        },
+        {
+          "title": "Judge at full-body scale",
+          "body": "Zoom out so the whole figure is visible, head to shoes. Compare the head, torso and legs as one silhouette instead of looking only at the upper body."
+        }
+      ]
+    },
+    {
+      "id": "face-and-eyes",
+      "title": "Step 2: face shape, then eyes",
+      "body": "Face shape comes before eyes because the eyes have to sit on the face you have chosen. Pick the face shape layer first, then the separate eyes layer; if you choose eyes first and change the face afterwards, the eye placement and spacing may no longer suit the face. This is why the next step in how to make an OC is face shape before eyes, not the other way round. As you set each layer, set its color in the same pass instead of leaving all color work for later. That keeps the face readable while you compare shapes. Judge the result against the full body, not only at close range: a face shape that looks right in a tight crop can feel too wide, too small or too mature when you zoom out. The goal at this stage is a face that belongs to the body from step one.",
+      "items": [
+        {
+          "title": "Choose face shape before eyes",
+          "body": "Set the face shape layer, then move to the separate eyes layer. This order lets the eyes sit on the chosen face instead of forcing the face to fit the eyes."
+        },
+        {
+          "title": "Set each layer's color in the same pass",
+          "body": "When you settle a face shape or eye choice, set that layer's color before moving on. You can still refine colors later, but the face stays readable during selection."
+        },
+        {
+          "title": "Check the face against the full body",
+          "body": "Zoom out and compare the face with the body silhouette. Use the full-body view to catch a face that is too large, too small or out of proportion."
+        }
+      ]
+    },
+    {
+      "id": "hair-and-palette",
+      "title": "Step 3: hair, then the color palette",
+      "body": "Hair and color are the character's memory points: they are what a viewer recalls after the outfit is simplified in memory. Pick hair after the face is settled, because hair frames the face shape and changes how the eyes read. A fringe, side part or volume change can make the same face look younger, older, sharper or softer, so choose the face first and let the hair respond to it. For how to make an OC that stays recognizable, treat hair and color as memory points rather than decoration added at the end. Once hair is fixed, build the color palette from what is already settled on the body, face, eyes and hair. Instead of opening the palette with a blank list, pull colors from what is already visible: skin, eye color, hair color and the body layer. Each layer keeps its own color, so changing the hair color does not force the outfit color to change. The character sheet records the layer names and colors you land on, which makes the palette reproducible and easy to share with a collaborator. Keep a note of the colors as you pick them; the sheet is the record, not a suggestion.",
+      "items": [
+        {
+          "title": "Pick hair after the face",
+          "body": "Choose the hair layer once face shape and eyes are settled. Use the hair to frame that face rather than using hair to hide a face you have not decided on."
+        },
+        {
+          "title": "Build the palette from fixed colors",
+          "body": "Pull the palette from colors already on the body, face, eyes and hair. Add a new color only when it has a job, such as separating the outfit from the hair or making the eyes read."
+        },
+        {
+          "title": "Each layer keeps its own color",
+          "body": "Changing one layer's color leaves the other layers' colors alone. That independence is what lets you test a hair color without repainting the outfit."
+        },
+        {
+          "title": "The character sheet records names and colors",
+          "body": "The plain-text character sheet lists the layer names and the colors you chose. It is the handoff document for the character, not a second canvas."
+        }
+      ]
+    },
+    {
+      "id": "outfit-shoes-accessories",
+      "title": "Step 4: outfit, shoes and accessories in stack order",
+      "body": "The outfit step is where how to make an OC moves from the head to the full figure. With face, hair and palette fixed, move to the outfit in stack order: outfit first, then shoes, then accessories. The outfit sets the largest color block and the silhouette below the neck, so choose it before shoes; shoes then sit correctly against the hem or trouser leg. Accessories come last because they layer over the outfit. Keep accessories on top of what the outfit leaves visible: a necklace, glasses or bag should occupy a clear area rather than cover a detail you chose on purpose. When you want variants, lock the layers you are keeping and randomize the rest. Locking prevents a random pass from replacing the face or hair you have already approved, while randomization gives you quick outfit, shoe or accessory alternatives. If a random pass goes wrong, undo the step; if too many changes have piled up and you want a clean starting point, reset all. Reset is the big control, so use it when you mean to start the character over rather than to fix one layer.",
+      "items": [
+        {
+          "title": "Outfit first",
+          "body": "Choose the outfit layer before shoes. It defines the main clothing silhouette and the largest color block."
+        },
+        {
+          "title": "Shoes second",
+          "body": "Choose shoes after the outfit so they meet the hem or trouser leg correctly."
+        },
+        {
+          "title": "Accessories last",
+          "body": "Place accessories after outfit and shoes. Keep them on top of visible areas of the outfit rather than covering deliberate details."
+        },
+        {
+          "title": "Lock and randomize for variants",
+          "body": "Lock the layers you are keeping, then randomize the rest. This produces variants without losing the face or hair you already chose."
+        },
+        {
+          "title": "Undo one step or reset all",
+          "body": "Undo reverses the last change. Reset all clears the character back to a fresh state; use it when you want a new start, not a single-layer fix."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: a character you can rebuild",
+      "body": "Here is a real, editable character you can rebuild in the live maker. The table gives one chosen item and one color per layer, in the stack order the guide uses. The point is not that these are the only good choices; it is that each layer has a single decision and a single color, so the character sheet has something clear to record. Checked output for this build is a 1024×1024 transparent PNG plus the plain-text character sheet. To rebuild it, open [the OC maker](/) and set each layer to the item and color in the table, then export again and compare your sheet with the table.",
+      "table": {
+        "caption": "Worked example: one item and one color per layer, in stack order",
+        "columns": [
+          "Layer",
+          "Item",
+          "Color"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Body",
+              "Standard",
+              "Porcelain"
+            ]
+          },
+          {
+            "cells": [
+              "Face shape",
+              "Long",
+              "Porcelain"
+            ]
+          },
+          {
+            "cells": [
+              "Eyes",
+              "Narrow",
+              "Fern"
+            ]
+          },
+          {
+            "cells": [
+              "Hair",
+              "Short fringe",
+              "Chestnut"
+            ]
+          },
+          {
+            "cells": [
+              "Outfit",
+              "Belted tunic",
+              "Teal, trim Butter"
+            ]
+          },
+          {
+            "cells": [
+              "Shoes",
+              "Boots",
+              "Ink"
+            ]
+          },
+          {
+            "cells": [
+              "Accessories",
+              "Round glasses",
+              "Ink"
+            ]
+          }
+        ]
+      },
+      "items": [
+        {
+          "title": "Export result",
+          "body": "The free export is a 1024×1024 transparent PNG plus the plain-text character sheet. The PNG carries the figure; the sheet gives you the layer records to compare."
+        },
+        {
+          "title": "Rebuild it",
+          "body": "Open [the OC maker](/) and set each layer to the item and color in the table. Export again and compare your sheet with the table."
+        }
+      ]
+    },
+    {
+      "id": "common-mistakes",
+      "title": "Common mistakes and the in-maker fixes",
+      "body": "Most problems in a layered character are visible before export and fixable in the maker. The three that appear most often are proportion imbalance, a palette that has grown too crowded, and accessories stacked over details that should stay visible. Fix them in that order if you are unsure where to start, because a body problem makes every later judgment harder.",
+      "items": [
+        {
+          "title": "Proportion imbalance",
+          "body": "The figure looks top-heavy, short-legged or too wide. Fix: zoom out to check the full-body silhouette, then change the body layer until the proportions read correctly. Do not try to correct a body problem by changing the face shape or hair. If you were trying variants, lock the body and face before randomizing again so the next pass does not undo your fix."
+        },
+        {
+          "title": "Color palette too crowded",
+          "body": "Too many colors compete and the character stops reading. Fix: remove a color or reuse one already in the palette. In the maker, change the layer color rather than adding another accent. If a random outfit introduced the extra color, undo one step; if the whole palette has drifted, reset all and rebuild from the fixed face and hair."
+        },
+        {
+          "title": "Accessory stacking",
+          "body": "Accessories cover each other or hide outfit details. Fix: take one accessory off. Use the accessory layer to remove it, then check that the remaining accessories sit over visible outfit areas. If accessories were randomized on top of a locked outfit, undo the pass and lock the accessory layers you want before trying again."
+        }
+      ]
+    },
+    {
+      "id": "self-check-and-limits",
+      "title": "Self-check, return to the maker, and page limits",
+      "body": "The last part of how to make an OC is verification, not more choosing. Before you call the character done, compare the exported file with what you saw on the canvas. The export is the version other people will receive, so check the export itself instead of trusting the live view. Then return to the maker if a layer fails; this guide cannot edit or export the character for you.",
+      "items": [
+        {
+          "title": "Transparent background",
+          "body": "Open the PNG and confirm the background is transparent, not a white or coloured rectangle."
+        },
+        {
+          "title": "Whole figure, head to shoes",
+          "body": "Check that the figure is complete at the exported size with nothing cut off at the top, sides or bottom."
+        },
+        {
+          "title": "Character sheet matches your picks",
+          "body": "Compare the layer names and colors on the plain-text sheet with the choices in the table or your own notes. If they differ, the export did not capture the character you meant."
+        },
+        {
+          "title": "If a layer fails, go back to the maker",
+          "body": "Return to [the OC maker](/), change the failing layer, and export again. The maker is where you fix, re-check and re-export."
+        },
+        {
+          "title": "What this page cannot do",
+          "body": "This guide cannot build, save or export a character for you, and it does not replace the maker. Use [the OC maker](/) for the live canvas and export controls."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I use these steps with a Pro export?",
+      "answer": "Yes. The layer order is the same on Pro; Pro changes the export size and adds extras such as expression packs, not the step order. See [pricing](/pricing/) for the plan differences."
+    },
+    {
+      "question": "Does the maker generate the character from a text prompt?",
+      "answer": "No. OC Maker is a manual layered maker: you choose each layer and color yourself from the original layered artwork. This guide's step order is built for that manual process, not for prompt-based generation."
+    },
+    {
+      "question": "Can I save a work in progress and come back later?",
+      "answer": "On the free tool, a character is not saved between sessions; download the PNG and the plain-text character sheet before you leave. Pro adds saved characters that stay between sessions."
+    }
+  ]
+}

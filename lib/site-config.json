@@ -207,12 +207,27 @@
       "copyContractRef": "copy:fbe8fa9c46c9fb252b0cbd55156f84d8b39dd5e120950385f2a1cebb384361cf",
       "verdict": "not_applicable",
       "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/how-to-make-an-oc/",
+      "contentKey": "how-to-make-an-oc",
+      "role": "guide",
+      "title": "How to Make an OC – Step-by-Step Character Design Guide",
+      "description": "Learn how to make an OC step by step: body proportions, face shape and features, hair, outfit, accessories and color palette, then check and export.",
+      "index": true,
+      "navLabel": "How to Make an OC",
+      "lastModified": "2026-12-31",
+      "canonical": "/how-to-make-an-oc/"
     }
   ],
   "nav": [
     {
       "label": "OC Maker",
       "href": "/"
+    },
+    {
+      "label": "How to Make an OC",
+      "href": "/how-to-make-an-oc/"
     },
     {
       "label": "Pricing",
@@ -992,6 +1007,10 @@
         {
           "label": "OC Maker",
           "href": "/"
+        },
+        {
+          "label": "How to Make an OC",
+          "href": "/how-to-make-an-oc/"
         },
         {
           "label": "Pricing",
