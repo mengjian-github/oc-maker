@@ -1,23 +1,17 @@
 // Oc Maker API: contact, site events, and the Stripe checkout/plan endpoints.
 // Mounted from worker.mjs before the static ASSETS fetch.
 
-const SITE_NAMES = new Set([
-  "site_page_view",
-  "tool_view",
-  "task_start",
-  "task_complete",
-  "task_error",
-  "cta_click",
-  "price_view",
-  "paywall_shown",
-  "first_paid_use",
+const EVENT_NAME_RE = /^[a-z][a-z0-9_]{1,39}$/;
+const SERVER_ONLY_EVENTS = new Set([
+  "purchase",
+  "refund",
+  "paid_task",
+  "checkout_started",
+  "checkout_completed",
   "checkout_expired",
-  "wait_dismissed",
-  "sample_used",
-  "sign_in_started",
-  "sign_in_completed",
+  "payment_failed",
+  "checkout_error",
 ]);
-const SERVER_ONLY_EVENTS = new Set(["purchase", "refund", "paid_task", "checkout_started", "checkout_completed"]);
 
 const TIERS = [
   {
@@ -241,9 +235,9 @@ async function handleEvent(request, env) {
   const body = await readJson(request);
   if (!body || typeof body !== "object") return json({ ok: false, error: "bad_request" }, 400);
   const name = String(body.name ?? "");
-  if (!name || name.length > 60) return json({ ok: false, error: "name_required" }, 400);
+  if (!name) return json({ ok: false, error: "name_required" }, 400);
   if (SERVER_ONLY_EVENTS.has(name)) return json({ ok: false, error: "server_only_event" }, 400);
-  if (!SITE_NAMES.has(name)) return json({ ok: false, error: "unknown_event" }, 400);
+  if (!EVENT_NAME_RE.test(name)) return json({ ok: false, error: "invalid_event" }, 400);
   const path = typeof body.path === "string" ? body.path.slice(0, 300) : "/";
   const sid = typeof body.sid === "string" && body.sid ? body.sid.slice(0, 80) : "";
   const rawProps = body.props && typeof body.props === "object" ? body.props : {};
@@ -258,7 +252,7 @@ async function handleEvent(request, env) {
   if (!env.DB) return json({ ok: true, stored: false });
   try {
     await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, sid, created_at) VALUES (?, ?, ?, ?, ?, ?)")
-      .bind(newId("evs_"), name, path, JSON.stringify(props), sid, new Date().toISOString())
+      .bind(newId("evt_"), name, path, JSON.stringify(props), sid, new Date().toISOString())
       .run();
   } catch {
     return json({ ok: true, stored: false });
