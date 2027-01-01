@@ -1,0 +1,190 @@
+{
+  "title": "OC Maker Full Body – Free Full-Figure Character Creator with Transparent PNG",
+  "description": "Build one whole figure from head to shoes with the OC Maker full body canvas: seven stacked layers, a silhouette check before export, a transparent PNG and a character sheet, free and without an account.",
+  "h1": "OC Maker full body: one whole figure, from head to shoes",
+  "heroText": "A full-body OC maker draws a complete standing figure rather than a bust or a portrait avatar. The OC Maker full body canvas stacks seven layers in your browser, lets you check the silhouette before export, and gives you a transparent PNG plus a character sheet — free, with no account, and nothing uploaded.",
+  "ctas": [
+    {
+      "label": "Open the OC maker",
+      "href": "/#tool",
+      "variant": "primary"
+    },
+    {
+      "label": "Read the full step order",
+      "href": "/how-to-make-an-oc/",
+      "variant": "secondary"
+    }
+  ],
+  "sections": [
+    {
+      "id": "seven-layers",
+      "title": "The seven layers, in the order they stack",
+      "body": "Every OC Maker full body figure is assembled from the same seven layers, and the order matters. The body layer sets the head-to-body proportions first; the other six layers are drawn against that figure, so a body choice that is wrong for your character cannot be rescued by hair or an outfit later.",
+      "table": {
+        "caption": "The seven layers of a full-body character, from first to last",
+        "columns": ["Layer", "What it sets", "Why its place in the stack matters"],
+        "rows": [
+          {
+            "cells": [
+              "Body",
+              "Build, stance and head-to-body proportions — Standard, Tall, Short or Sturdy — plus skin colour",
+              "Picked first: face shape, hair, outfit and shoes are all sized against the figure it sets"
+            ]
+          },
+          {
+            "cells": [
+              "Face shape",
+              "Head shape — Oval, Round, Square, Long or Heart",
+              "Sits on the head the body layer sized, which is why a large head reads clearly against the shoulders"
+            ]
+          },
+          {
+            "cells": [
+              "Eyes",
+              "Eye shape — Soft, Wide, Narrow, Sleepy or Surprised — and iris colour",
+              "Positioned from the face shape and not moved afterwards"
+            ]
+          },
+          {
+            "cells": [
+              "Hair",
+              "Style — None, Short fringe, Bob, Long, Ponytail, Buns or Curls — and colour",
+              "Drawn over the head and shoulders the body layer already placed"
+            ]
+          },
+          {
+            "cells": [
+              "Outfit",
+              "Hoodie, Belted tunic, Dress, Jacket or Cloak, with cloth and trim colour",
+              "Cut to suit the body type chosen first"
+            ]
+          },
+          {
+            "cells": [
+              "Shoes",
+              "Barefoot, Boots, Sneakers or Sandals, plus colour",
+              "Sit on the stance and foot position the body layer sets"
+            ]
+          },
+          {
+            "cells": [
+              "Accessories",
+              "Round glasses, Scarf, Beret, Headphones or Pendant",
+              "Added last so they sit over hair and outfit"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoom-out",
+      "title": "Zoom out before you export: check the full-body silhouette",
+      "body": "Most proportion problems hide at close zoom: the face looks balanced, then the whole figure shows a head that is far too large for the body. Zoom out until the figure sits small on screen — the size a reader will first see it — and judge the outline from head to shoes before you export. An OC Maker full body character that still reads clearly at that size is ready to save.",
+      "items": [
+        {
+          "title": "Squint at the outline",
+          "body": "Ignore colour and detail for a moment. Does the head read as roughly one seventh of the figure, or does it fill a quarter of it?"
+        },
+        {
+          "title": "Treat head, shoulders and shoes as three marks",
+          "body": "At small size those three shapes decide whether the character looks tall, short, sturdy or light."
+        },
+        {
+          "title": "Fix the body layer before anything else",
+          "body": "When the head-to-body ratio is off, change the body option first and then re-pick face shape and hair to match."
+        }
+      ]
+    },
+    {
+      "id": "lock-and-randomise",
+      "title": "Lock one layer and randomise the rest while the proportions stay fixed",
+      "body": "Once the figure is right, lock the body layer and let the rest move. Randomise rest changes every unlocked layer at once, so the OC Maker full body proportions stay put and only the six layers above them change. Lock a second layer — hair, say — and you can vary outfit and shoes while the head and figure remain exactly as they were.",
+      "steps": [
+        {
+          "title": "Set the body layer",
+          "body": "Choose Standard, Tall, Short or Sturdy and its skin colour. This is the layer the proportions hang on."
+        },
+        {
+          "title": "Turn on Lock layer for the body",
+          "body": "The lock keeps the body option and its proportions through every randomise."
+        },
+        {
+          "title": "Press Randomise rest",
+          "body": "All unlocked layers reshuffle together; anything you locked stays untouched."
+        },
+        {
+          "title": "Compare variants at full zoom-out",
+          "body": "Check each new silhouette before you keep it."
+        },
+        {
+          "title": "Undo or Reset",
+          "body": "Undo steps back one change; Reset returns every layer to the default figure."
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "title": "Export the whole figure: transparent PNG plus a character sheet",
+      "body": "Download transparent PNG saves the complete figure, head to shoes, as a 1024×1024 PNG with a transparent background, encoded in your browser. Download character sheet writes the seven layer choices, colours and locks out as plain text so you can rebuild or compare the same OC Maker full body character another day. Both downloads are free and need no account, and nothing is uploaded: the figure is drawn and encoded on your own device.",
+      "items": [
+        {
+          "title": "Transparent PNG",
+          "body": "The whole figure on an empty background at 1024×1024 pixels — drop it onto any colour without cutting it out first."
+        },
+        {
+          "title": "Character sheet",
+          "body": "Plain text listing each layer's option, colour and lock state, so the same character can be rebuilt layer by layer."
+        }
+      ]
+    },
+    {
+      "id": "common-mistakes",
+      "title": "Common full-body mistakes — and the quickest fix",
+      "items": [
+        {
+          "title": "A head that looks right close up but too large against the body",
+          "body": "Zoomed in on the face, the head seems fine; zoomed out, it dwarfs the body. Fix it in the body layer, then adjust face shape and hair rather than treating the head on its own."
+        },
+        {
+          "title": "Shoes and outfit clashing with the body type",
+          "body": "Chunky boots under a short, light build, or a floor-length cloak on a sturdy stance, fight the proportions. Swap the shoes or outfit option first and change the body only if the whole silhouette still fails at zoom-out."
+        },
+        {
+          "title": "Building a bust and calling it a full figure",
+          "body": "A portrait avatar hides the outfit and the shoes. Work in the full-body view so the clash shows before export."
+        },
+        {
+          "title": "Randomising with nothing locked",
+          "body": "Randomise rest with every layer unlocked changes the proportions too. Lock the body layer whenever the figure has to stay the same."
+        }
+      ]
+    },
+    {
+      "id": "try-it",
+      "title": "Try it on your own character",
+      "body": "Open the [OC Maker](/#tool) to build an OC Maker full body figure from a blank body layer, and read the [how-to guide](/how-to-make-an-oc/) for the full step order, the layer table and a worked example you can rebuild."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the full-body OC maker free?",
+      "answer": "Yes. You can build the whole figure and download both the transparent PNG and the character sheet without paying and without an account."
+    },
+    {
+      "question": "What does the exported PNG contain?",
+      "answer": "The complete figure from head to shoes, 1024×1024 pixels with a transparent background, so it sits on any background without cutting out."
+    },
+    {
+      "question": "Does the OC Maker full body figure upload anything?",
+      "answer": "No. The layers, the drawing and the PNG encoding all run in your browser; nothing you build is sent to a server."
+    },
+    {
+      "question": "How do I keep the body proportions while changing hair and outfit?",
+      "answer": "Lock the body layer, then press Randomise rest. Locked layers are skipped, so the head-to-body proportions stay exactly as they are while everything else changes."
+    },
+    {
+      "question": "Why does my character's head look too big?",
+      "answer": "It usually looked right at close zoom and only fails at full length. Zoom out until the figure is small, check the head against the body, and change the body layer before re-picking the face and hair."
+    }
+  ]
+}
