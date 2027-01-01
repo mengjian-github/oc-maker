@@ -253,6 +253,17 @@
       "copyContractRef": "copy:fddd7b2b0e6f1e300068be09f53651b27f7f2c30bdbc7d49dae541467fefe47c",
       "verdict": "not_applicable",
       "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/full-body-oc-maker/",
+      "contentKey": "full-body-oc-maker",
+      "role": "guide",
+      "index": true,
+      "navLabel": "Full Body OC Maker",
+      "title": "OC Maker Full Body – Free Full-Figure Character Creator with Transparent PNG",
+      "description": "Build one whole figure from head to shoes with the OC Maker full body canvas: seven stacked layers, a silhouette check before export, a transparent PNG and a character sheet, free and without an account.",
+      "canonical": "/full-body-oc-maker/",
+      "lastModified": "2026-12-31"
     }
   ],
   "nav": [
@@ -1058,6 +1069,10 @@
         {
           "label": "Contact",
           "href": "/contact/"
+        },
+        {
+          "label": "Full Body OC Maker",
+          "href": "/full-body-oc-maker/"
         }
       ]
     },
