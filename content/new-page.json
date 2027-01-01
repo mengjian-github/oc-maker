@@ -287,7 +287,7 @@
     {
       "id": "try-it",
       "title": "Try it yourself: an example preset and the maker",
-      "body": "The example character is a real, editable state from the same engine: Standard body, Long face, Narrow eyes, Short fringe, Belted tunic with a Butter trim, Boots and Round glasses. Loading the preset opens the maker with every layer filled in, and every layer stays editable — change any of them, or undo back.\nNothing is saved to an account. The preset link carries the character in the address, so it works in a fresh browser, and the character-sheet download records whatever you change it into."
+      "body": "The example character is a real, editable state from the same engine: Standard body, Long face, Narrow eyes, Short fringe, Belted tunic with a Butter trim, Boots and Round glasses. Loading the preset opens the maker with every layer filled in, and every layer stays editable — change any of them, or undo back.\nNothing is saved to an account. The preset link carries the character in the address, so it works in a fresh browser, and the character-sheet download records whatever you change it into.\nFor the whole figure rather than a single preset, the [oc maker full body](/full-body-oc-maker/) page explains how the seven layers stack and how to check the silhouette before export."
     }
   ],
   "faq": [
