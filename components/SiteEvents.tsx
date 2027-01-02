@@ -11,10 +11,32 @@ import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { mayReport, pageView, track, trackFunnel, trackSeen } from "../lib/shipsite-events";
 import { installShipsiteFunnel } from "../lib/shipsite-funnel";
-import { TOOL_FRAME, toolState, toolStep, type ToolRun } from "../lib/shipsite-steps";
+import { TOOL_FRAME, toolState, toolStep, stepOnce, type ConversionStep, type ToolRun } from "../lib/shipsite-steps";
 
 import { installFileChecks } from "../lib/shipsite-file-check";
 import { serverFileTools } from "../lib/shipsite-measure-mode";
+
+const PAID_KEY = "shipsite_paid";
+
+/** One funnel step through the existing first-party channel; the same step is never counted twice in a session. */
+function conversion(step: ConversionStep): void {
+  if (!mayReport()) return;
+  if (!stepOnce(step)) return;
+  if (step === "payment_succeeded") { try { sessionStorage.setItem(PAID_KEY, "1"); } catch { /* storage unavailable */ } }
+  track(step, { step }, { kit: true });
+}
+
+function paidBefore(): boolean {
+  try { return sessionStorage.getItem(PAID_KEY) === "1"; } catch { return false; }
+}
+
+/** A recorded tool step is the tool-used step, and after payment the post-payment step too. */
+function noteStep(name: string): void {
+  if (name === "task_start") {
+    conversion("tool_used");
+    if (paidBefore()) conversion("post_payment_used");
+  } else if (name === "task_complete") conversion("result_obtained");
+}
 
 function watch(): void {
   const w = window as any;
@@ -135,7 +157,7 @@ function watch(): void {
       const step = toolStep(run, before, after, root.getAttribute("data-error") || root.getAttribute("data-task-reason"));
       if (step?.name === "task_error") failureHint("APP", root);
       else if (after !== "error") root.querySelector?.("[data-ss-fault]")?.remove();
-      if (step) trackSeen(step.name, step.props, true);
+      if (step) { trackSeen(step.name, step.props, true); noteStep(step.name); }
     }
   }).observe(document.documentElement, { subtree: true, attributes: true, attributeOldValue: true, attributeFilter: ["data-state"] });
   document.addEventListener("click", (event) => {
@@ -150,8 +172,15 @@ function watch(): void {
       ...(/^[a-z0-9][a-z0-9_.-]{0,19}$/i.test(format) ? { format } : {}),
       ...(stem ? { track: stem } : {}),
     });
+    conversion("result_obtained");
   }, true);
-  try { installShipsiteFunnel(trackFunnel, mayReport); } catch { /* the page keeps working */ }
+  try {
+    installShipsiteFunnel((name, props) => {
+      trackFunnel(name, props);
+      if (name === "paywall_shown") conversion("paywall_viewed");
+      else if (name === "cta_click") conversion("purchase_clicked");
+    }, mayReport);
+  } catch { /* the page keeps working */ }
 }
 
 // New controls can label a stem. Older splitters emit a pair of local WAV
@@ -183,10 +212,11 @@ function failureHint(kind: "PAY"|"AUTH"|"APP", root: Element) {
 export function SiteEvents(): null {
   const path = usePathname();
   useEffect(() => { watch(); }, []);
-  useEffect(() => { pageView(); }, [path]);
+  useEffect(() => { pageView(); conversion("visit"); }, [path]);
   useEffect(() => {
     const params = new URLSearchParams(location.search);
     const kind = params.get("checkout")==="failed" ? "PAY" : ["login","auth"].some(key=>params.get(key)==="failed") ? "AUTH" : null;
+    if (params.get("checkout") === "success" || params.get("payment") === "success") conversion("payment_succeeded");
     if (!kind) return;
     const show = () => {
       const target = document.querySelector("[data-shipsite-checkout-retry], [role=alert], main [role=status]");
