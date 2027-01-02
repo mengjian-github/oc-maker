@@ -145,7 +145,7 @@ function PlanCard({ item, plan }: { item: PlanItem; plan: Plan }) {
 export function PricingPlans({ section }: { section: PageSection }) {
   const [billing, setBilling] = useState<"monthly" | "annual">("monthly");
   useEffect(() => {
-    const grid = document.querySelector(".oc-plan-grid");
+    const grid = document.querySelector<HTMLElement>(".oc-plan-grid");
     if (!grid) return;
     let io: IntersectionObserver | null = null;
     const view = () => trackFunnel("paywall_viewed");

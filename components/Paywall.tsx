@@ -343,7 +343,10 @@ export function WaitCompare({ offer: source, title, freeSeconds, paidSeconds, fr
   const mine = useMomentSlot("wait", marks.experiment, !!offer && !!title?.trim() && waitIsComparable(freeSeconds, paidSeconds));
   const titleId = useTitleId();
   const [hidden, setHidden] = useState(false);
-  const cardRef = useRef<HTMLElement | null>(null);
+  // The light line renders this ref on a <p>, the strong card on a <section>;
+  // typing it as HTMLParagraphElement satisfies the <p> and stays assignable
+  // to the section's HTMLElement ref.
+  const cardRef = useRef<HTMLParagraphElement | null>(null);
   useFunnelView(cardRef, "wait", mine && !hidden);
   if (hidden || !mine || !offer) return null;
   const free = freeSeconds as number;
