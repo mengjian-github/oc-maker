@@ -15,6 +15,11 @@
   ],
   "sections": [
     {
+      "id": "trust",
+      "title": "What you pay for, with a sample you can re-make",
+      "body": "Paying adds exactly three things to the same tool you are already using: a larger transparent export (2048 px on Pro, 4096 px on Studio), a shelf of saved characters that stays between sessions, and monthly expression packs. Nothing else sits behind the paywall — no extra layers, no different tool. The sample below was made with this site's own layered maker, and you can re-make it yourself: open [the OC maker](/), press \"Load the sample character\", change any layer and download the PNG. We show what the tool really produces — no invented reviews and no user counts."
+    },
+    {
       "id": "plans",
       "title": "Pick your plan",
       "body": "Six choices, one for every way an OC gets made. Each plan builds on the free tool; what changes is the size of the file, how many characters you keep and how many expressions you get a month.",
@@ -125,6 +130,10 @@
       "answer": "Refunds, and the conditions for them, are set out in the [refund policy](/refund/). If a plan was charged in error or a renewal arrived that you did not expect, write in through the [contact page](/contact/) and say which charge it was."
     },
     {
+      "question": "What does the refund policy actually say?",
+      "answer": "In the refund policy's own words: a double charge, a charge after you cancelled, or a plan you did not choose is \"refunded in full, once the charge is found\"; and \"the days of a period you have already used are not refunded. A 7-Day Pro Pass is a benefit that has already run, so part-used passes are not refunded.\" A refund is a case-by-case request, not an automatic return: send one message through the [contact page](/contact/) with the plan name, the date of the charge, and the last four digits of the card."
+    },
+    {
       "question": "Is the 7-Day Pro Pass a subscription?",
       "answer": "No. It is one payment that lasts 7 days and never renews. When the week is up the account drops back to the free tool, and the characters you saved during the week stay where they are."
     },
@@ -178,6 +187,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Refunds, and the conditions for them, are set out in the refund policy. If a plan was charged in error or a renewal arrived that you did not expect, write in through the contact page and say which charge it was."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the refund policy actually say?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the refund policy's own words: a double charge, a charge after you cancelled, or a plan you did not choose is \"refunded in full, once the charge is found\"; and \"the days of a period you have already used are not refunded. A 7-Day Pro Pass is a benefit that has already run, so part-used passes are not refunded.\" A refund is a case-by-case request, not an automatic return: send one message through the contact page with the plan name, the date of the charge, and the last four digits of the card."
             }
           },
           {
