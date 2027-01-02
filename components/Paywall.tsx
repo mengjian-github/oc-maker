@@ -37,6 +37,46 @@
 import { createContext, useContext, useEffect, useId, useLayoutEffect, useReducer, useRef, useState } from "react";
 import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent, ReactNode, RefObject } from "react";
 
+// Funnel steps through the site's existing first-party channel (Plausible):
+// paywall_viewed when a card enters the viewport (once per session),
+// purchase_clicked and checkout_started when its CTA is used (the anchor's
+// navigation is the checkout session request being issued). Clicks deduplicate
+// for 2 seconds so nested handlers on one click cannot double-count.
+const FUNNEL_KEY = "shipsite_funnel:";
+type PlausibleFn = (name: string, options?: { props?: Record<string, string> }) => void;
+const funnelPageFired = new Map<string, number>();
+
+function trackFunnel(name: string, moment: string): void {
+  if (typeof window === "undefined") return;
+  let store: Storage | null = null;
+  try { store = window.sessionStorage; } catch { /* the in-page map below */ }
+  let previous = 0;
+  try { previous = Number(store?.getItem(FUNNEL_KEY + name) || 0); } catch { previous = funnelPageFired.get(name) ?? 0; }
+  const now = Date.now();
+  if (name === "paywall_viewed" ? previous > 0 : now - previous < 2000) return;
+  try { store?.setItem(FUNNEL_KEY + name, String(now)); } catch { funnelPageFired.set(name, now); }
+  const plausible = (window as unknown as { plausible?: PlausibleFn }).plausible;
+  if (typeof plausible === "function") plausible(name, { props: { moment } });
+}
+
+function useFunnelView(ref: RefObject<HTMLElement | null>, moment: PaywallMoment, mounted: boolean): void {
+  useEffect(() => {
+    const el = ref.current;
+    if (!mounted || !el) return;
+    if (typeof IntersectionObserver !== "function") { trackFunnel("paywall_viewed", moment); return; }
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) { trackFunnel("paywall_viewed", moment); io.disconnect(); }
+    }, { threshold: 0.4 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [ref, moment, mounted]);
+}
+
+function funnelCtaClick(moment: PaywallMoment): void {
+  trackFunnel("purchase_clicked", moment);
+  trackFunnel("checkout_started", moment);
+}
+
 export type PaywallMoment = "wait" | "limit" | "result" | "export" | "return";
 
 /** The entry offer, every field from the pricing contract. */
@@ -220,7 +260,7 @@ function Title({ level, id, children }: { level: HeadingLevel; id: string; child
 function Checkout({ moment, offer, marks }: { moment: PaywallMoment; offer: PaywallOffer; marks: Marks }) {
   return (
     <>
-      <a href={offer.href} rel="nofollow" {...ctaMarks(moment, offer, marks)} style={look.button}>{offer.button}</a>
+      <a href={offer.href} rel="nofollow" {...ctaMarks(moment, offer, marks)} style={look.button} onClick={() => funnelCtaClick(moment)}>{offer.button}</a>
       {offer.terms ? <p style={look.terms}>{offer.terms}</p> : null}
     </>
   );
@@ -245,10 +285,12 @@ export function OfferCard({ moment = "result", offer: source, title, bullets, wo
   const offer = checkoutOffer(source);
   const mine = useMomentSlot(moment, marks.experiment, !!offer && !!title?.trim());
   const titleId = useTitleId();
+  const cardRef = useRef<HTMLElement | null>(null);
+  useFunnelView(cardRef, moment, mine);
   if (!mine || !offer) return null;
   const shown = bullets.map((line) => line.trim()).filter(Boolean).slice(0, 3);
   return (
-    <section aria-labelledby={titleId} {...cardMarks(moment, offer, marks)} style={look.card}>
+    <section ref={cardRef} aria-labelledby={titleId} {...cardMarks(moment, offer, marks)} style={look.card}>
       <Title level={headingLevel} id={titleId}>{title}</Title>
       {shown.length ? <ul style={look.list}>{shown.map((line) => <li key={line}>{line}</li>)}</ul> : null}
       <Checkout moment={moment} offer={offer} marks={marks} />
@@ -301,6 +343,8 @@ export function WaitCompare({ offer: source, title, freeSeconds, paidSeconds, fr
   const mine = useMomentSlot("wait", marks.experiment, !!offer && !!title?.trim() && waitIsComparable(freeSeconds, paidSeconds));
   const titleId = useTitleId();
   const [hidden, setHidden] = useState(false);
+  const cardRef = useRef<HTMLElement | null>(null);
+  useFunnelView(cardRef, "wait", mine && !hidden);
   if (hidden || !mine || !offer) return null;
   const free = freeSeconds as number;
   const paid = paidSeconds as number;
@@ -309,16 +353,16 @@ export function WaitCompare({ offer: source, title, freeSeconds, paidSeconds, fr
     // The light line: the pain and the comparison in one row, a text link to the same checkout, never over the tool.
     const hide = () => setHidden(true);
     return (
-      <p id={titleId} {...cardMarks("wait", offer, marks)} style={look.line}>
+      <p ref={cardRef} id={titleId} {...cardMarks("wait", offer, marks)} style={look.line}>
         <span>{title} · {freeLabel} {say(free)} · {paidLabel} {say(paid)}</span>
-        <a href={offer.href} rel="nofollow" {...ctaMarks("wait", offer, marks)} style={look.link}>{offer.button}</a>
+        <a href={offer.href} rel="nofollow" {...ctaMarks("wait", offer, marks)} style={look.link} onClick={() => funnelCtaClick("wait")}>{offer.button}</a>
         {offer.terms ? <span>{offer.terms}</span> : null}
         {dismissLabel ? <button type="button" style={look.close} aria-label={dismissLabel} onClick={hide}>×</button> : null}
       </p>
     );
   }
   return (
-    <section aria-labelledby={titleId} {...cardMarks("wait", offer, marks)} style={look.card}>
+    <section ref={cardRef} aria-labelledby={titleId} {...cardMarks("wait", offer, marks)} style={look.card}>
       <Title level={headingLevel} id={titleId}>{title}</Title>
       <dl style={look.facts}>
         <div style={look.fact}>
@@ -380,10 +424,12 @@ export function LimitCard({ offer: source, title, limit, freeLabel, paidLabel, u
   const mine = useMomentSlot("limit", marks.experiment, !!offer && !!title?.trim()
     && allowanceIsComparable(limit) && (limit.paid !== null || !!unlimitedLabel?.trim()));
   const titleId = useTitleId();
+  const cardRef = useRef<HTMLDivElement | null>(null);
+  useFunnelView(cardRef, "limit", mine);
   if (!mine || !offer) return null;
   const say = formatValue ?? ((value: number) => formatAllowance(value, limit.unit, lang));
   return (
-    <div id={id} role="group" aria-labelledby={titleId} {...cardMarks("limit", offer, marks)} style={look.card}>
+    <div ref={cardRef} id={id} role="group" aria-labelledby={titleId} {...cardMarks("limit", offer, marks)} style={look.card}>
       <p id={titleId} role="alert" style={look.title}>{title}</p>
       <dl style={look.facts}>
         <div style={look.fact}>

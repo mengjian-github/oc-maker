@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { PageSection } from "@/lib/content";
 import { richText } from "./ContentSections";
 
@@ -17,6 +17,24 @@ type Plan = {
   term: string;
   featured?: boolean;
 };
+
+// First-party funnel steps (Plausible): the paid plan cards are the paywall.
+const FUNNEL_KEY = "shipsite_funnel:";
+type PlausibleFn = (name: string, options?: { props?: Record<string, string> }) => void;
+const funnelPageFired = new Map<string, number>();
+
+function trackFunnel(name: string): void {
+  if (typeof window === "undefined") return;
+  let store: Storage | null = null;
+  try { store = window.sessionStorage; } catch { /* the in-page map below */ }
+  let previous = 0;
+  try { previous = Number(store?.getItem(FUNNEL_KEY + name) || 0); } catch { previous = funnelPageFired.get(name) ?? 0; }
+  const now = Date.now();
+  if (name === "paywall_viewed" ? previous > 0 : now - previous < 2000) return;
+  try { store?.setItem(FUNNEL_KEY + name, String(now)); } catch { funnelPageFired.set(name, now); }
+  const plausible = (window as unknown as { plausible?: PlausibleFn }).plausible;
+  if (typeof plausible === "function") plausible(name, { props: { moment: "page" } });
+}
 
 const PLANS: Plan[] = [
   {
@@ -126,6 +144,27 @@ function PlanCard({ item, plan }: { item: PlanItem; plan: Plan }) {
 
 export function PricingPlans({ section }: { section: PageSection }) {
   const [billing, setBilling] = useState<"monthly" | "annual">("monthly");
+  useEffect(() => {
+    const grid = document.querySelector(".oc-plan-grid");
+    if (!grid) return;
+    let io: IntersectionObserver | null = null;
+    const view = () => trackFunnel("paywall_viewed");
+    const paid = Array.from(grid.querySelectorAll("a[data-shipsite-checkout]")).map((link) => link.closest("li") ?? link);
+    if (typeof IntersectionObserver === "function" && paid.length) {
+      io = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) { view(); io?.disconnect(); }
+      }, { threshold: 0.4 });
+      paid.forEach((card) => io?.observe(card));
+    } else view();
+    const onClick = (event: MouseEvent) => {
+      const target = event.target instanceof Element ? event.target : null;
+      if (!target?.closest("a[data-shipsite-checkout]")) return;
+      trackFunnel("purchase_clicked");
+      trackFunnel("checkout_started");
+    };
+    grid.addEventListener("click", onClick);
+    return () => { io?.disconnect(); grid.removeEventListener("click", onClick); };
+  }, []);
   const items = section.items ?? [];
   const at = (i: number): PlanItem => items[i] ?? { title: "", body: "" };
 
