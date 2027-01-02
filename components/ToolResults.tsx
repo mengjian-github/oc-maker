@@ -27,6 +27,10 @@ export type ToolResultsProps = {
   busy?: boolean;
   // Only pass after verifying this release's public offer and same-input paid output in isolation.
   verifiedOffer?: { release: string; planId: string; available: boolean };
+  // Optional hook for the site's own review invitation. Wire it only when the
+  // visitor has actually delivered their own export (a paid unlock or a real
+  // download); samples and clicks never trigger an invitation.
+  review?: { delivery: "sample" | "pending" | "failed" | "own-delivered"; label: string; children: ReactNode };
 };
 
 // No layout changes to the primary tool. In a ToolFrame use the result area only
@@ -50,7 +54,7 @@ function usable(value: ReactNode) {
     (typeof value !== "string" || !!value.trim()) && (!Array.isArray(value) || value.length > 0);
 }
 
-export function ToolResults({ title, samples, labels, onTry, busy, verifiedOffer }: ToolResultsProps) {
+export function ToolResults({ title, samples, labels, onTry, busy, verifiedOffer, review }: ToolResultsProps) {
   const [selected, select] = useState("");
   const cases = samples.filter((s, i) => s.id && s.label.trim() && usable(s.result) &&
     samples.findIndex(x => x.id === s.id) === i);
@@ -84,6 +88,7 @@ export function ToolResults({ title, samples, labels, onTry, busy, verifiedOffer
       </div>
       {onTry && <div><button type="button" disabled={busy} data-shipsite-try=""
         onClick={() => onTry(item.id)} style={{...control,background:"transparent"}}>{labels.tryIt}</button></div>}
+      {review && <ReviewInvitation delivery={review.delivery} label={review.label}>{review.children}</ReviewInvitation>}
     </section>
   );
 }
