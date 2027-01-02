@@ -11,6 +11,7 @@ const SERVER_ONLY_EVENTS = new Set([
   "checkout_expired",
   "payment_failed",
   "checkout_error",
+  "payment_succeeded",
 ]);
 
 const TIERS = [
@@ -468,6 +469,27 @@ async function grantForSession(env, config, session) {
       },
       "",
     );
+    // One payment_succeeded per order, even when both the webhook and the
+    // return page reach this grant for the same checkout session.
+    const alreadyPaid = await env.DB.prepare(
+      "SELECT id FROM shipsite_events WHERE name = 'payment_succeeded' AND props LIKE ? LIMIT 1",
+    )
+      .bind(`%"order_id":"${orderId}"%`)
+      .first();
+    if (!alreadyPaid) {
+      await insertEvent(
+        env,
+        "payment_succeeded",
+        "/api/pay/webhook",
+        {
+          tier_id: tier.id,
+          provider: "stripe",
+          order_id: orderId,
+          site_version_id: env.SHIPSITE_EVENT_VERSION ?? null,
+        },
+        "",
+      );
+    }
   } catch {
     return { granted: false, reason: "store_failed" };
   }
