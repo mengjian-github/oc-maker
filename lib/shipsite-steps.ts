@@ -30,6 +30,40 @@ export function errorReason(value: string | null | undefined): string {
   return /^[a-z][a-z0-9_]{1,39}$/.test(code) ? code : "unknown";
 }
 
+/** The funnel's eight conversion steps, reported through the site's existing first-party event channel. */
+export const CONVERSION_STEPS = ["visit","tool_used","result_obtained","paywall_viewed","purchase_clicked","checkout_started","payment_succeeded","post_payment_used"] as const;
+export type ConversionStep = (typeof CONVERSION_STEPS)[number];
+
+const STEPS_KEY = "shipsite_steps";
+
+/** Which recorded event means this step of the funnel. */
+export const STEP_FOR_EVENT: Partial<Record<string, ConversionStep>> = {
+  page_view: "visit",
+  task_start: "tool_used",
+  task_complete: "result_obtained",
+  export: "result_obtained",
+  paywall_shown: "paywall_viewed",
+  cta_click: "purchase_clicked",
+  checkout_started: "checkout_started",
+  payment_succeeded: "payment_succeeded",
+};
+
+const stepsMemory: Record<string, boolean> = {};
+
+/** True only the first time this step is seen in this browser session (the same event may recur across pages). */
+export function stepOnce(step: ConversionStep): boolean {
+  try {
+    const seen: string[] = JSON.parse(sessionStorage.getItem(STEPS_KEY) || "[]");
+    if (seen.indexOf(step) >= 0) return false;
+    seen.push(step);
+    sessionStorage.setItem(STEPS_KEY, JSON.stringify(seen));
+  } catch {
+    if (stepsMemory[step]) return false;
+    stepsMemory[step] = true;
+  }
+  return true;
+}
+
 /**
  * The event a change of state reports, if any: task_start on the move into working (retry: true only after a recorded failure),
  * task_complete or task_error once when that run ends. A state that does not change, or an end with no start

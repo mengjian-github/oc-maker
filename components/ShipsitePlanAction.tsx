@@ -28,6 +28,27 @@ const hints: Record<string, string> = {
 
 const tag = /^[a-z0-9][a-z0-9_.-]{0,39}$/i;
 
+// First-party funnel steps (Plausible) for the Shipsite plan cards:
+// paywall_viewed once per session when a card enters the viewport;
+// purchase_clicked and checkout_started (the checkout anchor's navigation is
+// the session request) deduplicated for 2 seconds per click.
+const FUNNEL_KEY = "shipsite_funnel:";
+type PlausibleFn = (name: string, options?: { props?: Record<string, string> }) => void;
+const funnelPageFired = new Map<string, number>();
+
+function trackFunnel(name: string): void {
+  if (typeof window === "undefined") return;
+  let store: Storage | null = null;
+  try { store = window.sessionStorage; } catch { /* the in-page map below */ }
+  let previous = 0;
+  try { previous = Number(store?.getItem(FUNNEL_KEY + name) || 0); } catch { previous = funnelPageFired.get(name) ?? 0; }
+  const now = Date.now();
+  if (name === "paywall_viewed" ? previous > 0 : now - previous < 2000) return;
+  try { store?.setItem(FUNNEL_KEY + name, String(now)); } catch { funnelPageFired.set(name, now); }
+  const plausible = (window as unknown as { plausible?: PlausibleFn }).plausible;
+  if (typeof plausible === "function") plausible(name, { props: { moment: "page" } });
+}
+
 function matches(link: HTMLAnchorElement, plan: string, offer: string | null): boolean {
   if (link.closest("[hidden],[inert],[aria-hidden=true],[disabled],[aria-disabled=true]")) return false;
   let url: URL;
@@ -67,6 +88,24 @@ export function ShipsitePlanAction({ children }: { children: ReactNode }) {
     }
     const lang = document.documentElement.lang.toLowerCase().split("-")[0] ?? "";
     if (Object.hasOwn(hints, lang)) setHint(hints[lang]);
+  }, []);
+  useEffect(() => {
+    const onClick = (event: MouseEvent) => {
+      const target = event.target instanceof Element ? event.target : null;
+      if (!target?.closest("a[data-shipsite-checkout], a[href*='/api/pay/checkout']")) return;
+      trackFunnel("purchase_clicked");
+      trackFunnel("checkout_started");
+    };
+    document.addEventListener("click", onClick, true);
+    const cards = Array.from(document.querySelectorAll(".ss-plan"));
+    let io: IntersectionObserver | null = null;
+    if (typeof IntersectionObserver === "function" && cards.length) {
+      io = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) { trackFunnel("paywall_viewed"); io?.disconnect(); }
+      }, { threshold: 0.4 });
+      cards.forEach((card) => io?.observe(card));
+    }
+    return () => { document.removeEventListener("click", onClick, true); io?.disconnect(); };
   }, []);
   return <div className="ss-plan-action" ref={action}>
     {hint ? <p data-shipsite-checkout-retry="" role="status" className="ss-plan-terms">{hint}</p> : null}

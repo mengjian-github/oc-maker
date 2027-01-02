@@ -2,4 +2,6 @@
 // shared/selling-funnel.ts FUNNEL_RUNTIME_SOURCE every time). It reports paywall_shown and cta_click from the
 // data-shipsite-paywall / data-shipsite-cta marks; the first install on a page wins.
 export declare const eventAliases: Readonly<Record<string, string>>;
+/** The funnel's eight conversion steps, reported through the existing first-party channel once per session. */
+export declare const FUNNEL_STEPS: readonly string[];
 export declare function installShipsiteFunnel(track: (name: string, props: Record<string, string | number | boolean>) => void, mayReport?: () => boolean): unknown;

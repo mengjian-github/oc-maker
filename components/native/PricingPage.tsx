@@ -6,7 +6,9 @@ import type { NativeRouteProps } from "./registry";
 export function PricingPage({ route, content, config }: NativeRouteProps) {
   const sections = content.sections ?? [];
   const plansSection = sections.find((s) => s.id === "plans");
-  const rest = sections.filter((s) => s.id !== "plans" && s.id !== "faq");
+  // Paid value plus the tool-made verifiable sample renders before the plan cards.
+  const trustSection = sections.find((s) => s.id === "trust");
+  const rest = sections.filter((s) => s.id !== "plans" && s.id !== "faq" && s.id !== "trust");
   const faqSection = sections.find((s) => s.id === "faq");
 
   return (
@@ -22,6 +24,8 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
             {content.heroText ? <p className="oc-lede">{richText(content.heroText)}</p> : null}
           </div>
         </section>
+
+        {trustSection ? <ContentSections sections={[trustSection]} /> : null}
 
         {plansSection ? <PricingPlans section={plansSection} /> : null}
 
